@@ -1,0 +1,24 @@
+pep_id,person_id,full_name,jurisdiction_code,pep_type,role_title,institution,start_date,end_date,risk_level
+PEP-00001,,Ravi Kade,JUR-017,FAMILY_ASSOCIATE,Energy Commission Member,Synthetic Interior Ministry,2012-01-22,,HIGH
+PEP-00002,,Sena Jain,JUR-022,FOREIGN,Port Authority Chair,Synthetic Interior Ministry,2017-10-18,,HIGH
+PEP-00003,,Elian Darrow,JUR-008,FOREIGN,Deputy Minister,Synthetic Trade Ministry,2012-06-07,2014-05-17,MEDIUM
+PEP-00004,,Hema Alden,JUR-021,FAMILY_ASSOCIATE,State Procurement Director,Synthetic Finance Ministry,2022-12-11,2026-01-13,MEDIUM
+PEP-00005,,Kira Hale,JUR-010,FOREIGN,Deputy Minister,Synthetic Transport Ministry,2020-08-04,,MEDIUM
+PEP-00006,,Dara Kade,JUR-016,FOREIGN,Port Authority Chair,Synthetic Trade Ministry,2019-12-07,2025-07-03,HIGH
+PEP-00007,,Dara Sen,JUR-011,FOREIGN,Port Authority Chair,Synthetic Trade Ministry,2017-05-28,2022-06-22,HIGH
+PEP-00008,,Jovan West,JUR-011,FOREIGN,Energy Commission Member,Synthetic Energy Ministry,2017-09-05,,HIGH
+PEP-00009,,Elian Elwood,JUR-012,FOREIGN,State Procurement Director,Synthetic Finance Ministry,2015-01-21,,MEDIUM
+PEP-00010,,Bela Sen,JUR-024,INTERNATIONAL_ORG,Deputy Minister,Synthetic Trade Ministry,2018-10-20,2024-03-06,HIGH
+PEP-00011,,Vik Lior,JUR-005,FOREIGN,Deputy Minister,Synthetic Finance Ministry,2022-12-26,,MEDIUM
+PEP-00012,,Hema Quill,JUR-020,FOREIGN,Central Bank Advisor,Synthetic Energy Ministry,2019-10-13,,MEDIUM
+PEP-00013,,Ari Quill,JUR-010,DOMESTIC,Port Authority Chair,Synthetic Transport Ministry,2014-03-16,2019-04-19,MEDIUM
+PEP-00014,,Pia Basu,JUR-019,INTERNATIONAL_ORG,Central Bank Advisor,Synthetic Transport Ministry,2022-01-26,2028-01-13,HIGH
+PEP-00015,,Jovan Nair,JUR-022,FOREIGN,Central Bank Advisor,Synthetic Interior Ministry,2019-05-28,,MEDIUM
+PEP-00016,,Zubin Elwood,JUR-020,FOREIGN,Port Authority Chair,Synthetic Interior Ministry,2013-03-13,,HIGH
+PEP-00017,,Dara Vale,JUR-009,FOREIGN,Deputy Minister,Synthetic Finance Ministry,2012-12-07,,HIGH
+PEP-00018,,Dara Kade,JUR-021,FOREIGN,State Procurement Director,Synthetic Trade Ministry,2023-08-01,,MEDIUM
+PEP-00019,,Yana West,JUR-006,INTERNATIONAL_ORG,State Procurement Director,Synthetic Finance Ministry,2018-08-12,2020-10-04,MEDIUM
+PEP-00020,,Fara Orlov,JUR-008,FOREIGN,Deputy Minister,Synthetic Energy Ministry,2019-12-13,,MEDIUM
+PEP-00021,,Fara Rao,JUR-011,FOREIGN,Port Authority Chair,Synthetic Finance Ministry,2016-09-15,2020-07-13,HIGH
+PEP-00022,,Elian Hale,JUR-007,FOREIGN,Central Bank Advisor,Synthetic Interior Ministry,2023-01-02,,HIGH
+PEP-GT004,PER-GT004-PEP,Sena Malik,JUR-020,FOREIGN,Former Deputy Minister of Transport,Synthetic Transport Ministry,2016-05-01,2024-11-30,HIGH

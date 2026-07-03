@@ -1,0 +1,25 @@
+jurisdiction_code,jurisdiction_name,region,fatf_risk_tier,secrecy_score,tax_haven_flag,sanctions_exposure_flag,notes
+JUR-001,Asteria,Northern Markets,LOW,2,0,0,Transparent company registry and strong AML supervision.
+JUR-002,Borealis Union,Northern Markets,LOW,2,0,0,Stable banking sector and reliable beneficial ownership records.
+JUR-003,Caledon,Western Markets,LOW,3,0,0,Low corruption exposure and cooperative regulator.
+JUR-004,Deltora,Western Markets,LOW,3,0,0,Moderate trade volume with good registry access.
+JUR-005,Eastridge,Eastern Markets,LOW,3,0,0,Low sanctions exposure and strong customer due diligence rules.
+JUR-006,Finovia,Northern Markets,LOW,2,0,0,Mature financial sector and low secrecy risk.
+JUR-007,Garunda,Southern Markets,MEDIUM,5,0,0,Growing offshore services sector with some transparency gaps.
+JUR-008,Helios Republic,Southern Markets,MEDIUM,5,0,0,Higher corruption perception and uneven law enforcement.
+JUR-009,Ionia,Eastern Markets,MEDIUM,4,0,0,Regional trade hub with moderate AML controls.
+JUR-010,Jandor,Western Markets,MEDIUM,5,0,0,Company records are available but ownership updates can lag.
+JUR-011,Kestrel Isles,Offshore Centers,HIGH,9,1,1,Secrecy features and elevated sanctions-evasion typology risk.
+JUR-012,Lydora,Eastern Markets,MEDIUM,4,0,0,Fast-growing payment sector with moderate monitoring risk.
+JUR-013,Montara,Southern Markets,LOW,3,0,0,Transparent commercial registry and low predicate-crime exposure.
+JUR-014,Novara,Western Markets,MEDIUM,5,0,0,Complex company structures are common in cross-border trade.
+JUR-015,Ormond,Northern Markets,LOW,2,0,0,Low secrecy and robust supervision.
+JUR-016,Port Azure,Offshore Centers,HIGH,8,1,0,Offshore incorporation center with nominee-director services.
+JUR-017,Quisara,Eastern Markets,MEDIUM,6,0,1,High cash usage and exposure to regional sanctions corridors.
+JUR-018,Rivermark,Western Markets,LOW,3,0,0,Reliable tax and company record infrastructure.
+JUR-019,Solandra,Southern Markets,MEDIUM,5,0,0,Moderate risk due to trade-based money laundering exposure.
+JUR-020,Tarnovia,Eastern Markets,HIGH,7,0,1,Elevated sanctions exposure and weak ownership transparency.
+JUR-021,Umbra Cay,Offshore Centers,HIGH,10,1,1,"High secrecy, nominee ownership, and shell-company typologies."
+JUR-022,Vespera Freeport,Offshore Centers,HIGH,9,1,1,Free-trade zone with elevated layering and sanctions-evasion risk.
+JUR-023,Westhaven,Western Markets,LOW,2,0,0,Low-risk jurisdiction with reliable records.
+JUR-024,Zephyria,Southern Markets,MEDIUM,4,0,0,Medium-risk trade corridor with improving AML controls.

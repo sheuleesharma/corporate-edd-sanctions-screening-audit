@@ -1,0 +1,501 @@
+client_id,client_name,jurisdiction_name,client_jurisdiction_risk,legal_entity_type,industry,customer_segment,initial_risk_rating,composite_risk_score,calculated_risk_tier,shell_company_indicator_flag,max_ownership_depth,circular_ownership_flag,resolved_individual_owner_count,high_risk_owner_entity_count,high_risk_individual_owner_count,nominee_control_count,sanctions_match_count,pep_match_count,adverse_media_count,max_adverse_media_credibility,missing_doc_count,forged_doc_count,expired_doc_count,pending_or_rejected_doc_count,transaction_velocity_spike_months,value_spike_months,structuring_months,high_risk_corridor_months
+CL-GT001,Umbra Meridian Consulting Ltd,Umbra Cay,HIGH,LLC,Consulting,Private Investment Vehicle,HIGH,149,HIGH,1,2,0,1,1,1,2,0,0,1,0.91,1,0,2,1,0,0,0,6
+CL-00326,Juniper Commodities Pvt Ltd,Kestrel Isles,HIGH,Private Ltd,Technology Services,Corporate,HIGH,116,HIGH,0,1,0,4,0,0,0,0,1,0,0,0,1,3,0,0,0,0,0
+CL-GT002,Helix Trade Solutions Pvt Ltd,Novara,MEDIUM,Private Ltd,Import/Export,Trade Finance,MEDIUM,104,HIGH,0,3,1,2,3,2,0,0,0,0,0,0,0,3,0,0,1,0,0
+CL-GT003,Arden Medical Supply LLC,Ionia,MEDIUM,LLC,Medical Supplies,Corporate,MEDIUM,102,HIGH,0,1,0,2,0,1,0,1,0,0,0,0,0,4,1,0,0,0,0
+CL-GT004,Westbridge Infrastructure Group,Lydora,MEDIUM,Private Ltd,Infrastructure,Corporate,MEDIUM,98,HIGH,0,2,0,2,1,1,0,0,1,0,0,0,0,3,2,0,0,0,0
+CL-GT006,Pinnacle Retail Distribution Pvt Ltd,Caledon,LOW,Private Ltd,Wholesale Distribution,SME,LOW,95,HIGH,0,1,0,1,0,0,0,0,0,0,0,0,0,2,0,2,1,1,1
+CL-00403,Orchid Solutions Pvt Ltd,Jandor,MEDIUM,LLC,Import/Export,Trade Finance,MEDIUM,94,HIGH,0,3,0,3,0,1,0,0,0,0,0,1,0,3,0,0,0,1,0
+CL-00163,Orchid Capital Pvt Ltd,Quisara,MEDIUM,Private Ltd,E-commerce,SME,MEDIUM,83,HIGH,0,2,0,3,0,0,0,0,0,0,0,0,1,1,1,0,1,0,0
+CL-00122,Riverton Ventures LLC,Novara,MEDIUM,LLC,Consulting,SME,MEDIUM,78,HIGH,0,2,0,2,1,0,0,0,0,1,0.64,1,0,4,1,0,0,0,0
+CL-00312,Eastmark Industrial Ltd,Finovia,LOW,Partnership,Medical Supplies,SME,LOW,78,HIGH,0,3,0,2,1,0,0,0,0,0,0,0,1,2,0,0,0,0,0
+CL-00161,Quartz Trading S.A.,Westhaven,LOW,Private Ltd,Medical Supplies,SME,LOW,76,HIGH,0,3,0,4,0,0,0,0,1,0,0,0,0,2,1,0,0,0,0
+CL-00321,Talon Holdings LLC,Garunda,MEDIUM,LLC,Consulting,Corporate,MEDIUM,75,HIGH,0,2,0,2,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0
+CL-GT005,Cedar Maritime Services Ltd,Solandra,MEDIUM,Private Ltd,Shipping Services,Trade Finance,MEDIUM,74,HIGH,0,1,0,1,0,0,0,0,0,0,0,2,1,2,0,0,0,0,0
+CL-00410,Westbridge Industrial Pvt Ltd,Novara,MEDIUM,LLC,Import/Export,SME,MEDIUM,73,HIGH,0,2,0,2,1,1,0,0,0,0,0,1,0,3,1,0,0,0,0
+CL-00058,Bluegate Commodities LLC,Port Azure,HIGH,Private Ltd,Infrastructure,SME,HIGH,71,HIGH,0,1,0,2,0,0,0,0,0,0,0,0,1,3,0,0,0,0,0
+CL-00098,Unity Industrial S.A.,Kestrel Isles,HIGH,Private Ltd,Technology Services,Corporate,HIGH,71,HIGH,0,1,0,1,0,0,0,0,0,0,0,0,1,2,0,0,0,0,0
+CL-00253,Bluegate Technologies Group,Umbra Cay,HIGH,Private Ltd,Shipping Services,SME,HIGH,71,HIGH,0,1,0,1,0,0,0,0,0,0,0,0,1,3,0,0,0,0,0
+CL-00010,Quartz Services LLC,Finovia,LOW,LLP,Technology Services,SME,LOW,68,MEDIUM,0,3,0,4,0,0,0,0,1,0,0,0,0,3,0,0,0,0,0
+CL-00125,Crescent Ventures LLC,Eastridge,LOW,Private Ltd,Wholesale Distribution,Corporate,LOW,68,MEDIUM,0,1,0,2,0,0,0,0,0,0,0,1,1,3,0,0,0,0,0
+CL-00085,Juniper Solutions LLC,Ormond,LOW,Partnership,Real Estate,SME,LOW,66,MEDIUM,0,1,0,3,0,1,0,0,0,0,0,0,1,3,1,0,0,0,0
+CL-00113,Westbridge Consulting Partners,Montara,LOW,Private Ltd,Medical Supplies,SME,LOW,66,MEDIUM,0,1,0,2,0,1,0,0,0,0,0,0,1,4,1,0,0,0,0
+CL-00191,Futura Supply Partners,Finovia,LOW,Private Ltd,Real Estate,Corporate,LOW,66,MEDIUM,0,1,0,2,0,1,0,0,0,0,0,0,1,4,1,0,0,0,0
+CL-00423,Eastmark Ventures Pvt Ltd,Deltora,LOW,LLP,Shipping Services,SME,LOW,66,MEDIUM,0,1,0,2,0,0,0,0,0,1,0.59,1,0,3,1,0,1,0,0
+CL-00311,Quartz Exports Group,Solandra,MEDIUM,Private Ltd,Medical Supplies,SME,MEDIUM,65,MEDIUM,0,2,0,4,1,1,0,0,0,0,0,2,0,3,0,0,0,0,0
+CL-00019,Northstar Consulting Ltd,Novara,MEDIUM,LLC,Payment Services,SME,MEDIUM,64,MEDIUM,0,1,0,3,0,1,0,0,0,0,0,0,1,3,0,0,0,0,0
+CL-00025,Vector Technologies Ltd,Umbra Cay,HIGH,LLP,Wholesale Distribution,SME,HIGH,64,MEDIUM,0,1,0,3,0,1,0,0,0,0,0,0,0,3,1,0,1,0,0
+CL-00154,Ironvale Consulting LLC,Port Azure,HIGH,Trust,Mining Services,SME,HIGH,64,MEDIUM,0,3,0,2,0,1,0,0,0,0,0,0,0,4,1,0,0,0,0
+CL-00220,Lumen Ventures LLC,Kestrel Isles,HIGH,Partnership,Real Estate,SME,HIGH,64,MEDIUM,0,1,0,2,0,1,0,0,0,1,0.74,0,0,3,1,0,0,0,0
+CL-00347,Summit Holdings Ltd,Quisara,MEDIUM,Private Ltd,Logistics,Corporate,MEDIUM,64,MEDIUM,0,1,0,4,0,2,0,0,0,0,0,0,1,2,0,0,0,0,0
+CL-00409,Ironvale Holdings Pvt Ltd,Eastridge,LOW,LLP,Medical Supplies,Corporate,LOW,64,MEDIUM,0,2,0,3,0,1,0,0,0,0,0,0,1,2,0,0,0,0,0
+CL-00158,Vector Trading Ltd,Ormond,LOW,LLC,Construction,Private Investment Vehicle,LOW,63,MEDIUM,1,1,0,1,0,0,0,0,0,0,0,1,0,3,0,0,1,0,0
+CL-00182,Bluegate Distribution Ltd,Rivermark,LOW,Trust,Shipping Services,SME,LOW,63,MEDIUM,0,3,0,2,2,2,0,0,0,2,0.88,0,0,5,0,0,0,0,0
+CL-00202,Orchid Advisory S.A.,Asteria,LOW,LLP,Payment Services,Corporate,LOW,63,MEDIUM,0,1,0,1,0,0,0,0,0,0,0,0,0,3,1,0,0,1,1
+CL-00211,Orchid Supply S.A.,Caledon,LOW,Private Ltd,Agriculture,Trade Finance,LOW,63,MEDIUM,0,1,0,2,0,0,0,0,0,0,0,1,0,4,0,0,0,1,0
+CL-00266,Westbridge Exports LLC,Montara,LOW,LLP,Manufacturing,SME,LOW,63,MEDIUM,0,1,0,2,0,0,0,0,0,0,0,0,1,5,0,0,1,0,0
+CL-00374,Beacon Industrial Group,Westhaven,LOW,Private Ltd,Technology Services,Corporate,LOW,63,MEDIUM,0,3,0,3,0,0,0,0,0,0,0,0,1,3,0,0,0,0,0
+CL-00155,Bluegate Holdings Group,Zephyria,MEDIUM,LLP,Medical Supplies,SME,MEDIUM,62,MEDIUM,0,1,0,3,0,1,0,0,0,2,0.81,0,0,3,1,0,1,0,0
+CL-00300,Ironvale Holdings Partners,Montara,LOW,Private Ltd,Logistics,Trade Finance,LOW,62,MEDIUM,0,2,0,3,1,1,0,0,0,1,0.9,0,0,5,1,0,0,0,0
+CL-00101,Keystone Logistics LLC,Westhaven,LOW,Partnership,Logistics,SME,LOW,61,MEDIUM,0,3,0,2,1,0,0,0,0,0,0,0,0,3,1,0,1,0,0
+CL-00078,Summit Exports Ltd,Kestrel Isles,HIGH,LLC,Consulting,Corporate,HIGH,59,MEDIUM,0,1,0,2,0,0,0,0,0,0,0,1,0,2,1,0,0,0,0
+CL-00127,Dorian Services S.A.,Novara,MEDIUM,Private Ltd,Agriculture,SME,MEDIUM,59,MEDIUM,0,3,0,4,0,1,0,0,0,0,0,1,0,3,0,0,0,0,0
+CL-00188,Unity Distribution Partners,Tarnovia,HIGH,LLC,Consulting,Trade Finance,HIGH,59,MEDIUM,0,2,0,3,0,1,0,0,0,0,0,1,0,2,0,0,0,0,0
+CL-00226,Unity Services Ltd,Garunda,MEDIUM,Private Ltd,Manufacturing,SME,MEDIUM,59,MEDIUM,0,3,0,3,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0
+CL-00413,Eastmark Supply Ltd,Asteria,LOW,LLC,Consulting,Corporate,LOW,59,MEDIUM,0,2,0,3,0,1,0,0,0,0,0,1,0,2,0,0,1,0,0
+CL-00420,Vector Logistics Ltd,Ormond,LOW,Private Ltd,Import/Export,Corporate,LOW,59,MEDIUM,0,2,0,3,0,1,0,0,0,0,0,0,0,3,0,0,0,1,0
+CL-00491,Apex Consulting LLC,Zephyria,MEDIUM,LLC,Construction,Corporate,MEDIUM,59,MEDIUM,0,1,0,2,0,1,0,0,0,1,0.75,1,0,3,0,0,0,0,0
+CL-00289,Dorian Consulting Pvt Ltd,Asteria,LOW,LLC,Manufacturing,Trade Finance,LOW,58,MEDIUM,0,1,0,2,0,1,0,0,0,0,0,0,1,4,0,0,0,0,0
+CL-00346,Meridian Consulting Ltd,Borealis Union,LOW,Trust,Real Estate,SME,LOW,58,MEDIUM,0,3,0,2,0,0,0,0,0,0,0,1,0,4,0,0,1,0,0
+CL-00414,Westbridge Exports Pvt Ltd,Westhaven,LOW,Trust,Mining Services,SME,LOW,58,MEDIUM,0,1,0,4,0,1,0,0,0,0,0,0,1,2,0,0,0,0,0
+CL-00013,Dorian Trading Partners,Rivermark,LOW,Private Ltd,Infrastructure,SME,LOW,57,MEDIUM,0,2,0,4,0,0,0,0,0,0,0,1,0,3,1,0,1,0,0
+CL-00036,Apex Supply Group,Borealis Union,LOW,Private Ltd,Infrastructure,Corporate,LOW,57,MEDIUM,0,2,0,3,0,0,0,0,0,0,0,0,0,3,1,0,0,1,0
+CL-00431,Meridian Ventures Pvt Ltd,Kestrel Isles,HIGH,LLP,Payment Services,Private Investment Vehicle,HIGH,57,MEDIUM,1,2,0,2,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00246,Keystone Logistics Group,Montara,LOW,Partnership,E-commerce,SME,LOW,56,MEDIUM,0,3,0,2,1,1,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00304,Harbor Distribution S.A.,Umbra Cay,HIGH,LLC,Consulting,SME,HIGH,56,MEDIUM,0,1,0,4,0,2,0,0,0,1,0.78,0,0,5,0,0,0,0,0
+CL-00075,Riverton Services Partners,Umbra Cay,HIGH,LLP,Agriculture,Trade Finance,HIGH,55,MEDIUM,0,2,0,4,0,2,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00205,Unity Capital Ltd,Quisara,MEDIUM,Partnership,Payment Services,Corporate,MEDIUM,55,MEDIUM,0,2,0,2,0,0,0,0,0,3,0.7,1,0,3,0,0,0,0,0
+CL-00042,Summit Supply Partners,Quisara,MEDIUM,LLC,Mining Services,Corporate,MEDIUM,54,MEDIUM,0,1,0,1,0,0,0,0,0,0,0,0,1,4,0,0,0,0,0
+CL-00144,Lumen Ventures Pvt Ltd,Asteria,LOW,Private Ltd,Real Estate,SME,LOW,54,MEDIUM,0,2,0,2,0,0,0,0,0,0,0,0,1,3,0,0,0,0,0
+CL-00185,Westbridge Advisory Pvt Ltd,Westhaven,LOW,Private Ltd,Logistics,Corporate,LOW,54,MEDIUM,0,2,0,4,0,0,0,0,0,0,0,0,1,4,0,0,0,0,0
+CL-00209,Orchid Holdings Pvt Ltd,Eastridge,LOW,Private Ltd,Consulting,SME,LOW,54,MEDIUM,0,2,0,4,0,0,0,0,0,0,0,0,1,2,0,0,0,0,0
+CL-00383,Bluegate Commodities Group,Deltora,LOW,Trust,Technology Services,SME,LOW,54,MEDIUM,0,2,0,4,0,0,0,0,0,0,0,0,1,4,0,0,0,0,0
+CL-00444,Northstar Commodities Pvt Ltd,Vespera Freeport,HIGH,LLC,Technology Services,Corporate,HIGH,54,MEDIUM,0,1,0,3,0,0,0,0,0,1,0.86,0,0,3,2,0,0,0,0
+CL-00104,Northstar Industrial Group,Finovia,LOW,Private Ltd,Manufacturing,Corporate,LOW,53,MEDIUM,0,1,0,3,0,1,0,0,0,0,0,0,0,3,0,0,0,1,0
+CL-00172,Pinnacle Technologies Partners,Borealis Union,LOW,Private Ltd,Consulting,Trade Finance,LOW,53,MEDIUM,0,1,0,4,0,1,0,0,0,1,0.8,1,0,2,0,0,0,0,0
+CL-00486,Lumen Advisory Pvt Ltd,Eastridge,LOW,LLP,Medical Supplies,SME,LOW,53,MEDIUM,0,3,0,3,1,0,0,0,0,1,0.86,0,0,3,0,0,0,0,0
+CL-00221,Meridian Logistics Ltd,Finovia,LOW,LLC,Import/Export,Trade Finance,LOW,52,MEDIUM,0,2,0,4,0,1,0,0,0,0,0,1,0,3,1,0,0,0,0
+CL-00348,Eastmark Supply LLC,Novara,MEDIUM,LLC,Real Estate,Private Investment Vehicle,MEDIUM,52,MEDIUM,0,3,0,2,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+CL-00009,Ironvale Logistics Pvt Ltd,Vespera Freeport,HIGH,Private Ltd,Logistics,SME,HIGH,51,MEDIUM,0,1,0,3,0,0,0,0,0,0,0,1,0,4,0,0,0,0,0
+CL-00018,Unity Ventures Group,Ionia,MEDIUM,Partnership,Wholesale Distribution,Private Investment Vehicle,MEDIUM,50,MEDIUM,0,2,0,4,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0
+CL-00280,Crescent Commodities LLC,Eastridge,LOW,Private Ltd,Manufacturing,SME,LOW,49,MEDIUM,0,2,0,4,0,0,0,0,0,0,0,1,0,4,0,0,1,0,0
+CL-00296,Unity Technologies Pvt Ltd,Finovia,LOW,Private Ltd,Real Estate,SME,LOW,49,MEDIUM,0,2,0,2,1,0,0,0,0,0,0,2,0,1,0,0,0,0,0
+CL-00006,Juniper Ventures LLC,Asteria,LOW,LLP,Mining Services,Corporate,LOW,48,MEDIUM,0,1,0,3,0,0,0,0,0,0,0,0,1,3,0,0,0,0,0
+CL-00061,Ironvale Solutions Pvt Ltd,Westhaven,LOW,LLC,Real Estate,SME,LOW,48,MEDIUM,0,1,0,2,0,0,0,0,0,0,0,0,1,2,0,0,0,0,0
+CL-00076,Lumen Consulting Ltd,Ormond,LOW,LLP,Wholesale Distribution,SME,LOW,48,MEDIUM,0,1,0,1,0,0,0,0,0,0,0,0,1,3,0,0,0,0,0
+CL-00153,Futura Commodities Pvt Ltd,Asteria,LOW,Private Ltd,Mining Services,SME,LOW,48,MEDIUM,0,1,0,2,0,0,0,0,0,0,0,0,1,4,0,0,0,0,0
+CL-00168,Pinnacle Holdings LLC,Rivermark,LOW,Private Ltd,Real Estate,Trade Finance,LOW,48,MEDIUM,0,1,0,2,0,0,0,0,0,0,0,0,1,2,0,0,0,0,0
+CL-00175,Juniper Ventures Partners,Tarnovia,HIGH,Trust,Wholesale Distribution,SME,HIGH,48,MEDIUM,0,1,0,3,0,1,0,0,0,1,0.9,0,0,3,0,0,0,0,0
+CL-00239,Summit Advisory Ltd,Borealis Union,LOW,LLC,Real Estate,Private Investment Vehicle,LOW,48,MEDIUM,0,1,0,2,0,0,0,0,0,0,0,0,1,3,0,0,0,0,0
+CL-00244,Crescent Trading S.A.,Eastridge,LOW,Private Ltd,Construction,SME,LOW,48,MEDIUM,0,3,0,2,1,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00325,Quartz Ventures S.A.,Ormond,LOW,Private Ltd,Infrastructure,SME,LOW,48,MEDIUM,0,3,0,2,1,1,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00451,Bluegate Industrial Group,Caledon,LOW,LLP,Real Estate,Private Investment Vehicle,LOW,48,MEDIUM,0,3,0,4,1,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00461,Vector Exports Partners,Finovia,LOW,LLC,Real Estate,Corporate,LOW,48,MEDIUM,0,3,0,4,0,1,0,0,0,0,0,0,0,3,0,0,1,0,0
+CL-00053,Orchid Logistics Group,Novara,MEDIUM,LLC,Shipping Services,SME,MEDIUM,47,MEDIUM,0,1,0,3,0,1,0,0,0,1,0.69,0,0,3,2,0,0,0,0
+CL-00297,Eastmark Consulting Ltd,Montara,LOW,Private Ltd,Shipping Services,SME,LOW,47,MEDIUM,0,2,0,4,0,1,0,0,0,0,0,0,0,3,1,0,1,0,0
+CL-00194,Quartz Technologies Group,Westhaven,LOW,Private Ltd,Real Estate,SME,LOW,46,MEDIUM,0,3,0,3,1,0,0,0,0,0,0,0,0,5,1,0,0,0,0
+CL-00301,Futura Holdings S.A.,Finovia,LOW,Private Ltd,Real Estate,SME,LOW,46,MEDIUM,0,1,0,4,0,1,0,0,0,0,0,1,0,3,1,0,0,0,0
+CL-00333,Meridian Solutions Group,Montara,LOW,LLC,Agriculture,SME,LOW,46,MEDIUM,0,3,0,3,0,0,0,0,0,0,0,0,0,3,1,0,1,0,0
+CL-00339,Bluegate Logistics S.A.,Ormond,LOW,Private Ltd,Construction,Corporate,LOW,46,MEDIUM,0,1,0,1,0,1,0,0,0,0,0,1,0,2,1,0,0,0,0
+CL-00357,Juniper Logistics Group,Eastridge,LOW,LLC,Agriculture,Trade Finance,LOW,46,MEDIUM,0,1,0,4,0,1,0,0,0,0,0,1,0,2,1,0,0,0,0
+CL-00442,Meridian Industrial Pvt Ltd,Ormond,LOW,Private Ltd,Logistics,SME,LOW,46,MEDIUM,0,3,0,2,0,0,0,0,0,0,0,0,0,3,1,0,1,0,0
+CL-00258,Eastmark Holdings Group,Jandor,MEDIUM,Private Ltd,Mining Services,Corporate,MEDIUM,45,MEDIUM,0,2,0,3,1,1,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00386,Orchid Trading Partners,Garunda,MEDIUM,Private Ltd,Manufacturing,Trade Finance,MEDIUM,45,MEDIUM,0,2,0,2,0,1,0,0,0,1,0.49,0,0,4,0,0,0,0,0
+CL-00400,Harbor Logistics Pvt Ltd,Ionia,MEDIUM,Private Ltd,Import/Export,Trade Finance,MEDIUM,45,MEDIUM,0,2,0,4,0,1,0,0,0,1,0.45,0,0,4,0,0,0,0,0
+CL-00450,Summit Logistics Ltd,Helios Republic,MEDIUM,LLP,E-commerce,SME,MEDIUM,45,MEDIUM,0,2,0,3,1,1,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00001,Meridian Services Group,Lydora,MEDIUM,Private Ltd,Construction,SME,MEDIUM,44,MEDIUM,0,3,0,2,1,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00216,Vector Commodities Ltd,Quisara,MEDIUM,Partnership,Real Estate,Corporate,MEDIUM,44,MEDIUM,0,1,0,1,0,1,0,0,0,0,0,1,0,4,0,0,0,0,0
+CL-00353,Keystone Industrial LLC,Montara,LOW,LLP,Payment Services,SME,LOW,44,MEDIUM,0,2,0,3,1,0,0,0,0,0,0,0,0,2,0,0,1,0,0
+CL-00407,Beacon Trading LLC,Montara,LOW,Trust,Construction,Private Investment Vehicle,LOW,44,MEDIUM,0,2,0,4,1,0,0,0,0,1,0.6,0,0,4,0,0,0,0,0
+CL-00424,Pinnacle Supply Pvt Ltd,Helios Republic,MEDIUM,LLP,Medical Supplies,Trade Finance,MEDIUM,44,MEDIUM,0,1,0,4,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0
+CL-00472,Juniper Consulting S.A.,Zephyria,MEDIUM,Trust,Construction,SME,MEDIUM,44,MEDIUM,0,1,0,4,0,1,0,0,0,0,0,1,0,4,0,0,0,0,0
+CL-00482,Apex Ventures Group,Borealis Union,LOW,Private Ltd,Agriculture,SME,LOW,44,MEDIUM,0,2,0,3,0,2,0,0,0,0,0,1,0,2,0,0,0,0,0
+CL-00484,Meridian Trading Group,Deltora,LOW,LLP,Mining Services,Trade Finance,LOW,44,MEDIUM,0,2,0,3,0,3,0,0,0,0,0,1,0,2,0,0,0,0,0
+CL-00494,Futura Logistics Partners,Jandor,MEDIUM,Private Ltd,Import/Export,Corporate,MEDIUM,44,MEDIUM,0,3,0,2,0,0,0,0,0,1,0.66,0,0,4,0,0,0,0,0
+CL-00046,Orchid Services S.A.,Rivermark,LOW,Private Ltd,Import/Export,Trade Finance,LOW,43,MEDIUM,0,1,0,4,0,0,0,0,0,1,0.47,1,0,2,0,0,0,0,0
+CL-00064,Bluegate Exports Ltd,Westhaven,LOW,Private Ltd,Import/Export,Corporate,LOW,43,MEDIUM,0,3,0,3,0,0,0,0,0,0,0,1,0,2,0,0,0,0,0
+CL-00067,Eastmark Distribution Ltd,Westhaven,LOW,LLP,Payment Services,Trade Finance,LOW,43,MEDIUM,0,1,0,4,0,0,0,0,0,1,0.47,1,0,3,0,0,0,0,0
+CL-00234,Dorian Technologies Ltd,Ionia,MEDIUM,LLC,Real Estate,SME,MEDIUM,43,MEDIUM,0,2,0,3,1,0,0,0,0,0,0,0,0,2,1,0,0,0,0
+CL-00250,Meridian Capital S.A.,Montara,LOW,LLC,Wholesale Distribution,Corporate,LOW,43,MEDIUM,0,1,0,2,0,0,0,0,0,0,0,0,0,2,0,0,0,1,0
+CL-00271,Crescent Commodities S.A.,Caledon,LOW,Private Ltd,Logistics,Corporate,LOW,43,MEDIUM,0,3,0,3,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0
+CL-00062,Ironvale Consulting LLC,Jandor,MEDIUM,LLC,E-commerce,SME,MEDIUM,42,MEDIUM,0,1,0,3,0,0,0,0,0,0,0,1,0,3,2,0,0,0,0
+CL-00262,Arden Trading Ltd,Borealis Union,LOW,LLP,Payment Services,SME,LOW,42,MEDIUM,0,2,0,4,0,0,0,0,0,0,0,1,0,2,1,0,0,0,0
+CL-00344,Unity Supply Partners,Montara,LOW,LLP,E-commerce,SME,LOW,42,MEDIUM,0,2,0,2,0,0,0,0,0,0,0,1,0,3,1,0,0,0,0
+CL-00077,Talon Distribution Group,Caledon,LOW,Private Ltd,Agriculture,SME,LOW,41,MEDIUM,0,1,0,3,0,1,0,0,0,1,0.69,0,0,1,1,0,0,0,0
+CL-00090,Juniper Consulting LLC,Kestrel Isles,HIGH,LLC,Real Estate,Private Investment Vehicle,HIGH,41,MEDIUM,0,1,0,4,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+CL-00159,Apex Industrial Partners,Westhaven,LOW,Private Ltd,Technology Services,SME,LOW,41,MEDIUM,0,1,0,4,0,1,0,0,0,0,0,0,0,2,1,0,1,0,0
+CL-00227,Pinnacle Distribution Pvt Ltd,Vespera Freeport,HIGH,LLC,Logistics,Corporate,HIGH,41,MEDIUM,0,1,0,3,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00265,Pinnacle Ventures Ltd,Vespera Freeport,HIGH,Partnership,Wholesale Distribution,Trade Finance,HIGH,41,MEDIUM,0,1,0,4,0,1,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00310,Northstar Capital LLC,Asteria,LOW,Private Ltd,Real Estate,SME,LOW,41,MEDIUM,0,3,0,4,0,1,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00429,Vector Exports Group,Westhaven,LOW,LLP,Consulting,SME,LOW,41,MEDIUM,0,1,0,3,0,1,0,0,0,1,0.58,0,0,4,1,0,0,0,0
+CL-00365,Vector Supply S.A.,Novara,MEDIUM,Private Ltd,Logistics,SME,MEDIUM,40,MEDIUM,0,2,0,3,0,0,0,0,0,0,0,1,0,2,0,0,0,0,0
+CL-00008,Talon Distribution Group,Caledon,LOW,LLC,Construction,SME,LOW,39,MEDIUM,0,2,0,2,0,1,0,0,0,1,0.69,0,0,3,0,0,0,0,0
+CL-00016,Ironvale Ventures Partners,Solandra,MEDIUM,LLC,Wholesale Distribution,SME,MEDIUM,39,MEDIUM,0,1,0,4,0,2,0,0,0,1,0.54,0,0,4,0,0,0,0,0
+CL-00021,Meridian Commodities Group,Eastridge,LOW,Private Ltd,Construction,SME,LOW,39,MEDIUM,0,2,0,4,0,1,0,0,0,1,0.75,0,0,3,0,0,0,0,0
+CL-00072,Beacon Technologies Pvt Ltd,Kestrel Isles,HIGH,Partnership,Technology Services,SME,HIGH,39,MEDIUM,0,1,0,4,0,0,0,0,0,0,0,0,0,3,2,0,0,0,0
+CL-00086,Northstar Advisory S.A.,Borealis Union,LOW,LLC,Mining Services,SME,LOW,39,MEDIUM,0,2,0,4,0,1,0,0,0,0,0,0,0,4,0,0,1,0,0
+CL-00097,Bluegate Advisory Group,Caledon,LOW,LLC,Wholesale Distribution,Corporate,LOW,39,MEDIUM,0,2,0,3,0,1,0,0,0,2,0.81,0,0,4,0,0,0,0,0
+CL-00157,Pinnacle Logistics LLC,Asteria,LOW,Private Ltd,Medical Supplies,Corporate,LOW,39,MEDIUM,0,2,0,3,0,1,0,0,0,0,0,0,0,3,0,0,1,0,0
+CL-00222,Lumen Services Pvt Ltd,Quisara,MEDIUM,Private Ltd,Import/Export,Private Investment Vehicle,MEDIUM,39,MEDIUM,0,1,0,3,0,1,0,0,0,0,0,0,0,3,0,0,1,0,0
+CL-00249,Keystone Holdings LLC,Vespera Freeport,HIGH,Private Ltd,Consulting,Corporate,HIGH,39,MEDIUM,0,1,0,1,0,0,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00306,Talon Supply Partners,Rivermark,LOW,Private Ltd,Infrastructure,SME,LOW,39,MEDIUM,0,2,0,4,0,1,0,0,0,1,0.89,0,0,3,0,0,0,0,0
+CL-00313,Lumen Minerals Group,Zephyria,MEDIUM,Partnership,Mining Services,SME,MEDIUM,39,MEDIUM,0,1,0,2,0,1,0,0,0,1,0.75,0,0,4,0,0,0,0,0
+CL-00349,Northstar Commodities Pvt Ltd,Rivermark,LOW,Private Ltd,Agriculture,SME,LOW,39,MEDIUM,0,2,0,3,0,1,0,0,0,1,0.86,0,0,4,0,0,0,0,0
+CL-00376,Keystone Advisory S.A.,Novara,MEDIUM,Partnership,Medical Supplies,Trade Finance,MEDIUM,39,MEDIUM,0,3,0,4,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00416,Eastmark Minerals Ltd,Zephyria,MEDIUM,LLC,Import/Export,SME,MEDIUM,39,MEDIUM,0,1,0,3,0,1,0,0,0,0,0,0,0,5,0,0,1,0,0
+CL-00435,Riverton Services LLC,Rivermark,LOW,Private Ltd,Wholesale Distribution,SME,LOW,39,MEDIUM,0,2,0,4,1,1,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00470,Riverton Supply LLC,Caledon,LOW,Private Ltd,Agriculture,Trade Finance,LOW,39,MEDIUM,0,2,0,3,0,1,0,0,0,0,0,0,0,2,0,0,1,0,0
+CL-00476,Keystone Solutions S.A.,Umbra Cay,HIGH,LLC,Shipping Services,SME,HIGH,39,MEDIUM,0,1,0,1,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0
+CL-00003,Talon Commodities Ltd,Asteria,LOW,LLC,Technology Services,SME,LOW,38,MEDIUM,0,3,0,2,1,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00005,Dorian Advisory Ltd,Finovia,LOW,Private Ltd,Wholesale Distribution,Trade Finance,LOW,38,MEDIUM,0,3,0,3,0,0,0,0,0,0,0,0,0,2,0,0,1,0,0
+CL-00012,Riverton Commodities Group,Deltora,LOW,LLC,Technology Services,SME,LOW,38,MEDIUM,0,1,0,2,0,1,0,0,0,0,0,1,0,3,0,0,0,0,0
+CL-00059,Talon Exports Pvt Ltd,Asteria,LOW,Private Ltd,Infrastructure,Private Investment Vehicle,LOW,38,MEDIUM,0,1,0,4,0,2,0,0,0,0,0,1,0,2,0,0,0,0,0
+CL-00091,Keystone Services Group,Eastridge,LOW,Trust,Real Estate,SME,LOW,38,MEDIUM,0,1,0,3,0,0,0,0,0,1,0.79,0,0,4,0,0,1,0,0
+CL-00186,Bluegate Exports Pvt Ltd,Deltora,LOW,LLC,Import/Export,SME,LOW,38,MEDIUM,0,3,0,3,0,0,0,0,0,0,0,0,0,4,0,0,1,0,0
+CL-00276,Northstar Distribution S.A.,Deltora,LOW,Private Ltd,Medical Supplies,SME,LOW,38,MEDIUM,0,1,0,4,0,1,0,0,0,0,0,1,0,2,0,0,0,0,0
+CL-00316,Quartz Solutions Partners,Deltora,LOW,LLC,E-commerce,Trade Finance,LOW,38,MEDIUM,0,1,0,3,0,1,0,0,0,0,0,1,0,4,0,0,0,0,0
+CL-00352,Orchid Consulting Group,Asteria,LOW,LLC,E-commerce,Corporate,LOW,38,MEDIUM,0,1,0,3,0,1,0,0,0,0,0,2,0,3,0,0,0,0,0
+CL-00428,Crescent Distribution Partners,Rivermark,LOW,Trust,Real Estate,SME,LOW,38,MEDIUM,0,3,0,4,0,0,0,0,0,0,0,0,0,4,0,0,1,0,0
+CL-00449,Dorian Minerals Group,Asteria,LOW,Trust,Payment Services,SME,LOW,38,MEDIUM,0,1,0,4,0,1,0,0,0,0,0,1,0,3,0,0,0,0,0
+CL-00490,Juniper Industrial S.A.,Eastridge,LOW,Trust,E-commerce,Trade Finance,LOW,38,MEDIUM,0,3,0,4,1,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00232,Dorian Trading Pvt Ltd,Helios Republic,MEDIUM,Partnership,Infrastructure,SME,MEDIUM,37,MEDIUM,0,1,0,2,0,0,0,0,0,1,0.53,0,0,3,1,0,0,0,0
+CL-00277,Westbridge Services Pvt Ltd,Novara,MEDIUM,Private Ltd,E-commerce,SME,MEDIUM,37,MEDIUM,0,3,0,4,0,0,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00295,Futura Commodities S.A.,Lydora,MEDIUM,Private Ltd,Manufacturing,SME,MEDIUM,37,MEDIUM,0,1,0,2,0,0,0,0,0,0,0,0,0,1,1,0,1,0,0
+CL-00315,Quartz Trading Partners,Ormond,LOW,LLP,Consulting,Corporate,LOW,37,MEDIUM,0,2,0,3,0,0,0,0,0,0,0,0,0,3,1,0,1,0,0
+CL-00336,Northstar Holdings S.A.,Jandor,MEDIUM,LLP,Wholesale Distribution,SME,MEDIUM,37,MEDIUM,0,3,0,2,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+CL-00362,Orchid Technologies Pvt Ltd,Caledon,LOW,Private Ltd,Manufacturing,SME,LOW,37,MEDIUM,0,2,0,2,1,0,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00367,Vector Distribution S.A.,Helios Republic,MEDIUM,Trust,Technology Services,SME,MEDIUM,37,MEDIUM,0,1,0,4,0,0,0,0,0,1,0.55,0,0,4,1,0,0,0,0
+CL-00369,Beacon Holdings Group,Borealis Union,LOW,Trust,Wholesale Distribution,SME,LOW,37,MEDIUM,0,2,0,2,0,0,0,0,0,1,0.84,0,0,3,1,0,0,0,0
+CL-00464,Harbor Distribution Pvt Ltd,Eastridge,LOW,Private Ltd,Wholesale Distribution,SME,LOW,37,MEDIUM,0,2,0,2,0,0,0,0,0,1,0.9,0,0,2,1,0,0,0,0
+CL-00263,Cedar Capital S.A.,Montara,LOW,LLP,Payment Services,SME,LOW,36,MEDIUM,0,1,0,2,0,0,0,0,0,0,0,1,0,3,1,0,0,0,0
+CL-00324,Beacon Solutions Group,Rivermark,LOW,LLC,Agriculture,Corporate,LOW,36,MEDIUM,0,1,0,4,0,0,0,0,0,0,0,1,0,2,1,0,0,0,0
+CL-00026,Crescent Advisory S.A.,Lydora,MEDIUM,Private Ltd,Medical Supplies,SME,MEDIUM,35,MEDIUM,0,2,0,3,0,0,0,0,0,1,0.66,0,0,3,0,0,0,0,0
+CL-00229,Cedar Capital LLC,Helios Republic,MEDIUM,Private Ltd,Real Estate,SME,MEDIUM,35,MEDIUM,0,2,0,3,0,0,0,0,0,1,0.82,0,0,1,0,0,0,0,0
+CL-00299,Meridian Logistics Partners,Zephyria,MEDIUM,Private Ltd,Technology Services,SME,MEDIUM,35,MEDIUM,0,2,0,4,0,0,0,0,0,1,0.83,0,0,3,0,0,0,0,0
+CL-00338,Riverton Consulting Ltd,Garunda,MEDIUM,Private Ltd,Logistics,SME,MEDIUM,35,MEDIUM,0,2,0,3,0,0,0,0,0,1,0.72,0,0,2,0,0,0,0,0
+CL-00375,Harbor Industrial LLC,Zephyria,MEDIUM,Private Ltd,Medical Supplies,Trade Finance,MEDIUM,35,MEDIUM,0,2,0,2,0,0,0,0,0,1,0.55,0,0,4,0,0,0,0,0
+CL-00002,Crescent Minerals S.A.,Garunda,MEDIUM,Private Ltd,Shipping Services,SME,MEDIUM,34,LOW,0,1,0,3,0,0,0,0,0,0,0,1,0,3,0,0,0,0,0
+CL-00133,Harbor Ventures Group,Deltora,LOW,LLC,Payment Services,SME,LOW,34,LOW,0,2,0,3,0,0,0,0,0,0,0,1,0,3,0,0,0,0,0
+CL-00152,Apex Industrial Pvt Ltd,Helios Republic,MEDIUM,Private Ltd,Medical Supplies,SME,MEDIUM,34,LOW,0,1,0,2,0,0,0,0,0,0,0,1,0,2,0,0,0,0,0
+CL-00198,Orchid Services Partners,Jandor,MEDIUM,Private Ltd,Consulting,SME,MEDIUM,34,LOW,0,1,0,1,0,0,0,0,0,0,0,1,0,3,0,0,0,0,0
+CL-00259,Riverton Advisory Partners,Zephyria,MEDIUM,Private Ltd,Real Estate,SME,MEDIUM,34,LOW,0,1,0,3,0,0,0,0,0,0,0,1,0,2,0,0,0,0,0
+CL-00317,Ironvale Technologies Group,Lydora,MEDIUM,LLC,Agriculture,Corporate,MEDIUM,34,LOW,0,1,0,4,0,0,0,0,0,0,0,1,0,3,0,0,0,0,0
+CL-00402,Quartz Technologies S.A.,Caledon,LOW,LLP,Infrastructure,SME,LOW,34,LOW,0,2,0,3,0,0,0,0,0,0,0,1,0,2,0,0,0,0,0
+CL-00453,Arden Distribution Ltd,Finovia,LOW,Private Ltd,Medical Supplies,Private Investment Vehicle,LOW,34,LOW,0,2,0,3,0,0,0,0,0,0,0,1,0,4,0,0,0,0,0
+CL-00081,Westbridge Trading LLC,Rivermark,LOW,Partnership,Consulting,SME,LOW,33,LOW,0,3,0,4,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00110,Meridian Ventures Group,Ormond,LOW,LLC,Infrastructure,SME,LOW,33,LOW,0,1,0,2,0,1,0,0,0,1,0.47,0,0,2,0,0,0,0,0
+CL-00136,Summit Consulting LLC,Montara,LOW,Partnership,E-commerce,SME,LOW,33,LOW,0,1,0,4,0,1,0,0,0,1,0.88,0,0,2,0,0,0,0,0
+CL-00142,Futura Exports LLC,Rivermark,LOW,Private Ltd,Import/Export,SME,LOW,33,LOW,0,1,0,3,0,1,0,0,0,1,0.71,0,0,2,0,0,0,0,0
+CL-00176,Talon Logistics Ltd,Borealis Union,LOW,Private Ltd,Consulting,SME,LOW,33,LOW,0,1,0,4,0,1,0,0,0,1,0.68,0,0,5,0,0,0,0,0
+CL-00190,Bluegate Trading LLC,Westhaven,LOW,LLC,Import/Export,SME,LOW,33,LOW,0,1,0,2,0,1,0,0,0,1,0.9,0,0,5,0,0,0,0,0
+CL-00192,Vector Minerals LLC,Deltora,LOW,Private Ltd,Construction,SME,LOW,33,LOW,0,1,0,4,0,1,0,0,0,0,0,0,0,3,0,0,1,0,0
+CL-00225,Riverton Commodities LLC,Eastridge,LOW,Trust,Wholesale Distribution,SME,LOW,33,LOW,0,1,0,2,0,1,0,0,0,0,0,0,0,5,0,0,1,0,0
+CL-00384,Meridian Exports S.A.,Caledon,LOW,Private Ltd,Medical Supplies,Trade Finance,LOW,33,LOW,0,1,0,3,0,1,0,0,0,1,0.86,0,0,3,0,0,0,0,0
+CL-00405,Quartz Minerals Partners,Asteria,LOW,Trust,Import/Export,SME,LOW,33,LOW,0,1,0,4,0,1,0,0,0,0,0,0,0,5,0,0,1,0,0
+CL-00032,Westbridge Services LLC,Caledon,LOW,Private Ltd,Technology Services,SME,LOW,32,LOW,0,2,0,3,0,1,0,0,0,0,0,0,0,4,1,0,0,0,0
+CL-00057,Cedar Solutions Group,Montara,LOW,Trust,Agriculture,SME,LOW,32,LOW,0,2,0,4,0,2,0,0,0,0,0,0,0,4,2,0,0,0,0
+CL-00084,Arden Supply Group,Zephyria,MEDIUM,Trust,Infrastructure,SME,MEDIUM,32,LOW,0,1,0,2,0,1,0,0,0,0,0,0,0,2,1,0,0,0,0
+CL-00095,Quartz Services S.A.,Solandra,MEDIUM,LLC,Technology Services,SME,MEDIUM,32,LOW,0,1,0,2,0,1,0,0,0,0,0,0,0,1,1,0,0,0,0
+CL-00126,Bluegate Distribution Partners,Montara,LOW,LLC,E-commerce,Trade Finance,LOW,32,LOW,0,2,0,4,0,1,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00145,Juniper Exports S.A.,Helios Republic,MEDIUM,Partnership,Infrastructure,SME,MEDIUM,32,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00184,Cedar Minerals Pvt Ltd,Deltora,LOW,LLC,Shipping Services,SME,LOW,32,LOW,0,2,0,4,0,1,0,0,0,0,0,0,0,1,2,0,0,0,0
+CL-00228,Orchid Exports LLC,Rivermark,LOW,LLC,Import/Export,Corporate,LOW,32,LOW,0,2,0,4,0,1,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00463,Juniper Technologies Partners,Deltora,LOW,LLP,Logistics,SME,LOW,32,LOW,0,2,0,4,0,2,0,0,0,0,0,0,0,2,1,0,0,0,0
+CL-00015,Pinnacle Logistics LLC,Tarnovia,HIGH,Private Ltd,Medical Supplies,SME,HIGH,31,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,2,1,0,0,0,0
+CL-00028,Harbor Advisory LLC,Port Azure,HIGH,LLC,Shipping Services,SME,HIGH,31,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00054,Beacon Ventures Partners,Finovia,LOW,LLP,E-commerce,SME,LOW,31,LOW,0,1,0,2,0,0,0,0,0,1,0.63,0,0,3,1,0,0,0,0
+CL-00055,Cedar Minerals Group,Eastridge,LOW,LLP,Real Estate,SME,LOW,31,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,1,1,0,1,0,0
+CL-00060,Dorian Trading Partners,Port Azure,HIGH,Partnership,Payment Services,Private Investment Vehicle,HIGH,31,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00174,Bluegate Distribution Pvt Ltd,Westhaven,LOW,Private Ltd,Shipping Services,SME,LOW,31,LOW,0,1,0,3,0,0,0,0,0,1,0.57,0,0,3,1,0,0,0,0
+CL-00200,Bluegate Technologies Group,Umbra Cay,HIGH,Private Ltd,Logistics,SME,HIGH,31,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00201,Summit Solutions Partners,Port Azure,HIGH,Private Ltd,Medical Supplies,Corporate,HIGH,31,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0
+CL-00241,Keystone Distribution LLC,Port Azure,HIGH,LLC,Logistics,Corporate,HIGH,31,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00283,Vector Capital LLC,Montara,LOW,LLP,Construction,Corporate,LOW,31,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,3,1,0,1,0,0
+CL-00302,Futura Commodities LLC,Umbra Cay,HIGH,LLC,Logistics,SME,HIGH,31,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00303,Westbridge Services Partners,Caledon,LOW,Private Ltd,Technology Services,SME,LOW,31,LOW,0,3,0,4,0,0,0,0,0,0,0,0,0,4,1,0,0,0,0
+CL-00380,Eastmark Capital Partners,Finovia,LOW,LLC,Manufacturing,Corporate,LOW,31,LOW,0,3,0,4,0,0,0,0,0,0,0,0,0,4,1,0,0,0,0
+CL-00388,Cedar Holdings Ltd,Montara,LOW,Partnership,Import/Export,SME,LOW,31,LOW,0,3,0,3,0,0,0,0,0,0,0,0,0,2,1,0,0,0,0
+CL-00411,Pinnacle Technologies S.A.,Vespera Freeport,HIGH,Private Ltd,Real Estate,Corporate,HIGH,31,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00452,Apex Supply Pvt Ltd,Port Azure,HIGH,Private Ltd,Real Estate,SME,HIGH,31,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00477,Cedar Industrial Ltd,Vespera Freeport,HIGH,LLP,Mining Services,SME,HIGH,31,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00037,Lumen Advisory Group,Helios Republic,MEDIUM,Private Ltd,Mining Services,SME,MEDIUM,30,LOW,0,2,0,3,0,2,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00183,Meridian Minerals Partners,Quisara,MEDIUM,LLP,Payment Services,Trade Finance,MEDIUM,30,LOW,0,2,0,4,0,2,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00345,Cedar Minerals S.A.,Zephyria,MEDIUM,LLC,Construction,SME,MEDIUM,30,LOW,0,2,0,3,0,1,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00389,Lumen Ventures S.A.,Ionia,MEDIUM,Private Ltd,Real Estate,SME,MEDIUM,30,LOW,0,2,0,4,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00007,Beacon Trading Ltd,Solandra,MEDIUM,Private Ltd,Agriculture,SME,MEDIUM,29,LOW,0,1,0,3,0,0,0,0,0,1,0.8,0,0,4,0,0,0,0,0
+CL-00023,Meridian Solutions Partners,Rivermark,LOW,LLC,Payment Services,SME,LOW,29,LOW,0,2,0,4,0,0,0,0,0,1,0.52,0,0,3,0,0,0,0,0
+CL-00043,Ironvale Ventures LLC,Asteria,LOW,Private Ltd,Consulting,SME,LOW,29,LOW,0,2,0,3,1,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00052,Futura Ventures Partners,Ionia,MEDIUM,LLC,Import/Export,Corporate,MEDIUM,29,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,4,0,0,1,0,0
+CL-00099,Beacon Logistics Pvt Ltd,Garunda,MEDIUM,Partnership,Construction,Trade Finance,MEDIUM,29,LOW,0,1,0,3,0,0,0,0,0,1,0.47,0,0,3,0,0,0,0,0
+CL-00141,Futura Advisory Pvt Ltd,Quisara,MEDIUM,Private Ltd,Consulting,SME,MEDIUM,29,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,3,0,0,1,0,0
+CL-00162,Eastmark Advisory Group,Novara,MEDIUM,LLP,Agriculture,SME,MEDIUM,29,LOW,0,3,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00180,Orchid Advisory Pvt Ltd,Caledon,LOW,Private Ltd,Real Estate,SME,LOW,29,LOW,0,2,0,4,0,0,0,0,0,0,0,0,0,4,0,0,1,0,0
+CL-00208,Talon Services Partners,Ionia,MEDIUM,Partnership,Mining Services,SME,MEDIUM,29,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,3,0,0,1,0,0
+CL-00210,Pinnacle Minerals Group,Zephyria,MEDIUM,LLP,E-commerce,SME,MEDIUM,29,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,3,0,0,1,0,0
+CL-00217,Lumen Ventures Ltd,Novara,MEDIUM,Partnership,Import/Export,SME,MEDIUM,29,LOW,0,1,0,3,0,0,0,0,0,1,0.59,0,0,3,0,0,0,0,0
+CL-00230,Pinnacle Ventures Pvt Ltd,Caledon,LOW,Private Ltd,Real Estate,SME,LOW,29,LOW,0,2,0,2,0,0,0,0,0,0,0,0,0,3,0,0,1,0,0
+CL-00273,Vector Solutions S.A.,Westhaven,LOW,Trust,Construction,Private Investment Vehicle,LOW,29,LOW,0,2,0,3,0,0,0,0,0,0,0,0,0,4,0,0,1,0,0
+CL-00298,Cedar Minerals Ltd,Helios Republic,MEDIUM,Private Ltd,Consulting,Corporate,MEDIUM,29,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,4,0,0,1,0,0
+CL-00331,Crescent Exports Group,Lydora,MEDIUM,Private Ltd,Payment Services,SME,MEDIUM,29,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,3,0,0,1,0,0
+CL-00332,Lumen Ventures Ltd,Montara,LOW,LLP,Medical Supplies,SME,LOW,29,LOW,0,2,0,3,0,0,0,0,0,1,0.59,0,0,3,0,0,0,0,0
+CL-00361,Unity Ventures S.A.,Garunda,MEDIUM,LLC,Mining Services,SME,MEDIUM,29,LOW,0,1,0,1,0,0,0,0,0,1,0.82,0,0,3,0,0,0,0,0
+CL-00371,Orchid Trading Ltd,Jandor,MEDIUM,Private Ltd,Logistics,Private Investment Vehicle,MEDIUM,29,LOW,0,1,0,4,0,0,0,0,0,1,0.64,0,0,4,0,0,0,0,0
+CL-00401,Dorian Minerals Pvt Ltd,Ionia,MEDIUM,Partnership,Construction,SME,MEDIUM,29,LOW,0,1,0,2,0,0,0,0,0,1,0.68,0,0,5,0,0,0,0,0
+CL-00441,Pinnacle Logistics LLC,Borealis Union,LOW,LLC,Medical Supplies,Corporate,LOW,29,LOW,0,2,0,2,0,0,0,0,0,0,0,0,0,4,0,0,1,0,0
+CL-00447,Meridian Minerals LLC,Garunda,MEDIUM,Private Ltd,Medical Supplies,Corporate,MEDIUM,29,LOW,0,1,0,1,0,0,0,0,0,1,0.8,0,0,2,0,0,0,0,0
+CL-00456,Talon Industrial Group,Montara,LOW,Private Ltd,E-commerce,Corporate,LOW,29,LOW,0,2,0,4,0,0,0,0,0,1,0.75,0,0,4,0,0,0,0,0
+CL-00049,Ironvale Trading Partners,Deltora,LOW,Partnership,E-commerce,Corporate,LOW,28,LOW,0,1,0,3,0,0,0,0,0,0,0,1,0,3,0,0,0,0,0
+CL-00056,Northstar Capital S.A.,Deltora,LOW,Private Ltd,Technology Services,SME,LOW,28,LOW,0,1,0,1,0,0,0,0,0,0,0,1,0,2,0,0,0,0,0
+CL-00160,Lumen Solutions S.A.,Deltora,LOW,Partnership,Consulting,Corporate,LOW,28,LOW,0,1,0,4,0,0,0,0,0,0,0,1,0,2,0,0,0,0,0
+CL-00173,Summit Ventures LLC,Asteria,LOW,LLC,Wholesale Distribution,SME,LOW,28,LOW,0,1,0,4,0,0,0,0,0,0,0,1,0,3,0,0,0,0,0
+CL-00257,Riverton Distribution Ltd,Westhaven,LOW,Trust,Construction,SME,LOW,28,LOW,0,1,0,1,0,0,0,0,0,0,0,1,0,4,0,0,0,0,0
+CL-00268,Orchid Advisory LLC,Deltora,LOW,LLP,Consulting,Corporate,LOW,28,LOW,0,1,0,2,0,0,0,0,0,0,0,1,0,4,0,0,0,0,0
+CL-00368,Keystone Advisory Partners,Eastridge,LOW,Private Ltd,Mining Services,SME,LOW,28,LOW,0,1,0,3,0,0,0,0,0,0,0,1,0,3,0,0,0,0,0
+CL-00398,Pinnacle Services LLC,Deltora,LOW,Private Ltd,Import/Export,Private Investment Vehicle,LOW,28,LOW,1,1,0,4,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00404,Quartz Technologies Pvt Ltd,Rivermark,LOW,LLC,Consulting,Corporate,LOW,28,LOW,0,1,0,2,0,0,0,0,0,0,0,1,0,3,0,0,0,0,0
+CL-00439,Orchid Supply Partners,Deltora,LOW,Private Ltd,Mining Services,SME,LOW,28,LOW,0,1,0,3,0,0,0,0,0,0,0,1,0,4,0,0,0,0,0
+CL-00467,Westbridge Holdings S.A.,Ionia,MEDIUM,Private Ltd,Logistics,Corporate,MEDIUM,28,LOW,0,2,0,4,0,0,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00473,Cedar Trading Group,Asteria,LOW,LLC,Infrastructure,Corporate,LOW,28,LOW,0,1,0,1,0,0,0,0,0,0,0,1,0,2,0,0,0,0,0
+CL-00165,Pinnacle Ventures S.A.,Rivermark,LOW,LLC,Mining Services,Corporate,LOW,26,LOW,0,1,0,4,0,1,0,0,0,0,0,0,0,4,1,0,0,0,0
+CL-00203,Futura Distribution Pvt Ltd,Asteria,LOW,LLP,Import/Export,SME,LOW,26,LOW,0,1,0,2,0,1,0,0,0,0,0,0,0,2,2,0,0,0,0
+CL-00204,Quartz Minerals S.A.,Westhaven,LOW,Private Ltd,Manufacturing,Corporate,LOW,26,LOW,0,1,0,4,0,2,0,0,0,0,0,0,0,4,1,0,0,0,0
+CL-00213,Eastmark Supply Ltd,Finovia,LOW,Private Ltd,Shipping Services,SME,LOW,26,LOW,0,1,0,4,0,1,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00242,Vector Trading Group,Rivermark,LOW,Private Ltd,E-commerce,SME,LOW,26,LOW,0,1,0,2,0,2,0,0,0,0,0,0,0,2,2,0,0,0,0
+CL-00251,Westbridge Minerals Group,Westhaven,LOW,Private Ltd,Construction,SME,LOW,26,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,4,1,0,0,0,0
+CL-00307,Vector Exports Partners,Asteria,LOW,Trust,Mining Services,SME,LOW,26,LOW,0,1,0,2,0,1,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00355,Northstar Trading Pvt Ltd,Montara,LOW,LLC,Consulting,Corporate,LOW,26,LOW,0,1,0,4,0,2,0,0,0,0,0,0,0,2,1,0,0,0,0
+CL-00378,Quartz Logistics LLC,Deltora,LOW,Trust,Wholesale Distribution,Corporate,LOW,26,LOW,0,1,0,1,0,1,0,0,0,0,0,0,0,4,2,0,0,0,0
+CL-00393,Eastmark Services LLC,Deltora,LOW,Private Ltd,Agriculture,SME,LOW,26,LOW,0,1,0,4,0,1,0,0,0,0,0,0,0,4,1,0,0,0,0
+CL-00421,Quartz Distribution Ltd,Asteria,LOW,Private Ltd,Construction,Corporate,LOW,26,LOW,0,1,0,2,0,1,0,0,0,0,0,0,0,2,1,0,0,0,0
+CL-00493,Talon Consulting Pvt Ltd,Finovia,LOW,Private Ltd,Shipping Services,Corporate,LOW,26,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00017,Cedar Minerals Partners,Caledon,LOW,LLP,Shipping Services,SME,LOW,24,LOW,0,2,0,3,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00022,Harbor Supply Partners,Garunda,MEDIUM,Private Ltd,Payment Services,SME,MEDIUM,24,LOW,0,1,0,2,0,1,0,0,0,0,0,0,0,5,0,0,0,0,0
+CL-00039,Bluegate Distribution Group,Helios Republic,MEDIUM,Private Ltd,Logistics,SME,MEDIUM,24,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00080,Juniper Technologies Group,Solandra,MEDIUM,LLC,Consulting,Trade Finance,MEDIUM,24,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00105,Beacon Trading Pvt Ltd,Jandor,MEDIUM,Trust,Payment Services,Trade Finance,MEDIUM,24,LOW,0,1,0,2,0,1,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00111,Unity Industrial LLC,Deltora,LOW,LLC,Import/Export,Corporate,LOW,24,LOW,0,2,0,3,0,1,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00132,Northstar Holdings Pvt Ltd,Eastridge,LOW,Partnership,Wholesale Distribution,SME,LOW,24,LOW,0,2,0,3,0,1,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00148,Quartz Ventures Partners,Jandor,MEDIUM,Private Ltd,Wholesale Distribution,SME,MEDIUM,24,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00167,Harbor Trading Group,Ormond,LOW,LLC,Infrastructure,SME,LOW,24,LOW,0,2,0,2,0,1,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00170,Eastmark Holdings Pvt Ltd,Deltora,LOW,Trust,Agriculture,Corporate,LOW,24,LOW,0,2,0,4,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+CL-00207,Lumen Commodities LLC,Caledon,LOW,Private Ltd,E-commerce,Corporate,LOW,24,LOW,0,2,0,3,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00252,Bluegate Solutions LLC,Borealis Union,LOW,Private Ltd,Logistics,Trade Finance,LOW,24,LOW,0,2,0,4,0,1,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00294,Lumen Consulting S.A.,Lydora,MEDIUM,Private Ltd,Agriculture,Trade Finance,MEDIUM,24,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00305,Arden Solutions Pvt Ltd,Westhaven,LOW,Private Ltd,Agriculture,Corporate,LOW,24,LOW,0,2,0,3,0,1,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00330,Dorian Supply LLC,Solandra,MEDIUM,LLC,Real Estate,Trade Finance,MEDIUM,24,LOW,0,1,0,2,0,1,0,0,0,0,0,0,0,5,0,0,0,0,0
+CL-00425,Quartz Capital Partners,Jandor,MEDIUM,LLP,Consulting,SME,MEDIUM,24,LOW,0,1,0,4,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+CL-00454,Dorian Trading Ltd,Eastridge,LOW,LLC,Real Estate,Corporate,LOW,24,LOW,0,2,0,3,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00468,Northstar Ventures S.A.,Lydora,MEDIUM,Partnership,Infrastructure,Private Investment Vehicle,MEDIUM,24,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00492,Bluegate Minerals Partners,Novara,MEDIUM,Partnership,Wholesale Distribution,SME,MEDIUM,24,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00034,Juniper Commodities Group,Westhaven,LOW,LLC,Shipping Services,SME,LOW,23,LOW,0,1,0,1,0,0,0,0,0,1,0.63,0,0,3,0,0,0,0,0
+CL-00038,Talon Advisory S.A.,Deltora,LOW,Private Ltd,Import/Export,Corporate,LOW,23,LOW,0,3,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00088,Lumen Supply Pvt Ltd,Rivermark,LOW,Private Ltd,Shipping Services,SME,LOW,23,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,3,0,0,1,0,0
+CL-00093,Dorian Commodities Ltd,Deltora,LOW,Private Ltd,Logistics,Corporate,LOW,23,LOW,0,1,0,1,0,0,0,0,0,1,0.91,0,0,4,0,0,0,0,0
+CL-00118,Juniper Ventures Partners,Rivermark,LOW,Trust,Real Estate,SME,LOW,23,LOW,0,1,0,3,0,0,0,0,0,1,0.9,0,0,3,0,0,0,0,0
+CL-00121,Dorian Advisory Group,Tarnovia,HIGH,Private Ltd,Infrastructure,SME,HIGH,23,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00146,Futura Exports LLC,Ormond,LOW,LLC,Real Estate,Private Investment Vehicle,LOW,23,LOW,0,1,0,4,0,0,0,0,0,1,0.71,0,0,4,0,0,0,0,0
+CL-00166,Bluegate Advisory Group,Asteria,LOW,Private Ltd,Medical Supplies,Trade Finance,LOW,23,LOW,0,1,0,1,0,0,0,0,0,2,0.81,0,0,2,0,0,0,0,0
+CL-00171,Crescent Industrial Ltd,Montara,LOW,Private Ltd,Technology Services,Corporate,LOW,23,LOW,0,3,0,4,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00179,Eastmark Advisory Partners,Borealis Union,LOW,LLP,Technology Services,Corporate,LOW,23,LOW,0,1,0,2,0,0,0,0,0,1,0.91,0,0,4,0,0,0,0,0
+CL-00233,Cedar Consulting Group,Caledon,LOW,Trust,Mining Services,SME,LOW,23,LOW,0,3,0,2,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00235,Beacon Capital Group,Asteria,LOW,LLP,Real Estate,SME,LOW,23,LOW,0,1,0,1,0,0,0,0,0,1,0.82,0,0,3,0,0,0,0,0
+CL-00237,Summit Services Partners,Rivermark,LOW,Private Ltd,E-commerce,SME,LOW,23,LOW,0,1,0,4,0,0,0,0,0,1,0.5,0,0,3,0,0,0,0,0
+CL-00240,Meridian Logistics Partners,Ormond,LOW,LLP,Shipping Services,SME,LOW,23,LOW,0,1,0,1,0,0,0,0,0,1,0.83,0,0,3,0,0,0,0,0
+CL-00267,Crescent Logistics S.A.,Tarnovia,HIGH,Private Ltd,Agriculture,Corporate,HIGH,23,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00282,Keystone Holdings Partners,Asteria,LOW,Private Ltd,Infrastructure,Corporate,LOW,23,LOW,0,1,0,2,0,0,0,0,0,1,0.47,0,0,3,0,0,0,0,0
+CL-00287,Lumen Minerals Group,Ormond,LOW,Private Ltd,Wholesale Distribution,Corporate,LOW,23,LOW,0,1,0,4,0,0,0,0,0,1,0.75,0,0,3,0,0,0,0,0
+CL-00288,Dorian Technologies Pvt Ltd,Rivermark,LOW,LLP,Wholesale Distribution,Corporate,LOW,23,LOW,0,1,0,4,0,0,0,0,0,1,0.68,0,0,3,0,0,0,0,0
+CL-00308,Dorian Supply Group,Ormond,LOW,Private Ltd,Logistics,Trade Finance,LOW,23,LOW,0,3,0,3,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00318,Futura Technologies Partners,Rivermark,LOW,Partnership,Wholesale Distribution,SME,LOW,23,LOW,0,3,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00320,Northstar Distribution Partners,Borealis Union,LOW,LLP,Consulting,SME,LOW,23,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,2,0,0,1,0,0
+CL-00328,Apex Minerals Ltd,Tarnovia,HIGH,LLC,Wholesale Distribution,Trade Finance,HIGH,23,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00351,Eastmark Trading LLC,Caledon,LOW,LLC,Shipping Services,Corporate,LOW,23,LOW,0,3,0,3,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00359,Lumen Capital S.A.,Deltora,LOW,Private Ltd,Mining Services,SME,LOW,23,LOW,0,1,0,4,0,0,0,0,0,1,0.56,0,0,3,0,0,0,0,0
+CL-00412,Orchid Industrial Partners,Deltora,LOW,LLC,Shipping Services,Corporate,LOW,23,LOW,0,1,0,1,0,0,0,0,0,1,0.92,0,0,4,0,0,0,0,0
+CL-00417,Dorian Trading S.A.,Montara,LOW,Private Ltd,Import/Export,SME,LOW,23,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,4,0,0,1,0,0
+CL-00427,Summit Capital LLC,Caledon,LOW,Trust,Consulting,SME,LOW,23,LOW,0,1,0,3,0,0,0,0,0,1,0.71,0,0,3,0,0,0,0,0
+CL-00436,Riverton Distribution Pvt Ltd,Caledon,LOW,LLC,Infrastructure,SME,LOW,23,LOW,0,1,0,2,0,0,0,0,0,1,0.6,0,0,1,0,0,0,0,0
+CL-00448,Northstar Distribution LLC,Rivermark,LOW,LLC,Real Estate,SME,LOW,23,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,3,0,0,1,0,0
+CL-00460,Northstar Commodities Pvt Ltd,Ormond,LOW,Partnership,Consulting,SME,LOW,23,LOW,0,1,0,4,0,0,0,0,0,1,0.86,0,0,4,0,0,0,0,0
+CL-00489,Lumen Solutions Partners,Montara,LOW,Private Ltd,Construction,SME,LOW,23,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
+CL-00004,Harbor Logistics Ltd,Finovia,LOW,Private Ltd,Wholesale Distribution,Corporate,LOW,22,LOW,0,2,0,4,0,0,0,0,0,0,0,0,0,3,2,0,0,0,0
+CL-00045,Cedar Ventures Ltd,Helios Republic,MEDIUM,Trust,Wholesale Distribution,SME,MEDIUM,22,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,4,1,0,0,0,0
+CL-00051,Riverton Solutions Partners,Deltora,LOW,Trust,E-commerce,SME,LOW,22,LOW,0,2,0,2,0,0,0,0,0,0,0,0,0,4,1,0,0,0,0
+CL-00120,Talon Logistics LLC,Zephyria,MEDIUM,Partnership,Wholesale Distribution,Corporate,MEDIUM,22,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,3,2,0,0,0,0
+CL-00124,Ironvale Minerals LLC,Ormond,LOW,LLC,E-commerce,SME,LOW,22,LOW,0,2,0,3,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+CL-00137,Meridian Technologies Pvt Ltd,Rivermark,LOW,Private Ltd,Logistics,Corporate,LOW,22,LOW,0,2,0,2,0,0,0,0,0,0,0,0,0,4,1,0,0,0,0
+CL-00138,Riverton Solutions LLC,Zephyria,MEDIUM,LLC,Real Estate,Corporate,MEDIUM,22,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,4,1,0,0,0,0
+CL-00238,Meridian Exports Group,Solandra,MEDIUM,Private Ltd,Agriculture,SME,MEDIUM,22,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,2,1,0,0,0,0
+CL-00278,Talon Minerals LLC,Solandra,MEDIUM,Private Ltd,Payment Services,SME,MEDIUM,22,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00314,Talon Services Partners,Solandra,MEDIUM,Private Ltd,Payment Services,SME,MEDIUM,22,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00335,Summit Consulting Partners,Novara,MEDIUM,LLC,Wholesale Distribution,SME,MEDIUM,22,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0
+CL-00342,Arden Distribution LLC,Helios Republic,MEDIUM,LLC,Payment Services,Corporate,MEDIUM,22,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00350,Westbridge Trading Group,Deltora,LOW,LLC,Payment Services,Corporate,LOW,22,LOW,0,2,0,4,0,0,0,0,0,0,0,0,0,2,1,0,0,0,0
+CL-00390,Unity Commodities Ltd,Solandra,MEDIUM,LLC,Consulting,SME,MEDIUM,22,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00397,Meridian Distribution Pvt Ltd,Novara,MEDIUM,Partnership,Logistics,SME,MEDIUM,22,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,1,2,0,0,0,0
+CL-00399,Lumen Ventures Partners,Garunda,MEDIUM,Private Ltd,Consulting,SME,MEDIUM,22,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,5,1,0,0,0,0
+CL-00406,Beacon Solutions S.A.,Eastridge,LOW,Trust,Construction,Corporate,LOW,22,LOW,0,2,0,2,0,0,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00481,Apex Logistics S.A.,Quisara,MEDIUM,Private Ltd,Agriculture,SME,MEDIUM,22,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,2,1,0,0,0,0
+CL-00485,Quartz Trading Group,Ionia,MEDIUM,LLC,Wholesale Distribution,SME,MEDIUM,22,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00044,Apex Commodities S.A.,Novara,MEDIUM,Private Ltd,Shipping Services,Corporate,MEDIUM,20,LOW,0,2,0,2,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00048,Keystone Consulting Partners,Ionia,MEDIUM,LLC,Payment Services,SME,MEDIUM,20,LOW,0,2,0,3,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0
+CL-00119,Quartz Industrial Group,Deltora,LOW,Trust,Infrastructure,Trade Finance,LOW,20,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,1
+CL-00129,Westbridge Exports Ltd,Lydora,MEDIUM,Private Ltd,Mining Services,SME,MEDIUM,20,LOW,0,2,0,4,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00193,Talon Industrial Partners,Quisara,MEDIUM,LLC,Technology Services,Trade Finance,MEDIUM,20,LOW,0,2,0,2,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00269,Harbor Ventures Partners,Ionia,MEDIUM,Partnership,Shipping Services,SME,MEDIUM,20,LOW,0,2,0,2,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00290,Lumen Commodities Group,Jandor,MEDIUM,Private Ltd,Medical Supplies,Trade Finance,MEDIUM,20,LOW,0,2,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00322,Harbor Exports Partners,Lydora,MEDIUM,Trust,Real Estate,Corporate,MEDIUM,20,LOW,0,2,0,2,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00341,Beacon Advisory Partners,Westhaven,LOW,Private Ltd,Consulting,Corporate,LOW,20,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,1
+CL-00392,Crescent Consulting Group,Westhaven,LOW,Private Ltd,Technology Services,Corporate,LOW,20,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,3,0,0,0,0,1
+CL-00422,Crescent Services Group,Helios Republic,MEDIUM,LLC,Payment Services,SME,MEDIUM,20,LOW,0,2,0,4,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0
+CL-00445,Arden Trading Group,Solandra,MEDIUM,Private Ltd,Agriculture,SME,MEDIUM,20,LOW,0,2,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00446,Dorian Capital Partners,Novara,MEDIUM,LLC,Import/Export,SME,MEDIUM,20,LOW,0,2,0,2,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00020,Harbor Advisory Pvt Ltd,Rivermark,LOW,Private Ltd,Mining Services,SME,LOW,18,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00029,Meridian Industrial Ltd,Ormond,LOW,Private Ltd,Technology Services,Private Investment Vehicle,LOW,18,LOW,0,1,0,3,0,2,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00063,Talon Commodities Ltd,Ormond,LOW,LLP,Agriculture,SME,LOW,18,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00069,Dorian Exports Ltd,Deltora,LOW,Private Ltd,Manufacturing,SME,LOW,18,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00089,Talon Trading LLC,Finovia,LOW,LLC,Shipping Services,SME,LOW,18,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00103,Riverton Distribution S.A.,Borealis Union,LOW,Private Ltd,Technology Services,Private Investment Vehicle,LOW,18,LOW,0,1,0,2,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00108,Futura Ventures Ltd,Asteria,LOW,LLC,Technology Services,Trade Finance,LOW,18,LOW,0,1,0,2,0,1,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00109,Pinnacle Commodities Pvt Ltd,Ormond,LOW,Private Ltd,Mining Services,Trade Finance,LOW,18,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00112,Ironvale Commodities Pvt Ltd,Deltora,LOW,Partnership,E-commerce,Corporate,LOW,18,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00134,Arden Commodities Pvt Ltd,Finovia,LOW,Private Ltd,Logistics,Corporate,LOW,18,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00139,Northstar Ventures Group,Eastridge,LOW,LLC,Logistics,SME,LOW,18,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00169,Summit Commodities Pvt Ltd,Borealis Union,LOW,Private Ltd,Mining Services,SME,LOW,18,LOW,0,1,0,4,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00177,Arden Minerals Ltd,Montara,LOW,Private Ltd,Medical Supplies,Private Investment Vehicle,LOW,18,LOW,0,1,0,2,0,1,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00187,Westbridge Minerals Group,Westhaven,LOW,Trust,Medical Supplies,SME,LOW,18,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00189,Keystone Ventures Group,Deltora,LOW,Private Ltd,Logistics,Trade Finance,LOW,18,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00218,Beacon Logistics Ltd,Montara,LOW,Private Ltd,Mining Services,Corporate,LOW,18,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00224,Arden Solutions S.A.,Borealis Union,LOW,LLC,Import/Export,Trade Finance,LOW,18,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00243,Northstar Advisory Partners,Rivermark,LOW,Private Ltd,Infrastructure,Trade Finance,LOW,18,LOW,0,1,0,2,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00247,Lumen Advisory S.A.,Ormond,LOW,LLC,Real Estate,SME,LOW,18,LOW,0,1,0,1,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00254,Unity Commodities S.A.,Westhaven,LOW,Private Ltd,Wholesale Distribution,Corporate,LOW,18,LOW,0,1,0,1,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00272,Summit Capital Pvt Ltd,Deltora,LOW,Partnership,Logistics,SME,LOW,18,LOW,0,1,0,4,0,2,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00279,Beacon Distribution Pvt Ltd,Montara,LOW,LLC,Logistics,SME,LOW,18,LOW,0,1,0,4,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00323,Lumen Services Partners,Deltora,LOW,LLC,Logistics,SME,LOW,18,LOW,0,1,0,4,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00327,Cedar Consulting Pvt Ltd,Borealis Union,LOW,LLP,Consulting,SME,LOW,18,LOW,0,1,0,4,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00356,Eastmark Capital Pvt Ltd,Westhaven,LOW,LLC,Mining Services,SME,LOW,18,LOW,0,1,0,1,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00364,Bluegate Exports Group,Westhaven,LOW,Partnership,Manufacturing,Corporate,LOW,18,LOW,0,1,0,1,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00366,Summit Industrial Ltd,Montara,LOW,LLC,Import/Export,SME,LOW,18,LOW,0,1,0,2,0,1,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00379,Westbridge Distribution Ltd,Eastridge,LOW,LLP,Import/Export,SME,LOW,18,LOW,0,1,0,4,0,2,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00408,Meridian Minerals S.A.,Deltora,LOW,LLC,Logistics,SME,LOW,18,LOW,0,1,0,4,0,1,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00415,Arden Ventures LLC,Westhaven,LOW,LLP,Consulting,SME,LOW,18,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00418,Summit Capital Pvt Ltd,Montara,LOW,Private Ltd,Mining Services,SME,LOW,18,LOW,0,1,0,4,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00462,Futura Trading Ltd,Finovia,LOW,Private Ltd,Consulting,SME,LOW,18,LOW,0,1,0,3,0,1,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00474,Arden Capital LLC,Montara,LOW,Partnership,Construction,SME,LOW,18,LOW,0,1,0,4,0,1,0,0,0,0,0,0,0,5,0,0,0,0,0
+CL-00480,Juniper Commodities Ltd,Westhaven,LOW,Private Ltd,Logistics,SME,LOW,18,LOW,0,1,0,4,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00031,Riverton Capital Partners,Westhaven,LOW,Private Ltd,Real Estate,SME,LOW,16,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0
+CL-00033,Westbridge Capital Pvt Ltd,Caledon,LOW,LLC,Medical Supplies,SME,LOW,16,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00066,Orchid Distribution LLC,Ormond,LOW,LLC,Logistics,SME,LOW,16,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,2,1,0,0,0,0
+CL-00100,Lumen Logistics S.A.,Ormond,LOW,LLP,Manufacturing,SME,LOW,16,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0
+CL-00116,Juniper Logistics Partners,Caledon,LOW,LLC,Technology Services,Corporate,LOW,16,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,2,1,0,0,0,0
+CL-00140,Meridian Consulting S.A.,Borealis Union,LOW,Partnership,Real Estate,SME,LOW,16,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,4,1,0,0,0,0
+CL-00147,Orchid Solutions S.A.,Caledon,LOW,LLP,Manufacturing,Private Investment Vehicle,LOW,16,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00149,Talon Solutions Partners,Westhaven,LOW,Trust,E-commerce,SME,LOW,16,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00151,Pinnacle Trading S.A.,Westhaven,LOW,Trust,Medical Supplies,SME,LOW,16,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,2,1,0,0,0,0
+CL-00197,Ironvale Solutions Group,Caledon,LOW,LLC,Agriculture,SME,LOW,16,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,2,1,0,0,0,0
+CL-00219,Unity Consulting Ltd,Finovia,LOW,Private Ltd,Payment Services,SME,LOW,16,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,2,1,0,0,0,0
+CL-00248,Bluegate Commodities Group,Rivermark,LOW,Private Ltd,Construction,Trade Finance,LOW,16,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+CL-00285,Futura Trading S.A.,Eastridge,LOW,LLC,Real Estate,SME,LOW,16,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,3,2,0,0,0,0
+CL-00291,Beacon Solutions Partners,Caledon,LOW,Private Ltd,Shipping Services,Private Investment Vehicle,LOW,16,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,2,1,0,0,0,0
+CL-00293,Northstar Services Pvt Ltd,Asteria,LOW,Private Ltd,Technology Services,SME,LOW,16,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,2,1,0,0,0,0
+CL-00337,Riverton Commodities Ltd,Deltora,LOW,Partnership,Payment Services,SME,LOW,16,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+CL-00363,Bluegate Trading Partners,Asteria,LOW,LLC,Medical Supplies,SME,LOW,16,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,4,1,0,0,0,0
+CL-00370,Westbridge Ventures Ltd,Deltora,LOW,LLC,Import/Export,SME,LOW,16,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,4,1,0,0,0,0
+CL-00373,Westbridge Ventures Pvt Ltd,Borealis Union,LOW,Private Ltd,Agriculture,SME,LOW,16,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00438,Futura Supply Pvt Ltd,Montara,LOW,LLC,Import/Export,Corporate,LOW,16,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,4,1,0,0,0,0
+CL-00443,Cedar Industrial LLC,Ormond,LOW,Private Ltd,Wholesale Distribution,Private Investment Vehicle,LOW,16,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,4,1,0,0,0,0
+CL-00465,Arden Minerals LLC,Caledon,LOW,LLP,Technology Services,SME,LOW,16,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00478,Meridian Distribution Ltd,Deltora,LOW,LLP,Consulting,SME,LOW,16,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,4,1,0,0,0,0
+CL-00487,Eastmark Capital S.A.,Eastridge,LOW,Partnership,Logistics,SME,LOW,16,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,3,1,0,0,0,0
+CL-00014,Orchid Holdings S.A.,Jandor,MEDIUM,Trust,Real Estate,SME,MEDIUM,14,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00040,Northstar Advisory S.A.,Ormond,LOW,Private Ltd,E-commerce,Corporate,LOW,14,LOW,0,2,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00065,Vector Distribution Partners,Solandra,MEDIUM,Trust,E-commerce,Corporate,MEDIUM,14,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00073,Quartz Advisory Partners,Quisara,MEDIUM,LLC,Real Estate,Trade Finance,MEDIUM,14,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00083,Westbridge Ventures Group,Asteria,LOW,Partnership,Construction,SME,LOW,14,LOW,0,2,0,4,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00094,Talon Services Partners,Ionia,MEDIUM,Trust,E-commerce,SME,MEDIUM,14,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00102,Harbor Consulting Ltd,Lydora,MEDIUM,LLC,Payment Services,Corporate,MEDIUM,14,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00114,Lumen Commodities Group,Novara,MEDIUM,LLP,Real Estate,SME,MEDIUM,14,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0
+CL-00150,Ironvale Ventures S.A.,Finovia,LOW,Partnership,Construction,SME,LOW,14,LOW,0,2,0,2,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00181,Talon Services S.A.,Asteria,LOW,Partnership,Technology Services,Private Investment Vehicle,LOW,14,LOW,0,2,0,3,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0
+CL-00245,Quartz Exports S.A.,Borealis Union,LOW,LLP,Mining Services,Private Investment Vehicle,LOW,14,LOW,0,2,0,4,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00255,Unity Consulting Pvt Ltd,Garunda,MEDIUM,Private Ltd,Technology Services,SME,MEDIUM,14,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00264,Beacon Capital Ltd,Montara,LOW,Private Ltd,Construction,Trade Finance,LOW,14,LOW,0,2,0,4,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0
+CL-00270,Orchid Trading S.A.,Garunda,MEDIUM,LLP,Import/Export,SME,MEDIUM,14,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00274,Futura Services Pvt Ltd,Garunda,MEDIUM,Private Ltd,E-commerce,SME,MEDIUM,14,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00284,Ironvale Capital Partners,Finovia,LOW,LLC,Construction,Corporate,LOW,14,LOW,0,2,0,2,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00286,Keystone Capital Group,Asteria,LOW,LLP,Infrastructure,Trade Finance,LOW,14,LOW,0,2,0,3,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00292,Cedar Logistics LLC,Lydora,MEDIUM,LLP,Agriculture,SME,MEDIUM,14,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00334,Ironvale Industrial S.A.,Westhaven,LOW,LLP,Construction,Corporate,LOW,14,LOW,0,2,0,4,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00360,Dorian Trading Group,Garunda,MEDIUM,LLC,Infrastructure,Trade Finance,MEDIUM,14,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00395,Summit Supply Group,Rivermark,LOW,Private Ltd,Mining Services,Corporate,LOW,14,LOW,0,2,0,4,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00396,Ironvale Commodities S.A.,Novara,MEDIUM,Private Ltd,Consulting,SME,MEDIUM,14,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00430,Westbridge Services S.A.,Deltora,LOW,LLC,Logistics,Corporate,LOW,14,LOW,0,2,0,2,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00432,Westbridge Services Ltd,Helios Republic,MEDIUM,LLC,E-commerce,SME,MEDIUM,14,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0
+CL-00433,Arden Holdings LLC,Quisara,MEDIUM,Partnership,Agriculture,SME,MEDIUM,14,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00434,Bluegate Supply Ltd,Ionia,MEDIUM,LLC,Consulting,Corporate,MEDIUM,14,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00437,Beacon Ventures Ltd,Jandor,MEDIUM,LLC,Wholesale Distribution,Corporate,MEDIUM,14,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00466,Harbor Exports S.A.,Ormond,LOW,LLC,Import/Export,SME,LOW,14,LOW,0,2,0,3,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00471,Lumen Capital Partners,Zephyria,MEDIUM,Partnership,Construction,SME,MEDIUM,14,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00475,Cedar Services LLC,Solandra,MEDIUM,Partnership,Consulting,SME,MEDIUM,14,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00483,Riverton Logistics LLC,Westhaven,LOW,Private Ltd,Agriculture,SME,LOW,14,LOW,0,2,0,2,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00011,Dorian Advisory Pvt Ltd,Westhaven,LOW,Partnership,Technology Services,Corporate,LOW,8,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00024,Westbridge Distribution Partners,Rivermark,LOW,LLC,Construction,Trade Finance,LOW,8,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00027,Quartz Trading Pvt Ltd,Asteria,LOW,Private Ltd,Medical Supplies,SME,LOW,8,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0
+CL-00030,Summit Advisory S.A.,Borealis Union,LOW,Partnership,Mining Services,Corporate,LOW,8,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00035,Vector Exports Partners,Deltora,LOW,Private Ltd,Technology Services,SME,LOW,8,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00041,Dorian Capital Group,Eastridge,LOW,Partnership,E-commerce,Trade Finance,LOW,8,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00047,Harbor Capital S.A.,Finovia,LOW,Private Ltd,Logistics,Trade Finance,LOW,8,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00050,Bluegate Minerals Partners,Eastridge,LOW,LLC,E-commerce,Trade Finance,LOW,8,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00068,Meridian Holdings Partners,Rivermark,LOW,LLP,Import/Export,Corporate,LOW,8,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00070,Riverton Consulting S.A.,Eastridge,LOW,LLP,E-commerce,SME,LOW,8,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00071,Orchid Technologies S.A.,Caledon,LOW,Private Ltd,Shipping Services,Corporate,LOW,8,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00074,Dorian Technologies Partners,Caledon,LOW,LLC,Real Estate,SME,LOW,8,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00079,Westbridge Services Pvt Ltd,Eastridge,LOW,Private Ltd,Import/Export,Corporate,LOW,8,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00082,Unity Distribution Ltd,Ormond,LOW,Private Ltd,Payment Services,Corporate,LOW,8,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00087,Orchid Services Partners,Montara,LOW,Partnership,Medical Supplies,SME,LOW,8,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00092,Talon Commodities LLC,Asteria,LOW,LLC,E-commerce,Trade Finance,LOW,8,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00096,Apex Solutions Group,Caledon,LOW,Private Ltd,Agriculture,Private Investment Vehicle,LOW,8,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00106,Bluegate Distribution S.A.,Rivermark,LOW,Trust,Infrastructure,SME,LOW,8,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0
+CL-00107,Juniper Capital S.A.,Ormond,LOW,LLC,E-commerce,Corporate,LOW,8,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00115,Lumen Solutions Partners,Eastridge,LOW,LLP,Consulting,SME,LOW,8,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00117,Vector Capital Partners,Asteria,LOW,Trust,Real Estate,SME,LOW,8,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00123,Unity Trading Group,Montara,LOW,Private Ltd,Import/Export,SME,LOW,8,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00128,Bluegate Distribution Partners,Rivermark,LOW,Partnership,Mining Services,SME,LOW,8,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0
+CL-00130,Dorian Supply Group,Ormond,LOW,Private Ltd,Logistics,Trade Finance,LOW,8,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00131,Summit Logistics Group,Borealis Union,LOW,Private Ltd,Real Estate,Private Investment Vehicle,LOW,8,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00135,Meridian Exports LLC,Deltora,LOW,Private Ltd,Mining Services,SME,LOW,8,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00143,Crescent Distribution S.A.,Montara,LOW,Private Ltd,Technology Services,SME,LOW,8,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00156,Meridian Solutions Group,Rivermark,LOW,Private Ltd,Medical Supplies,Corporate,LOW,8,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00164,Ironvale Logistics Partners,Borealis Union,LOW,Private Ltd,Logistics,Corporate,LOW,8,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00178,Riverton Industrial Pvt Ltd,Caledon,LOW,LLC,Real Estate,Trade Finance,LOW,8,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00195,Meridian Consulting S.A.,Montara,LOW,Private Ltd,Logistics,Trade Finance,LOW,8,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00196,Northstar Distribution Group,Asteria,LOW,LLC,Technology Services,SME,LOW,8,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00199,Beacon Industrial Pvt Ltd,Finovia,LOW,Private Ltd,Agriculture,Corporate,LOW,8,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00206,Beacon Services Group,Eastridge,LOW,Trust,Real Estate,SME,LOW,8,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00212,Harbor Capital Partners,Ormond,LOW,Trust,Construction,SME,LOW,8,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00214,Keystone Consulting Partners,Westhaven,LOW,Trust,Mining Services,Corporate,LOW,8,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+CL-00215,Meridian Ventures S.A.,Finovia,LOW,Trust,Consulting,Trade Finance,LOW,8,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00223,Beacon Capital Pvt Ltd,Westhaven,LOW,Trust,Logistics,SME,LOW,8,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00231,Unity Consulting Pvt Ltd,Montara,LOW,Private Ltd,Medical Supplies,SME,LOW,8,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00236,Orchid Consulting Partners,Ormond,LOW,Trust,Logistics,SME,LOW,8,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00256,Harbor Industrial Group,Borealis Union,LOW,Private Ltd,Wholesale Distribution,Corporate,LOW,8,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00260,Futura Trading S.A.,Caledon,LOW,Private Ltd,Shipping Services,Corporate,LOW,8,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00261,Ironvale Capital LLC,Rivermark,LOW,Private Ltd,Real Estate,SME,LOW,8,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00275,Northstar Technologies Pvt Ltd,Westhaven,LOW,Private Ltd,Construction,SME,LOW,8,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00281,Beacon Capital S.A.,Borealis Union,LOW,Private Ltd,Wholesale Distribution,SME,LOW,8,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00309,Cedar Distribution Group,Rivermark,LOW,Trust,Consulting,Corporate,LOW,8,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00319,Crescent Capital Pvt Ltd,Asteria,LOW,Partnership,Import/Export,Corporate,LOW,8,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00329,Summit Minerals Group,Westhaven,LOW,Private Ltd,Real Estate,SME,LOW,8,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00340,Northstar Minerals LLC,Finovia,LOW,Private Ltd,Infrastructure,SME,LOW,8,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00343,Westbridge Ventures LLC,Eastridge,LOW,LLC,Real Estate,SME,LOW,8,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00354,Eastmark Industrial Partners,Borealis Union,LOW,Private Ltd,Mining Services,SME,LOW,8,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00358,Northstar Services LLC,Caledon,LOW,LLP,Payment Services,SME,LOW,8,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00372,Crescent Ventures Group,Caledon,LOW,Private Ltd,Consulting,SME,LOW,8,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00377,Northstar Industrial Partners,Ormond,LOW,Partnership,Shipping Services,Corporate,LOW,8,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00381,Quartz Industrial LLC,Finovia,LOW,LLP,Import/Export,SME,LOW,8,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00382,Beacon Distribution Group,Deltora,LOW,Private Ltd,Technology Services,SME,LOW,8,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00385,Summit Services Group,Borealis Union,LOW,LLC,Construction,SME,LOW,8,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0
+CL-00387,Pinnacle Solutions Ltd,Rivermark,LOW,Private Ltd,Shipping Services,Trade Finance,LOW,8,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00391,Riverton Commodities Group,Rivermark,LOW,Partnership,Payment Services,Private Investment Vehicle,LOW,8,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00394,Northstar Ventures Partners,Finovia,LOW,Private Ltd,Consulting,Corporate,LOW,8,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00419,Eastmark Advisory LLC,Deltora,LOW,Partnership,Logistics,SME,LOW,8,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00426,Meridian Capital Partners,Deltora,LOW,LLP,Payment Services,SME,LOW,8,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00440,Harbor Capital Group,Caledon,LOW,Private Ltd,Agriculture,SME,LOW,8,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00455,Beacon Ventures S.A.,Westhaven,LOW,LLC,Wholesale Distribution,Private Investment Vehicle,LOW,8,LOW,0,1,0,4,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00457,Dorian Advisory Pvt Ltd,Finovia,LOW,Private Ltd,E-commerce,Corporate,LOW,8,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00458,Pinnacle Services Group,Asteria,LOW,LLP,E-commerce,SME,LOW,8,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00459,Cedar Exports Pvt Ltd,Asteria,LOW,LLP,Medical Supplies,SME,LOW,8,LOW,0,1,0,2,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00469,Northstar Trading Ltd,Borealis Union,LOW,LLC,Manufacturing,SME,LOW,8,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+CL-00479,Dorian Industrial Ltd,Borealis Union,LOW,Private Ltd,Technology Services,Corporate,LOW,8,LOW,0,1,0,1,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0
+CL-00488,Riverton Distribution Partners,Eastridge,LOW,LLC,Consulting,SME,LOW,8,LOW,0,1,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0

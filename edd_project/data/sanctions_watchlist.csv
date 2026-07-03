@@ -1,0 +1,26 @@
+sanctions_id,subject_type,primary_name,aliases,date_of_birth,jurisdiction_code,program,reason,listed_date,active_flag
+SAN-00001,ENTITY,Riverton Advisory LLC,Riverton Advisory LLC Alias,,JUR-008,Synthetic Sectoral Measures,Sanctions evasion,2025-04-25,1
+SAN-00002,ENTITY,Futura Industrial LLC,Futura Industrial LLC Alias,,JUR-010,Synthetic Illicit Finance Program,Money laundering network,2021-07-13,1
+SAN-00003,ENTITY,Crescent Trading Pvt Ltd,Crescent Trading Pvt Ltd Alias,,JUR-017,Synthetic SDN,Corruption,2019-10-23,1
+SAN-00004,INDIVIDUAL,Fara Hale,Fara Hale Alias,1987-09-04,JUR-007,Synthetic Sectoral Measures,Sanctions evasion,2025-06-30,1
+SAN-00005,INDIVIDUAL,Cato Calder,Cato Calder Alias,1981-08-22,JUR-022,Synthetic Sectoral Measures,Corruption,2025-10-01,1
+SAN-00006,INDIVIDUAL,Ravi Sen,Ravi Sen Alias,1977-12-27,JUR-016,Synthetic Sectoral Measures,Sanctions evasion,2020-01-13,1
+SAN-00007,ENTITY,Bluegate Solutions LLC,Bluegate Solutions LLC Alias,,JUR-010,Synthetic Corruption Program,Sanctions evasion,2024-08-16,1
+SAN-00008,INDIVIDUAL,Sena Malik,Sena Malik Alias,1966-12-01,JUR-009,Synthetic SDN,Money laundering network,2025-11-12,1
+SAN-00009,ENTITY,Apex Trading Ltd,Apex Trading Ltd Alias,,JUR-024,Synthetic Corruption Program,Illicit finance,2021-04-23,1
+SAN-00010,ENTITY,Ironvale Holdings Pvt Ltd,Ironvale Holdings Pvt Ltd Alias,,JUR-011,Synthetic Illicit Finance Program,Corruption,2025-06-26,1
+SAN-00011,INDIVIDUAL,Tara Quill,Tara Quill Alias,1983-02-23,JUR-022,Synthetic SDN,Corruption,2021-04-19,1
+SAN-00012,INDIVIDUAL,Jovan Jain,Jovan Jain Alias,1963-03-20,JUR-022,Synthetic Illicit Finance Program,Corruption,2022-07-21,1
+SAN-00013,INDIVIDUAL,Tara Elwood,Tara Elwood Alias,1988-12-07,JUR-016,Synthetic Corruption Program,Corruption,2026-01-22,1
+SAN-00014,INDIVIDUAL,Oren Basu,Oren Basu Alias,1988-02-19,JUR-022,Synthetic Illicit Finance Program,Illicit finance,2025-05-10,1
+SAN-00015,INDIVIDUAL,Bela Jain,Bela Jain Alias,1976-07-21,JUR-024,Synthetic Sectoral Measures,Corruption,2021-02-08,1
+SAN-00016,ENTITY,Unity Ventures LLC,Unity Ventures LLC Alias,,JUR-012,Synthetic SDN,Sanctions evasion,2019-12-02,1
+SAN-00017,INDIVIDUAL,Bela Hale,Bela Hale Alias,1978-11-06,JUR-017,Synthetic SDN,Corruption,2019-05-11,1
+SAN-00018,INDIVIDUAL,Ravi Kade,Ravi Kade Alias,1979-05-01,JUR-007,Synthetic Corruption Program,Corruption,2019-12-11,1
+SAN-00019,INDIVIDUAL,Oren Darrow,Oren Darrow Alias,1981-12-31,JUR-016,Synthetic Illicit Finance Program,Sanctions evasion,2024-02-18,1
+SAN-00020,INDIVIDUAL,Bela Orlov,Bela Orlov Alias,1985-02-04,JUR-020,Synthetic Illicit Finance Program,Money laundering network,2019-11-09,1
+SAN-00021,ENTITY,Apex Technologies Group,Apex Technologies Group Alias,,JUR-011,Synthetic Sectoral Measures,Illicit finance,2020-01-21,1
+SAN-00022,ENTITY,Quartz Minerals S.A.,Quartz Minerals S.A. Alias,,JUR-009,Synthetic Sectoral Measures,Money laundering network,2020-05-15,1
+SAN-00023,INDIVIDUAL,Dara Quill,Dara Quill Alias,1969-06-27,JUR-022,Synthetic Corruption Program,Corruption,2022-10-23,1
+SAN-00024,INDIVIDUAL,Mira Darrow,Mira Darrow Alias,1988-02-21,JUR-011,Synthetic Corruption Program,Arms trafficking support,2021-02-10,1
+SAN-GT003,INDIVIDUAL,Darian Vale,D. Vale|Darian M Vale,1971-06-03,JUR-020,Synthetic Illicit Finance Program,Sanctions evasion and illicit procurement network,2025-08-14,1

@@ -1,0 +1,5 @@
+client_id,client_name,screened_party_type,screened_party_id,screened_name,date_of_birth,sanctions_id,program,reason,listed_date,match_type,match_confidence
+CL-00204,Quartz Minerals S.A.,CLIENT_ENTITY,ENT-00278,Quartz Minerals S.A.,,SAN-00022,Synthetic Sectoral Measures,Money laundering network,2020-05-15,EXACT_ENTITY_NAME,1.0
+CL-00252,Bluegate Solutions LLC,CLIENT_ENTITY,ENT-00343,Bluegate Solutions LLC,,SAN-00007,Synthetic Corruption Program,Sanctions evasion,2024-08-16,EXACT_ENTITY_NAME,1.0
+CL-00409,Ironvale Holdings Pvt Ltd,CLIENT_ENTITY,ENT-00576,Ironvale Holdings Pvt Ltd,,SAN-00010,Synthetic Illicit Finance Program,Corruption,2025-06-26,EXACT_ENTITY_NAME,1.0
+CL-GT003,Arden Medical Supply LLC,RESOLVED_UBO,PER-GT003-SANC,Darian Vale,1971-06-03,SAN-GT003,Synthetic Illicit Finance Program,Sanctions evasion and illicit procurement network,2025-08-14,EXACT_NAME_AND_DOB,1.0

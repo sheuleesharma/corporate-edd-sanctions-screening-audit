@@ -1,0 +1,709 @@
+entity_id,legal_name,registration_number,jurisdiction_code,legal_entity_type,entity_role,incorporation_date,industry,employee_count,annual_revenue_usd,business_description,active_flag
+ENT-00001,Meridian Services Group,REG-012-590543,JUR-012,Private Ltd,CLIENT,2016-08-07,Construction,81,3649072.94,Synthetic construction business activity.,1
+ENT-00002,Crescent Capital LLC,REG-017-808226,JUR-017,Holding Company,HOLDING_COMPANY,2019-06-09,Mining Services,16,4036939.95,Synthetic holding-company ownership vehicle.,1
+ENT-00003,Unity Commodities Pvt Ltd,REG-011-877910,JUR-011,Holding Company,HOLDING_COMPANY,2024-01-15,Technology Services,16,3221092.53,Synthetic parent holding vehicle.,1
+ENT-00004,Crescent Minerals S.A.,REG-007-495890,JUR-007,Private Ltd,CLIENT,1998-09-03,Shipping Services,4,4874537.68,Synthetic shipping services business activity.,1
+ENT-00005,Talon Commodities Ltd,REG-001-218452,JUR-001,LLC,CLIENT,1999-12-17,Technology Services,79,4070898.39,Synthetic technology services business activity.,1
+ENT-00006,Quartz Distribution LLC,REG-016-334514,JUR-016,Holding Company,HOLDING_COMPANY,2005-10-02,Consulting,34,6269845.88,Synthetic holding-company ownership vehicle.,1
+ENT-00007,Lumen Industrial LLC,REG-010-780122,JUR-010,Holding Company,HOLDING_COMPANY,2011-05-17,Consulting,7,12042336.74,Synthetic parent holding vehicle.,1
+ENT-00008,Harbor Logistics Ltd,REG-006-448886,JUR-006,Private Ltd,CLIENT,2001-10-18,Wholesale Distribution,112,11266973.39,Synthetic wholesale distribution business activity.,1
+ENT-00009,Quartz Solutions LLC,REG-015-473959,JUR-015,Holding Company,HOLDING_COMPANY,2018-03-17,Shipping Services,7,19395269.03,Synthetic holding-company ownership vehicle.,1
+ENT-00010,Dorian Advisory Ltd,REG-006-269728,JUR-006,Private Ltd,CLIENT,2016-10-24,Wholesale Distribution,231,11444461.39,Synthetic wholesale distribution business activity.,1
+ENT-00011,Quartz Technologies Partners,REG-005-294521,JUR-005,Holding Company,HOLDING_COMPANY,2018-12-19,Manufacturing,8,23926241.05,Synthetic holding-company ownership vehicle.,1
+ENT-00012,Meridian Holdings LLC,REG-015-427954,JUR-015,Holding Company,HOLDING_COMPANY,2023-08-19,Real Estate,12,11627466.51,Synthetic parent holding vehicle.,1
+ENT-00013,Juniper Ventures LLC,REG-001-195021,JUR-001,LLP,CLIENT,2008-12-17,Mining Services,207,31945197.13,Synthetic mining services business activity.,1
+ENT-00014,Beacon Trading Ltd,REG-019-379871,JUR-019,Private Ltd,CLIENT,2017-02-08,Agriculture,51,1447963.64,Synthetic agriculture business activity.,1
+ENT-00015,Talon Distribution Group,REG-003-422353,JUR-003,LLC,CLIENT,2000-06-13,Construction,43,1856570.21,Synthetic construction business activity.,1
+ENT-00016,Arden Services Partners,REG-024-637680,JUR-024,Holding Company,HOLDING_COMPANY,2024-04-19,Payment Services,5,1930579.61,Synthetic holding-company ownership vehicle.,1
+ENT-00017,Ironvale Logistics Pvt Ltd,REG-022-373990,JUR-022,Private Ltd,CLIENT,2021-04-25,Logistics,20,3994898.01,Synthetic logistics business activity.,1
+ENT-00018,Quartz Services LLC,REG-006-267835,JUR-006,LLP,CLIENT,2019-12-06,Technology Services,9,2898708.57,Synthetic technology services business activity.,1
+ENT-00019,Meridian Services LLC,REG-023-399936,JUR-023,Holding Company,HOLDING_COMPANY,2018-11-05,Agriculture,30,5583087.48,Synthetic holding-company ownership vehicle.,1
+ENT-00020,Beacon Commodities S.A.,REG-007-605740,JUR-007,Holding Company,HOLDING_COMPANY,1998-03-06,Logistics,3,6432091.52,Synthetic parent holding vehicle.,1
+ENT-00021,Dorian Advisory Pvt Ltd,REG-023-793460,JUR-023,Partnership,CLIENT,2009-10-14,Technology Services,928,109524526.1,Synthetic technology services business activity.,1
+ENT-00022,Riverton Commodities Group,REG-004-325886,JUR-004,LLC,CLIENT,2003-01-03,Technology Services,4,3966049.15,Synthetic technology services business activity.,1
+ENT-00023,Dorian Trading Partners,REG-018-442367,JUR-018,Private Ltd,CLIENT,2020-05-20,Infrastructure,82,5710245.86,Synthetic infrastructure business activity.,1
+ENT-00024,Westbridge Minerals Partners,REG-005-645663,JUR-005,Holding Company,HOLDING_COMPANY,2017-11-24,Infrastructure,10,4225980.8,Synthetic holding-company ownership vehicle.,1
+ENT-00025,Orchid Holdings S.A.,REG-010-827061,JUR-010,Trust,CLIENT,2016-12-07,Real Estate,82,3920356.46,Synthetic real estate business activity.,1
+ENT-00026,Pinnacle Logistics LLC,REG-020-451574,JUR-020,Private Ltd,CLIENT,1999-08-18,Medical Supplies,38,4737677.07,Synthetic medical supplies business activity.,1
+ENT-00027,Ironvale Ventures Partners,REG-019-686902,JUR-019,LLC,CLIENT,2002-03-08,Wholesale Distribution,44,885986.93,Synthetic wholesale distribution business activity.,1
+ENT-00028,Cedar Minerals Partners,REG-003-869554,JUR-003,LLP,CLIENT,2010-06-11,Shipping Services,15,695556.98,Synthetic shipping services business activity.,1
+ENT-00029,Cedar Exports LLC,REG-014-979004,JUR-014,Holding Company,HOLDING_COMPANY,2007-08-24,Logistics,26,1156898.94,Synthetic holding-company ownership vehicle.,1
+ENT-00030,Unity Ventures Group,REG-009-352963,JUR-009,Partnership,CLIENT,2022-08-09,Wholesale Distribution,4,3476216.7,Synthetic wholesale distribution business activity.,1
+ENT-00031,Ironvale Consulting LLC,REG-021-996739,JUR-021,Holding Company,HOLDING_COMPANY,2002-05-02,E-commerce,1,2658429.16,Synthetic holding-company ownership vehicle.,1
+ENT-00032,Northstar Consulting Ltd,REG-014-351768,JUR-014,LLC,CLIENT,2022-04-14,Payment Services,69,2359952.6,Synthetic payment services business activity.,1
+ENT-00033,Harbor Advisory Pvt Ltd,REG-018-929996,JUR-018,Private Ltd,CLIENT,2011-12-25,Mining Services,32,2554886.85,Synthetic mining services business activity.,1
+ENT-00034,Meridian Commodities Group,REG-005-466448,JUR-005,Private Ltd,CLIENT,2018-11-07,Construction,76,5356189.7,Synthetic construction business activity.,1
+ENT-00035,Futura Holdings Ltd,REG-006-534293,JUR-006,Holding Company,HOLDING_COMPANY,2021-01-15,Mining Services,1,8352635.4,Synthetic holding-company ownership vehicle.,1
+ENT-00036,Harbor Supply Partners,REG-007-659526,JUR-007,Private Ltd,CLIENT,2014-03-04,Payment Services,49,5627600.05,Synthetic payment services business activity.,1
+ENT-00037,Meridian Solutions Partners,REG-018-751307,JUR-018,LLC,CLIENT,2024-01-27,Payment Services,66,3520370.49,Synthetic payment services business activity.,1
+ENT-00038,Unity Technologies Pvt Ltd,REG-006-489804,JUR-006,Holding Company,HOLDING_COMPANY,2002-06-20,Agriculture,33,4948064.82,Synthetic holding-company ownership vehicle.,1
+ENT-00039,Westbridge Distribution Partners,REG-018-244117,JUR-018,LLC,CLIENT,2011-12-22,Construction,157,8763425.21,Synthetic construction business activity.,1
+ENT-00040,Vector Technologies Ltd,REG-021-651485,JUR-021,LLP,CLIENT,2002-11-17,Wholesale Distribution,26,4507393.69,Synthetic wholesale distribution business activity.,1
+ENT-00041,Crescent Advisory S.A.,REG-012-854065,JUR-012,Private Ltd,CLIENT,2009-12-02,Medical Supplies,35,2697641.71,Synthetic medical supplies business activity.,1
+ENT-00042,Lumen Consulting Group,REG-010-800115,JUR-010,Holding Company,HOLDING_COMPANY,2008-10-21,Payment Services,16,5507212.8,Synthetic holding-company ownership vehicle.,1
+ENT-00043,Quartz Trading Pvt Ltd,REG-001-849584,JUR-001,Private Ltd,CLIENT,2016-04-09,Medical Supplies,35,3620653.25,Synthetic medical supplies business activity.,1
+ENT-00044,Harbor Advisory LLC,REG-016-121630,JUR-016,LLC,CLIENT,2017-09-07,Shipping Services,58,5157176.5,Synthetic shipping services business activity.,1
+ENT-00045,Meridian Industrial Ltd,REG-015-210333,JUR-015,Private Ltd,CLIENT,2025-05-18,Technology Services,17,19174323.95,Synthetic technology services business activity.,1
+ENT-00046,Summit Advisory S.A.,REG-002-279118,JUR-002,Partnership,CLIENT,2018-06-10,Mining Services,159,63730269.5,Synthetic mining services business activity.,1
+ENT-00047,Riverton Capital Partners,REG-023-844793,JUR-023,Private Ltd,CLIENT,2007-04-12,Real Estate,33,408543.39,Synthetic real estate business activity.,1
+ENT-00048,Westbridge Services LLC,REG-003-548314,JUR-003,Private Ltd,CLIENT,1998-09-15,Technology Services,52,1922411.56,Synthetic technology services business activity.,1
+ENT-00049,Westbridge Supply Group,REG-012-851785,JUR-012,Holding Company,HOLDING_COMPANY,2001-01-29,Payment Services,29,3941203.24,Synthetic holding-company ownership vehicle.,1
+ENT-00050,Westbridge Capital Pvt Ltd,REG-003-719875,JUR-003,LLC,CLIENT,2014-12-21,Medical Supplies,18,4336923.5,Synthetic medical supplies business activity.,1
+ENT-00051,Juniper Commodities Group,REG-023-908890,JUR-023,LLC,CLIENT,1998-07-17,Shipping Services,34,3875639.27,Synthetic shipping services business activity.,1
+ENT-00052,Vector Exports Partners,REG-004-570113,JUR-004,Private Ltd,CLIENT,2004-10-07,Technology Services,58,5609809.26,Synthetic technology services business activity.,1
+ENT-00053,Apex Supply Group,REG-002-373494,JUR-002,Private Ltd,CLIENT,1999-04-22,Infrastructure,1045,97412830.4,Synthetic infrastructure business activity.,1
+ENT-00054,Apex Logistics Group,REG-023-349876,JUR-023,Holding Company,HOLDING_COMPANY,2001-06-01,Agriculture,8,61001121.49,Synthetic holding-company ownership vehicle.,1
+ENT-00055,Lumen Advisory Group,REG-008-870599,JUR-008,Private Ltd,CLIENT,2013-01-10,Mining Services,24,3899331.08,Synthetic mining services business activity.,1
+ENT-00056,Westbridge Holdings Pvt Ltd,REG-008-494179,JUR-008,Holding Company,HOLDING_COMPANY,2003-02-18,Shipping Services,22,4363329.3,Synthetic holding-company ownership vehicle.,1
+ENT-00057,Talon Advisory S.A.,REG-004-197298,JUR-004,Private Ltd,CLIENT,2018-10-20,Import/Export,492,115621994.93,Synthetic import/export business activity.,1
+ENT-00058,Orchid Technologies S.A.,REG-024-586965,JUR-024,Holding Company,HOLDING_COMPANY,2024-03-10,Consulting,1,250800584.21,Synthetic holding-company ownership vehicle.,1
+ENT-00059,Pinnacle Commodities S.A.,REG-012-379941,JUR-012,Holding Company,HOLDING_COMPANY,2014-09-04,Infrastructure,12,129336734.84,Synthetic parent holding vehicle.,1
+ENT-00060,Bluegate Distribution Group,REG-008-460252,JUR-008,Private Ltd,CLIENT,2013-10-11,Logistics,63,5554669.36,Synthetic logistics business activity.,1
+ENT-00061,Northstar Advisory S.A.,REG-015-841227,JUR-015,Private Ltd,CLIENT,2020-11-23,E-commerce,993,39960454.91,Synthetic e-commerce business activity.,1
+ENT-00062,Meridian Logistics S.A.,REG-002-758284,JUR-002,Holding Company,HOLDING_COMPANY,2001-11-11,Consulting,26,25786169.55,Synthetic holding-company ownership vehicle.,1
+ENT-00063,Dorian Capital Group,REG-005-708022,JUR-005,Partnership,CLIENT,2016-04-04,E-commerce,186,39403746.5,Synthetic e-commerce business activity.,1
+ENT-00064,Summit Supply Partners,REG-017-486415,JUR-017,LLC,CLIENT,2002-04-15,Mining Services,1091,71250710.3,Synthetic mining services business activity.,1
+ENT-00065,Ironvale Ventures LLC,REG-001-706281,JUR-001,Private Ltd,CLIENT,2010-12-10,Consulting,3,4255069.29,Synthetic consulting business activity.,1
+ENT-00066,Pinnacle Minerals Ltd,REG-021-205334,JUR-021,Holding Company,HOLDING_COMPANY,2006-09-20,Logistics,4,4098302.04,Synthetic holding-company ownership vehicle.,1
+ENT-00067,Apex Commodities S.A.,REG-014-643757,JUR-014,Private Ltd,CLIENT,2021-12-11,Shipping Services,779,111579751.69,Synthetic shipping services business activity.,1
+ENT-00068,Northstar Commodities Ltd,REG-007-736746,JUR-007,Holding Company,HOLDING_COMPANY,2025-05-03,Technology Services,7,138632515.77,Synthetic holding-company ownership vehicle.,1
+ENT-00069,Cedar Ventures Ltd,REG-008-475580,JUR-008,Trust,CLIENT,2021-01-24,Wholesale Distribution,42,1099110.18,Synthetic wholesale distribution business activity.,1
+ENT-00070,Orchid Services S.A.,REG-018-255588,JUR-018,Private Ltd,CLIENT,2000-06-15,Import/Export,69,31828299.97,Synthetic import/export business activity.,1
+ENT-00071,Harbor Capital S.A.,REG-006-779658,JUR-006,Private Ltd,CLIENT,2019-06-17,Logistics,112,36756147.18,Synthetic logistics business activity.,1
+ENT-00072,Keystone Consulting Partners,REG-009-250698,JUR-009,LLC,CLIENT,2017-09-27,Payment Services,20,5534548.56,Synthetic payment services business activity.,1
+ENT-00073,Bluegate Services Partners,REG-005-421331,JUR-005,Holding Company,HOLDING_COMPANY,2024-08-31,Mining Services,20,7947796.7,Synthetic holding-company ownership vehicle.,1
+ENT-00074,Ironvale Trading Partners,REG-004-679007,JUR-004,Partnership,CLIENT,2011-05-29,E-commerce,341,119119303.73,Synthetic e-commerce business activity.,1
+ENT-00075,Bluegate Minerals Partners,REG-005-533676,JUR-005,LLC,CLIENT,2017-08-11,E-commerce,202,20628441.23,Synthetic e-commerce business activity.,1
+ENT-00076,Riverton Solutions Partners,REG-004-932883,JUR-004,Trust,CLIENT,2009-08-08,E-commerce,54,5059952.6,Synthetic e-commerce business activity.,1
+ENT-00077,Summit Industrial LLC,REG-007-278119,JUR-007,Holding Company,HOLDING_COMPANY,2013-07-17,Real Estate,20,4152701.4,Synthetic holding-company ownership vehicle.,1
+ENT-00078,Futura Ventures Partners,REG-009-915553,JUR-009,LLC,CLIENT,2021-05-12,Import/Export,875,66933282.14,Synthetic import/export business activity.,1
+ENT-00079,Orchid Logistics Group,REG-014-311536,JUR-014,LLC,CLIENT,2022-10-11,Shipping Services,53,4033073.3,Synthetic shipping services business activity.,1
+ENT-00080,Beacon Ventures Partners,REG-006-654203,JUR-006,LLP,CLIENT,2009-10-21,E-commerce,20,2583913.98,Synthetic e-commerce business activity.,1
+ENT-00081,Cedar Minerals Group,REG-005-478306,JUR-005,LLP,CLIENT,2014-09-22,Real Estate,39,5256299.77,Synthetic real estate business activity.,1
+ENT-00082,Northstar Capital S.A.,REG-004-868879,JUR-004,Private Ltd,CLIENT,2018-02-20,Technology Services,8,2135827.39,Synthetic technology services business activity.,1
+ENT-00083,Cedar Solutions Group,REG-013-267671,JUR-013,Trust,CLIENT,2003-03-30,Agriculture,20,3464496.85,Synthetic agriculture business activity.,1
+ENT-00084,Northstar Trading S.A.,REG-023-828529,JUR-023,Holding Company,HOLDING_COMPANY,2007-12-06,Infrastructure,30,2195100.96,Synthetic holding-company ownership vehicle.,1
+ENT-00085,Bluegate Commodities LLC,REG-016-503268,JUR-016,Private Ltd,CLIENT,2023-04-30,Infrastructure,71,2238179.02,Synthetic infrastructure business activity.,1
+ENT-00086,Talon Exports Pvt Ltd,REG-001-424763,JUR-001,Private Ltd,CLIENT,2020-02-03,Infrastructure,26,3146264.43,Synthetic infrastructure business activity.,1
+ENT-00087,Dorian Trading Partners,REG-016-926966,JUR-016,Partnership,CLIENT,2012-02-23,Payment Services,39,10314167.37,Synthetic payment services business activity.,1
+ENT-00088,Ironvale Solutions Pvt Ltd,REG-023-612726,JUR-023,LLC,CLIENT,2006-01-15,Real Estate,35,4675673.39,Synthetic real estate business activity.,1
+ENT-00089,Ironvale Consulting LLC,REG-010-563521,JUR-010,LLC,CLIENT,2023-02-12,E-commerce,77,2443022.3,Synthetic e-commerce business activity.,1
+ENT-00090,Talon Commodities Ltd,REG-015-153432,JUR-015,LLP,CLIENT,2006-08-03,Agriculture,29,5522516.26,Synthetic agriculture business activity.,1
+ENT-00091,Bluegate Exports Ltd,REG-023-550349,JUR-023,Private Ltd,CLIENT,2022-01-27,Import/Export,987,101967671.61,Synthetic import/export business activity.,1
+ENT-00092,Pinnacle Exports Group,REG-013-353669,JUR-013,Holding Company,HOLDING_COMPANY,1998-11-04,Technology Services,16,98052326.53,Synthetic holding-company ownership vehicle.,1
+ENT-00093,Dorian Minerals Group,REG-018-369794,JUR-018,Holding Company,HOLDING_COMPANY,2022-08-17,Infrastructure,15,132142004.53,Synthetic parent holding vehicle.,1
+ENT-00094,Vector Distribution Partners,REG-019-382968,JUR-019,Trust,CLIENT,2013-08-26,E-commerce,938,40480654.74,Synthetic e-commerce business activity.,1
+ENT-00095,Orchid Distribution LLC,REG-015-202506,JUR-015,LLC,CLIENT,2019-07-24,Logistics,31,3385680.48,Synthetic logistics business activity.,1
+ENT-00096,Eastmark Distribution Ltd,REG-023-164859,JUR-023,LLP,CLIENT,2002-07-09,Payment Services,127,33750800.43,Synthetic payment services business activity.,1
+ENT-00097,Meridian Holdings Partners,REG-018-651312,JUR-018,LLP,CLIENT,2003-08-14,Import/Export,1105,63420290.32,Synthetic import/export business activity.,1
+ENT-00098,Dorian Exports Ltd,REG-004-214228,JUR-004,Private Ltd,CLIENT,2018-12-14,Manufacturing,60,3821781.96,Synthetic manufacturing business activity.,1
+ENT-00099,Riverton Consulting S.A.,REG-005-164147,JUR-005,LLP,CLIENT,1999-03-27,E-commerce,50,2131775.51,Synthetic e-commerce business activity.,1
+ENT-00100,Orchid Technologies S.A.,REG-003-191835,JUR-003,Private Ltd,CLIENT,1998-02-11,Shipping Services,464,93701730.48,Synthetic shipping services business activity.,1
+ENT-00101,Beacon Technologies Pvt Ltd,REG-011-270766,JUR-011,Partnership,CLIENT,2024-09-11,Technology Services,31,1439387.67,Synthetic technology services business activity.,1
+ENT-00102,Quartz Advisory Partners,REG-017-847708,JUR-017,LLC,CLIENT,2017-06-18,Real Estate,166,33339980.69,Synthetic real estate business activity.,1
+ENT-00103,Dorian Technologies Partners,REG-003-661311,JUR-003,LLC,CLIENT,2024-04-13,Real Estate,54,928615.82,Synthetic real estate business activity.,1
+ENT-00104,Riverton Services Partners,REG-021-250226,JUR-021,LLP,CLIENT,2010-02-07,Agriculture,86,52149460.68,Synthetic agriculture business activity.,1
+ENT-00105,Juniper Consulting S.A.,REG-001-821822,JUR-001,Holding Company,HOLDING_COMPANY,2016-04-23,Import/Export,19,91006336.74,Synthetic holding-company ownership vehicle.,1
+ENT-00106,Lumen Consulting Ltd,REG-015-626714,JUR-015,LLP,CLIENT,2003-07-25,Wholesale Distribution,6,868732.73,Synthetic wholesale distribution business activity.,1
+ENT-00107,Talon Distribution Group,REG-003-173073,JUR-003,Private Ltd,CLIENT,2001-12-07,Agriculture,12,1876446.8,Synthetic agriculture business activity.,1
+ENT-00108,Summit Exports Ltd,REG-011-463247,JUR-011,LLC,CLIENT,2010-05-05,Consulting,1244,14293836.55,Synthetic consulting business activity.,1
+ENT-00109,Westbridge Services Pvt Ltd,REG-005-212752,JUR-005,Private Ltd,CLIENT,2015-10-16,Import/Export,614,84860757.54,Synthetic import/export business activity.,1
+ENT-00110,Juniper Technologies Group,REG-019-121522,JUR-019,LLC,CLIENT,2024-07-09,Consulting,248,39459421.39,Synthetic consulting business activity.,1
+ENT-00111,Westbridge Trading LLC,REG-018-975071,JUR-018,Partnership,CLIENT,2010-04-04,Consulting,39,508720.89,Synthetic consulting business activity.,1
+ENT-00112,Arden Advisory Ltd,REG-009-546045,JUR-009,Holding Company,HOLDING_COMPANY,1998-05-10,Medical Supplies,25,676263.33,Synthetic holding-company ownership vehicle.,1
+ENT-00113,Unity Technologies Group,REG-006-187503,JUR-006,Holding Company,HOLDING_COMPANY,2014-07-16,Mining Services,8,651892.09,Synthetic parent holding vehicle.,1
+ENT-00114,Unity Distribution Ltd,REG-015-137392,JUR-015,Private Ltd,CLIENT,2011-04-15,Payment Services,1287,15585515.06,Synthetic payment services business activity.,1
+ENT-00115,Westbridge Ventures Group,REG-001-839492,JUR-001,Partnership,CLIENT,2015-03-29,Construction,31,3819143.75,Synthetic construction business activity.,1
+ENT-00116,Cedar Technologies LLC,REG-001-163842,JUR-001,Holding Company,HOLDING_COMPANY,2017-04-03,Medical Supplies,21,4414548.89,Synthetic holding-company ownership vehicle.,1
+ENT-00117,Arden Supply Group,REG-024-910679,JUR-024,Trust,CLIENT,2015-05-15,Infrastructure,11,2851607.46,Synthetic infrastructure business activity.,1
+ENT-00118,Juniper Solutions LLC,REG-015-276810,JUR-015,Partnership,CLIENT,2000-10-30,Real Estate,40,5469764.78,Synthetic real estate business activity.,1
+ENT-00119,Northstar Advisory S.A.,REG-002-112817,JUR-002,LLC,CLIENT,2001-08-09,Mining Services,21,1335052.61,Synthetic mining services business activity.,1
+ENT-00120,Beacon Holdings S.A.,REG-007-486182,JUR-007,Holding Company,HOLDING_COMPANY,1998-02-24,Import/Export,5,1907222.23,Synthetic holding-company ownership vehicle.,1
+ENT-00121,Orchid Services Partners,REG-013-665657,JUR-013,Partnership,CLIENT,2012-06-26,Medical Supplies,17,1451332.78,Synthetic medical supplies business activity.,1
+ENT-00122,Lumen Supply Pvt Ltd,REG-018-395564,JUR-018,Private Ltd,CLIENT,2017-05-29,Shipping Services,51,4414405.12,Synthetic shipping services business activity.,1
+ENT-00123,Talon Trading LLC,REG-006-748718,JUR-006,LLC,CLIENT,2007-06-18,Shipping Services,53,2260236.02,Synthetic shipping services business activity.,1
+ENT-00124,Juniper Consulting LLC,REG-011-970368,JUR-011,LLC,CLIENT,2020-10-15,Real Estate,17,26640957.84,Synthetic real estate business activity.,1
+ENT-00125,Keystone Services Group,REG-005-285146,JUR-005,Trust,CLIENT,2022-03-20,Real Estate,21,5299242.78,Synthetic real estate business activity.,1
+ENT-00126,Talon Commodities LLC,REG-001-217255,JUR-001,LLC,CLIENT,2014-04-09,E-commerce,49,26891524.63,Synthetic e-commerce business activity.,1
+ENT-00127,Dorian Commodities Ltd,REG-004-766584,JUR-004,Private Ltd,CLIENT,2020-02-25,Logistics,545,95282008.11,Synthetic logistics business activity.,1
+ENT-00128,Talon Services Partners,REG-009-870621,JUR-009,Trust,CLIENT,2001-09-21,E-commerce,53,2533709.71,Synthetic e-commerce business activity.,1
+ENT-00129,Quartz Services S.A.,REG-019-411549,JUR-019,LLC,CLIENT,2013-02-16,Technology Services,74,2469695.0,Synthetic technology services business activity.,1
+ENT-00130,Apex Solutions Group,REG-003-697865,JUR-003,Private Ltd,CLIENT,2003-10-29,Agriculture,45,15796204.0,Synthetic agriculture business activity.,1
+ENT-00131,Bluegate Advisory Group,REG-003-599900,JUR-003,LLC,CLIENT,2004-05-30,Wholesale Distribution,394,95496645.24,Synthetic wholesale distribution business activity.,1
+ENT-00132,Orchid Solutions Group,REG-008-882178,JUR-008,Holding Company,HOLDING_COMPANY,2023-11-05,E-commerce,25,133206892.61,Synthetic holding-company ownership vehicle.,1
+ENT-00133,Unity Industrial S.A.,REG-011-130456,JUR-011,Private Ltd,CLIENT,2011-02-02,Technology Services,108,12021577.57,Synthetic technology services business activity.,1
+ENT-00134,Beacon Logistics Pvt Ltd,REG-007-201403,JUR-007,Partnership,CLIENT,2018-11-02,Construction,54,38697192.74,Synthetic construction business activity.,1
+ENT-00135,Lumen Logistics S.A.,REG-015-110051,JUR-015,LLP,CLIENT,2020-06-07,Manufacturing,3,5140657.98,Synthetic manufacturing business activity.,1
+ENT-00136,Keystone Logistics LLC,REG-023-307986,JUR-023,Partnership,CLIENT,2013-07-19,Logistics,37,1171346.64,Synthetic logistics business activity.,1
+ENT-00137,Lumen Consulting Ltd,REG-006-202149,JUR-006,Holding Company,HOLDING_COMPANY,2008-10-25,E-commerce,10,2096844.92,Synthetic holding-company ownership vehicle.,1
+ENT-00138,Crescent Advisory LLC,REG-022-167575,JUR-022,Holding Company,HOLDING_COMPANY,2014-02-01,Mining Services,17,1670324.65,Synthetic parent holding vehicle.,1
+ENT-00139,Harbor Consulting Ltd,REG-012-128606,JUR-012,LLC,CLIENT,2005-05-12,Payment Services,190,47840648.63,Synthetic payment services business activity.,1
+ENT-00140,Riverton Distribution S.A.,REG-002-477543,JUR-002,Private Ltd,CLIENT,2002-03-09,Technology Services,11,12522232.73,Synthetic technology services business activity.,1
+ENT-00141,Northstar Industrial Group,REG-006-931503,JUR-006,Private Ltd,CLIENT,2021-08-01,Manufacturing,1023,44049993.39,Synthetic manufacturing business activity.,1
+ENT-00142,Beacon Trading Pvt Ltd,REG-010-246560,JUR-010,Trust,CLIENT,2013-07-31,Payment Services,98,28487769.15,Synthetic payment services business activity.,1
+ENT-00143,Bluegate Distribution S.A.,REG-018-709198,JUR-018,Trust,CLIENT,1998-07-03,Infrastructure,18,5328903.64,Synthetic infrastructure business activity.,1
+ENT-00144,Juniper Capital S.A.,REG-015-573694,JUR-015,LLC,CLIENT,2019-04-04,E-commerce,1019,116210510.5,Synthetic e-commerce business activity.,1
+ENT-00145,Futura Ventures Ltd,REG-001-803498,JUR-001,LLC,CLIENT,2010-05-31,Technology Services,233,29661095.29,Synthetic technology services business activity.,1
+ENT-00146,Pinnacle Commodities Pvt Ltd,REG-015-619043,JUR-015,Private Ltd,CLIENT,2011-07-03,Mining Services,42,16115453.06,Synthetic mining services business activity.,1
+ENT-00147,Meridian Ventures Group,REG-015-625812,JUR-015,LLC,CLIENT,2014-03-19,Infrastructure,57,4775770.87,Synthetic infrastructure business activity.,1
+ENT-00148,Unity Industrial LLC,REG-004-396129,JUR-004,LLC,CLIENT,2020-03-10,Import/Export,652,42092247.48,Synthetic import/export business activity.,1
+ENT-00149,Harbor Solutions Partners,REG-003-221841,JUR-003,Holding Company,HOLDING_COMPANY,2019-04-14,Import/Export,28,37161918.51,Synthetic holding-company ownership vehicle.,1
+ENT-00150,Ironvale Commodities Pvt Ltd,REG-004-842891,JUR-004,Partnership,CLIENT,2023-05-07,E-commerce,328,56030501.98,Synthetic e-commerce business activity.,1
+ENT-00151,Westbridge Consulting Partners,REG-013-912433,JUR-013,Private Ltd,CLIENT,2014-08-15,Medical Supplies,45,2348938.2,Synthetic medical supplies business activity.,1
+ENT-00152,Lumen Commodities Group,REG-014-714212,JUR-014,LLP,CLIENT,2004-03-18,Real Estate,42,5014812.88,Synthetic real estate business activity.,1
+ENT-00153,Lumen Solutions Partners,REG-005-253426,JUR-005,LLP,CLIENT,2011-08-13,Consulting,51,5951340.17,Synthetic consulting business activity.,1
+ENT-00154,Juniper Logistics Partners,REG-003-171979,JUR-003,LLC,CLIENT,2020-07-24,Technology Services,843,82786796.95,Synthetic technology services business activity.,1
+ENT-00155,Vector Capital Partners,REG-001-568307,JUR-001,Trust,CLIENT,2015-04-14,Real Estate,36,4631069.7,Synthetic real estate business activity.,1
+ENT-00156,Juniper Ventures Partners,REG-018-214025,JUR-018,Trust,CLIENT,2017-09-05,Real Estate,57,1542758.66,Synthetic real estate business activity.,1
+ENT-00157,Quartz Industrial Group,REG-004-563340,JUR-004,Trust,CLIENT,2000-12-10,Infrastructure,128,19739035.0,Synthetic infrastructure business activity.,1
+ENT-00158,Talon Logistics LLC,REG-024-204631,JUR-024,Partnership,CLIENT,2010-08-14,Wholesale Distribution,689,25057665.0,Synthetic wholesale distribution business activity.,1
+ENT-00159,Dorian Advisory Group,REG-020-723678,JUR-020,Private Ltd,CLIENT,2011-08-04,Infrastructure,4,2819031.68,Synthetic infrastructure business activity.,1
+ENT-00160,Riverton Ventures LLC,REG-014-498782,JUR-014,LLC,CLIENT,2021-04-13,Consulting,27,1482962.38,Synthetic consulting business activity.,1
+ENT-00161,Westbridge Ventures Ltd,REG-011-891883,JUR-011,Holding Company,HOLDING_COMPANY,2001-09-15,Real Estate,8,1068865.48,Synthetic holding-company ownership vehicle.,1
+ENT-00162,Unity Trading Group,REG-013-108397,JUR-013,Private Ltd,CLIENT,2025-02-28,Import/Export,15,5263807.49,Synthetic import/export business activity.,1
+ENT-00163,Ironvale Minerals LLC,REG-015-603822,JUR-015,LLC,CLIENT,2007-10-18,E-commerce,9,1749899.28,Synthetic e-commerce business activity.,1
+ENT-00164,Apex Commodities Pvt Ltd,REG-006-827700,JUR-006,Holding Company,HOLDING_COMPANY,2004-08-05,E-commerce,18,2179195.81,Synthetic holding-company ownership vehicle.,1
+ENT-00165,Crescent Ventures LLC,REG-005-236805,JUR-005,Private Ltd,CLIENT,2000-02-03,Wholesale Distribution,239,20730219.31,Synthetic wholesale distribution business activity.,1
+ENT-00166,Bluegate Distribution Partners,REG-013-715224,JUR-013,LLC,CLIENT,2007-10-25,E-commerce,66,49563252.36,Synthetic e-commerce business activity.,1
+ENT-00167,Summit Consulting Ltd,REG-005-904727,JUR-005,Holding Company,HOLDING_COMPANY,1998-08-13,Medical Supplies,18,43148520.69,Synthetic holding-company ownership vehicle.,1
+ENT-00168,Dorian Services S.A.,REG-014-611761,JUR-014,Private Ltd,CLIENT,2012-10-09,Agriculture,29,2432047.48,Synthetic agriculture business activity.,1
+ENT-00169,Dorian Commodities LLC,REG-002-939065,JUR-002,Holding Company,HOLDING_COMPANY,2001-10-18,Infrastructure,16,2907565.17,Synthetic holding-company ownership vehicle.,1
+ENT-00170,Riverton Industrial Ltd,REG-003-157129,JUR-003,Holding Company,HOLDING_COMPANY,2019-02-07,Shipping Services,12,6405650.2,Synthetic parent holding vehicle.,1
+ENT-00171,Bluegate Distribution Partners,REG-018-255428,JUR-018,Partnership,CLIENT,2023-03-30,Mining Services,75,4038810.95,Synthetic mining services business activity.,1
+ENT-00172,Westbridge Exports Ltd,REG-012-147033,JUR-012,Private Ltd,CLIENT,2009-07-09,Mining Services,10,481727.98,Synthetic mining services business activity.,1
+ENT-00173,Juniper Logistics Pvt Ltd,REG-008-999532,JUR-008,Holding Company,HOLDING_COMPANY,2005-07-21,Construction,34,492225.39,Synthetic holding-company ownership vehicle.,1
+ENT-00174,Dorian Supply Group,REG-015-154451,JUR-015,Private Ltd,CLIENT,2014-05-11,Logistics,74,19607051.91,Synthetic logistics business activity.,1
+ENT-00175,Summit Logistics Group,REG-002-942307,JUR-002,Private Ltd,CLIENT,2012-08-25,Real Estate,29,12801194.51,Synthetic real estate business activity.,1
+ENT-00176,Northstar Holdings Pvt Ltd,REG-005-240730,JUR-005,Partnership,CLIENT,2009-11-13,Wholesale Distribution,17,509517.34,Synthetic wholesale distribution business activity.,1
+ENT-00177,Harbor Services LLC,REG-014-602907,JUR-014,Holding Company,HOLDING_COMPANY,2001-02-12,Manufacturing,24,1087938.92,Synthetic holding-company ownership vehicle.,1
+ENT-00178,Harbor Ventures Group,REG-004-515373,JUR-004,LLC,CLIENT,2010-10-24,Payment Services,37,5854982.95,Synthetic payment services business activity.,1
+ENT-00179,Crescent Industrial Partners,REG-002-367826,JUR-002,Holding Company,HOLDING_COMPANY,1998-07-14,Logistics,1,12702050.68,Synthetic holding-company ownership vehicle.,1
+ENT-00180,Arden Commodities Pvt Ltd,REG-006-401983,JUR-006,Private Ltd,CLIENT,2012-06-16,Logistics,1218,52505843.92,Synthetic logistics business activity.,1
+ENT-00181,Meridian Exports LLC,REG-004-763684,JUR-004,Private Ltd,CLIENT,2024-07-08,Mining Services,57,1660395.65,Synthetic mining services business activity.,1
+ENT-00182,Summit Consulting LLC,REG-013-847080,JUR-013,Partnership,CLIENT,2013-06-30,E-commerce,35,457867.72,Synthetic e-commerce business activity.,1
+ENT-00183,Meridian Technologies Pvt Ltd,REG-018-591146,JUR-018,Private Ltd,CLIENT,2003-05-21,Logistics,1305,55333540.31,Synthetic logistics business activity.,1
+ENT-00184,Ironvale Services Group,REG-024-805946,JUR-024,Holding Company,HOLDING_COMPANY,2009-10-15,Wholesale Distribution,26,41527787.02,Synthetic holding-company ownership vehicle.,1
+ENT-00185,Riverton Solutions LLC,REG-024-912411,JUR-024,LLC,CLIENT,2023-12-28,Real Estate,671,39124890.22,Synthetic real estate business activity.,1
+ENT-00186,Northstar Ventures Group,REG-005-180868,JUR-005,LLC,CLIENT,2020-11-14,Logistics,8,2265827.67,Synthetic logistics business activity.,1
+ENT-00187,Meridian Consulting S.A.,REG-002-341349,JUR-002,Partnership,CLIENT,2019-02-23,Real Estate,85,4715562.51,Synthetic real estate business activity.,1
+ENT-00188,Futura Advisory Pvt Ltd,REG-017-680383,JUR-017,Private Ltd,CLIENT,2015-05-22,Consulting,18,706449.59,Synthetic consulting business activity.,1
+ENT-00189,Futura Exports LLC,REG-018-901598,JUR-018,Private Ltd,CLIENT,2024-07-09,Import/Export,75,4804082.15,Synthetic import/export business activity.,1
+ENT-00190,Crescent Distribution S.A.,REG-013-242428,JUR-013,Private Ltd,CLIENT,2019-12-18,Technology Services,25,1704893.33,Synthetic technology services business activity.,1
+ENT-00191,Lumen Ventures Pvt Ltd,REG-001-518905,JUR-001,Private Ltd,CLIENT,2021-02-17,Real Estate,11,3952122.42,Synthetic real estate business activity.,1
+ENT-00192,Orchid Distribution LLC,REG-014-824942,JUR-014,Holding Company,HOLDING_COMPANY,2015-02-08,Agriculture,10,6558208.4,Synthetic holding-company ownership vehicle.,1
+ENT-00193,Juniper Exports S.A.,REG-008-325240,JUR-008,Partnership,CLIENT,2010-11-10,Infrastructure,21,3172620.1,Synthetic infrastructure business activity.,1
+ENT-00194,Futura Exports LLC,REG-015-930260,JUR-015,LLC,CLIENT,2002-11-11,Real Estate,43,15643247.06,Synthetic real estate business activity.,1
+ENT-00195,Orchid Solutions S.A.,REG-003-870307,JUR-003,LLP,CLIENT,2011-12-20,Manufacturing,20,14943981.49,Synthetic manufacturing business activity.,1
+ENT-00196,Quartz Ventures Partners,REG-010-261100,JUR-010,Private Ltd,CLIENT,2008-11-20,Wholesale Distribution,25,1120079.29,Synthetic wholesale distribution business activity.,1
+ENT-00197,Talon Solutions Partners,REG-023-833963,JUR-023,Trust,CLIENT,2003-10-28,E-commerce,77,2621063.03,Synthetic e-commerce business activity.,1
+ENT-00198,Ironvale Ventures S.A.,REG-006-212418,JUR-006,Partnership,CLIENT,2025-06-20,Construction,71,1555589.26,Synthetic construction business activity.,1
+ENT-00199,Keystone Advisory Pvt Ltd,REG-006-395307,JUR-006,Holding Company,HOLDING_COMPANY,2008-02-29,Payment Services,6,3405301.64,Synthetic holding-company ownership vehicle.,1
+ENT-00200,Pinnacle Trading S.A.,REG-023-367494,JUR-023,Trust,CLIENT,2016-02-19,Medical Supplies,15,2709614.29,Synthetic medical supplies business activity.,1
+ENT-00201,Apex Industrial Pvt Ltd,REG-008-634106,JUR-008,Private Ltd,CLIENT,2022-09-09,Medical Supplies,7,3214497.04,Synthetic medical supplies business activity.,1
+ENT-00202,Futura Commodities Pvt Ltd,REG-001-856429,JUR-001,Private Ltd,CLIENT,2020-10-10,Mining Services,20,2477989.53,Synthetic mining services business activity.,1
+ENT-00203,Ironvale Consulting LLC,REG-016-677726,JUR-016,Trust,CLIENT,2018-01-02,Mining Services,78,1216793.1,Synthetic mining services business activity.,1
+ENT-00204,Dorian Capital Partners,REG-008-510820,JUR-008,Holding Company,HOLDING_COMPANY,2016-02-13,Consulting,15,2403644.31,Synthetic holding-company ownership vehicle.,1
+ENT-00205,Unity Distribution Group,REG-017-978425,JUR-017,Holding Company,HOLDING_COMPANY,2021-04-03,Import/Export,3,2558184.31,Synthetic parent holding vehicle.,1
+ENT-00206,Bluegate Holdings Group,REG-024-716137,JUR-024,LLP,CLIENT,2019-01-28,Medical Supplies,10,5724152.77,Synthetic medical supplies business activity.,1
+ENT-00207,Meridian Solutions Group,REG-018-287301,JUR-018,Private Ltd,CLIENT,2010-07-22,Medical Supplies,885,25139763.89,Synthetic medical supplies business activity.,1
+ENT-00208,Pinnacle Logistics LLC,REG-001-415083,JUR-001,Private Ltd,CLIENT,2019-08-22,Medical Supplies,678,13879385.09,Synthetic medical supplies business activity.,1
+ENT-00209,Riverton Ventures Group,REG-004-512906,JUR-004,Holding Company,HOLDING_COMPANY,2009-07-04,Payment Services,30,21816137.82,Synthetic holding-company ownership vehicle.,1
+ENT-00210,Vector Trading Ltd,REG-015-754938,JUR-015,LLC,CLIENT,2023-04-27,Construction,1,15913731.15,Synthetic construction business activity.,1
+ENT-00211,Apex Industrial Partners,REG-023-879022,JUR-023,Private Ltd,CLIENT,2011-01-26,Technology Services,15,3644480.99,Synthetic technology services business activity.,1
+ENT-00212,Lumen Solutions S.A.,REG-004-784788,JUR-004,Partnership,CLIENT,2020-04-09,Consulting,416,51388231.06,Synthetic consulting business activity.,1
+ENT-00213,Quartz Trading S.A.,REG-023-878271,JUR-023,Private Ltd,CLIENT,2017-04-29,Medical Supplies,49,832031.82,Synthetic medical supplies business activity.,1
+ENT-00214,Lumen Consulting S.A.,REG-012-579581,JUR-012,Holding Company,HOLDING_COMPANY,2025-01-02,Wholesale Distribution,33,1507368.23,Synthetic holding-company ownership vehicle.,1
+ENT-00215,Arden Holdings Pvt Ltd,REG-007-110081,JUR-007,Holding Company,HOLDING_COMPANY,2003-04-02,Import/Export,11,1603560.55,Synthetic parent holding vehicle.,1
+ENT-00216,Eastmark Advisory Group,REG-014-823787,JUR-014,LLP,CLIENT,1999-10-28,Agriculture,76,3765677.52,Synthetic agriculture business activity.,1
+ENT-00217,Riverton Logistics LLC,REG-007-494284,JUR-007,Holding Company,HOLDING_COMPANY,2008-01-16,Real Estate,35,2924503.42,Synthetic holding-company ownership vehicle.,1
+ENT-00218,Pinnacle Solutions Group,REG-001-656090,JUR-001,Holding Company,HOLDING_COMPANY,2021-07-08,E-commerce,8,6111587.56,Synthetic parent holding vehicle.,1
+ENT-00219,Orchid Capital Pvt Ltd,REG-017-188115,JUR-017,Private Ltd,CLIENT,2002-09-13,E-commerce,49,3681596.25,Synthetic e-commerce business activity.,1
+ENT-00220,Bluegate Trading Group,REG-006-209557,JUR-006,Holding Company,HOLDING_COMPANY,2023-06-02,Logistics,29,6841891.27,Synthetic holding-company ownership vehicle.,1
+ENT-00221,Ironvale Logistics Partners,REG-002-778704,JUR-002,Private Ltd,CLIENT,2001-08-02,Logistics,883,53530138.84,Synthetic logistics business activity.,1
+ENT-00222,Pinnacle Ventures S.A.,REG-018-840294,JUR-018,LLC,CLIENT,2016-12-09,Mining Services,738,40584329.84,Synthetic mining services business activity.,1
+ENT-00223,Bluegate Advisory Group,REG-001-439876,JUR-001,Private Ltd,CLIENT,2023-09-01,Medical Supplies,194,7413029.08,Synthetic medical supplies business activity.,1
+ENT-00224,Harbor Trading Group,REG-015-691210,JUR-015,LLC,CLIENT,2008-05-14,Infrastructure,13,3706524.81,Synthetic infrastructure business activity.,1
+ENT-00225,Eastmark Holdings Group,REG-014-743062,JUR-014,Holding Company,HOLDING_COMPANY,2014-11-20,Consulting,12,7531457.28,Synthetic holding-company ownership vehicle.,1
+ENT-00226,Pinnacle Holdings LLC,REG-018-891520,JUR-018,Private Ltd,CLIENT,2007-06-18,Real Estate,225,30415705.79,Synthetic real estate business activity.,1
+ENT-00227,Summit Commodities Pvt Ltd,REG-002-547953,JUR-002,Private Ltd,CLIENT,2006-05-04,Mining Services,51,4233481.98,Synthetic mining services business activity.,1
+ENT-00228,Eastmark Holdings Pvt Ltd,REG-004-618894,JUR-004,Trust,CLIENT,2017-08-16,Agriculture,585,70097788.59,Synthetic agriculture business activity.,1
+ENT-00229,Unity Solutions S.A.,REG-014-998565,JUR-014,Holding Company,HOLDING_COMPANY,2000-08-17,Manufacturing,1,79645918.06,Synthetic holding-company ownership vehicle.,1
+ENT-00230,Crescent Industrial Ltd,REG-013-185502,JUR-013,Private Ltd,CLIENT,2003-09-29,Technology Services,1400,11369681.41,Synthetic technology services business activity.,1
+ENT-00231,Crescent Capital S.A.,REG-001-317088,JUR-001,Holding Company,HOLDING_COMPANY,2025-11-09,Technology Services,10,13344935.82,Synthetic holding-company ownership vehicle.,1
+ENT-00232,Meridian Commodities LLC,REG-024-525943,JUR-024,Holding Company,HOLDING_COMPANY,2011-04-15,Real Estate,5,12309729.49,Synthetic parent holding vehicle.,1
+ENT-00233,Pinnacle Technologies Partners,REG-002-357793,JUR-002,Private Ltd,CLIENT,2020-07-19,Consulting,59,11594047.92,Synthetic consulting business activity.,1
+ENT-00234,Summit Ventures LLC,REG-001-310114,JUR-001,LLC,CLIENT,2022-09-01,Wholesale Distribution,31,2443809.66,Synthetic wholesale distribution business activity.,1
+ENT-00235,Bluegate Distribution Pvt Ltd,REG-023-696223,JUR-023,Private Ltd,CLIENT,2004-10-15,Shipping Services,45,4491508.92,Synthetic shipping services business activity.,1
+ENT-00236,Juniper Ventures Partners,REG-020-847373,JUR-020,Trust,CLIENT,2012-04-03,Wholesale Distribution,13,329076.27,Synthetic wholesale distribution business activity.,1
+ENT-00237,Talon Logistics Ltd,REG-002-888051,JUR-002,Private Ltd,CLIENT,2019-07-10,Consulting,43,4594876.51,Synthetic consulting business activity.,1
+ENT-00238,Arden Minerals Ltd,REG-013-950424,JUR-013,Private Ltd,CLIENT,2009-06-10,Medical Supplies,35,5789413.99,Synthetic medical supplies business activity.,1
+ENT-00239,Riverton Industrial Pvt Ltd,REG-003-243157,JUR-003,LLC,CLIENT,2009-11-07,Real Estate,135,49291063.81,Synthetic real estate business activity.,1
+ENT-00240,Eastmark Advisory Partners,REG-002-282701,JUR-002,LLP,CLIENT,2004-12-17,Technology Services,1212,75667788.24,Synthetic technology services business activity.,1
+ENT-00241,Orchid Advisory Pvt Ltd,REG-003-874940,JUR-003,Private Ltd,CLIENT,2016-04-22,Real Estate,36,3819663.49,Synthetic real estate business activity.,1
+ENT-00242,Summit Technologies Group,REG-004-217707,JUR-004,Holding Company,HOLDING_COMPANY,2019-01-09,Medical Supplies,15,3746639.58,Synthetic holding-company ownership vehicle.,1
+ENT-00243,Talon Services S.A.,REG-001-276207,JUR-001,Partnership,CLIENT,2013-04-09,Technology Services,35,28551699.44,Synthetic technology services business activity.,1
+ENT-00244,Eastmark Supply Pvt Ltd,REG-003-189310,JUR-003,Holding Company,HOLDING_COMPANY,2013-07-10,E-commerce,27,39334471.29,Synthetic holding-company ownership vehicle.,1
+ENT-00245,Bluegate Distribution Ltd,REG-018-182295,JUR-018,Trust,CLIENT,1999-05-20,Shipping Services,85,1835947.79,Synthetic shipping services business activity.,1
+ENT-00246,Juniper Industrial S.A.,REG-011-747061,JUR-011,Holding Company,HOLDING_COMPANY,2000-09-09,Payment Services,31,2002369.95,Synthetic holding-company ownership vehicle.,1
+ENT-00247,Summit Solutions Pvt Ltd,REG-011-684472,JUR-011,Holding Company,HOLDING_COMPANY,2003-01-16,Construction,11,3048222.14,Synthetic parent holding vehicle.,1
+ENT-00248,Meridian Minerals Partners,REG-017-865753,JUR-017,LLP,CLIENT,2012-09-21,Payment Services,219,16471125.15,Synthetic payment services business activity.,1
+ENT-00249,Bluegate Logistics Group,REG-017-982730,JUR-017,Holding Company,HOLDING_COMPANY,1998-06-10,Medical Supplies,20,34420690.34,Synthetic holding-company ownership vehicle.,1
+ENT-00250,Cedar Minerals Pvt Ltd,REG-004-939039,JUR-004,LLC,CLIENT,1998-07-31,Shipping Services,26,1905575.94,Synthetic shipping services business activity.,1
+ENT-00251,Lumen Distribution LLC,REG-013-652836,JUR-013,Holding Company,HOLDING_COMPANY,1998-10-22,Manufacturing,1,4107252.38,Synthetic holding-company ownership vehicle.,1
+ENT-00252,Westbridge Advisory Pvt Ltd,REG-023-555761,JUR-023,Private Ltd,CLIENT,2022-12-24,Logistics,1248,92346857.38,Synthetic logistics business activity.,1
+ENT-00253,Unity Exports LLC,REG-014-700198,JUR-014,Holding Company,HOLDING_COMPANY,2001-09-15,Construction,25,79979382.0,Synthetic holding-company ownership vehicle.,1
+ENT-00254,Bluegate Exports Pvt Ltd,REG-004-887562,JUR-004,LLC,CLIENT,1998-01-31,Import/Export,11,2365203.63,Synthetic import/export business activity.,1
+ENT-00255,Lumen Logistics Group,REG-004-932961,JUR-004,Holding Company,HOLDING_COMPANY,2015-07-24,Agriculture,16,4710588.02,Synthetic holding-company ownership vehicle.,1
+ENT-00256,Keystone Trading S.A.,REG-017-400003,JUR-017,Holding Company,HOLDING_COMPANY,2025-12-02,Agriculture,3,6117323.56,Synthetic parent holding vehicle.,1
+ENT-00257,Westbridge Minerals Group,REG-023-696582,JUR-023,Trust,CLIENT,2024-12-10,Medical Supplies,75,1110633.57,Synthetic medical supplies business activity.,1
+ENT-00258,Unity Distribution Partners,REG-020-339507,JUR-020,LLC,CLIENT,2020-09-23,Consulting,64,21386712.33,Synthetic consulting business activity.,1
+ENT-00259,Cedar Advisory S.A.,REG-010-427397,JUR-010,Holding Company,HOLDING_COMPANY,2003-11-24,Shipping Services,21,19306364.23,Synthetic holding-company ownership vehicle.,1
+ENT-00260,Keystone Ventures Group,REG-004-404104,JUR-004,Private Ltd,CLIENT,1998-03-08,Logistics,211,23977666.57,Synthetic logistics business activity.,1
+ENT-00261,Bluegate Trading LLC,REG-023-190592,JUR-023,LLC,CLIENT,2024-12-30,Import/Export,32,1933634.03,Synthetic import/export business activity.,1
+ENT-00262,Futura Supply Partners,REG-006-562314,JUR-006,Private Ltd,CLIENT,2009-08-30,Real Estate,543,6272786.61,Synthetic real estate business activity.,1
+ENT-00263,Vector Minerals LLC,REG-004-894677,JUR-004,Private Ltd,CLIENT,2021-12-15,Construction,13,1027899.78,Synthetic construction business activity.,1
+ENT-00264,Talon Industrial Partners,REG-017-512220,JUR-017,LLC,CLIENT,2023-05-27,Technology Services,61,26388027.15,Synthetic technology services business activity.,1
+ENT-00265,Quartz Exports LLC,REG-004-741680,JUR-004,Holding Company,HOLDING_COMPANY,2003-03-31,Construction,26,45781107.23,Synthetic holding-company ownership vehicle.,1
+ENT-00266,Quartz Technologies Group,REG-023-839858,JUR-023,Private Ltd,CLIENT,2014-05-15,Real Estate,45,5819347.43,Synthetic real estate business activity.,1
+ENT-00267,Bluegate Advisory Pvt Ltd,REG-012-709870,JUR-012,Holding Company,HOLDING_COMPANY,2022-01-24,E-commerce,17,8315909.92,Synthetic holding-company ownership vehicle.,1
+ENT-00268,Talon Ventures S.A.,REG-021-557915,JUR-021,Holding Company,HOLDING_COMPANY,2006-03-26,Infrastructure,6,15341762.45,Synthetic parent holding vehicle.,1
+ENT-00269,Meridian Consulting S.A.,REG-013-441641,JUR-013,Private Ltd,CLIENT,2005-04-19,Logistics,201,18064451.97,Synthetic logistics business activity.,1
+ENT-00270,Northstar Distribution Group,REG-001-423565,JUR-001,LLC,CLIENT,2016-04-08,Technology Services,79,3395197.65,Synthetic technology services business activity.,1
+ENT-00271,Ironvale Solutions Group,REG-003-543097,JUR-003,LLC,CLIENT,2022-02-25,Agriculture,19,2060504.77,Synthetic agriculture business activity.,1
+ENT-00272,Orchid Services Partners,REG-010-971270,JUR-010,Private Ltd,CLIENT,1999-06-13,Consulting,16,5663791.23,Synthetic consulting business activity.,1
+ENT-00273,Beacon Industrial Pvt Ltd,REG-006-367117,JUR-006,Private Ltd,CLIENT,2006-11-07,Agriculture,979,16929283.01,Synthetic agriculture business activity.,1
+ENT-00274,Bluegate Technologies Group,REG-021-501484,JUR-021,Private Ltd,CLIENT,2023-07-31,Logistics,50,507636.97,Synthetic logistics business activity.,1
+ENT-00275,Summit Solutions Partners,REG-016-873997,JUR-016,Private Ltd,CLIENT,2014-06-23,Medical Supplies,154,111152231.55,Synthetic medical supplies business activity.,1
+ENT-00276,Orchid Advisory S.A.,REG-001-725791,JUR-001,LLP,CLIENT,2009-04-25,Payment Services,490,38385653.79,Synthetic payment services business activity.,1
+ENT-00277,Futura Distribution Pvt Ltd,REG-001-467427,JUR-001,LLP,CLIENT,2007-04-18,Import/Export,36,2162173.84,Synthetic import/export business activity.,1
+ENT-00278,Quartz Minerals S.A.,REG-023-181720,JUR-023,Private Ltd,CLIENT,2001-10-11,Manufacturing,226,35909578.98,Synthetic manufacturing business activity.,1
+ENT-00279,Unity Capital Ltd,REG-017-435431,JUR-017,Partnership,CLIENT,1998-06-20,Payment Services,1093,113715025.04,Synthetic payment services business activity.,1
+ENT-00280,Northstar Advisory Partners,REG-019-493233,JUR-019,Holding Company,HOLDING_COMPANY,2020-07-21,Infrastructure,19,132189115.61,Synthetic holding-company ownership vehicle.,1
+ENT-00281,Beacon Services Group,REG-005-109532,JUR-005,Trust,CLIENT,2025-07-08,Real Estate,31,2989183.75,Synthetic real estate business activity.,1
+ENT-00282,Lumen Commodities LLC,REG-003-911804,JUR-003,Private Ltd,CLIENT,2001-01-26,E-commerce,414,64112231.56,Synthetic e-commerce business activity.,1
+ENT-00283,Futura Trading LLC,REG-017-192661,JUR-017,Holding Company,HOLDING_COMPANY,2009-12-23,Mining Services,1,96250162.82,Synthetic holding-company ownership vehicle.,1
+ENT-00284,Talon Services Partners,REG-009-982847,JUR-009,Partnership,CLIENT,2019-11-24,Mining Services,23,3377819.74,Synthetic mining services business activity.,1
+ENT-00285,Orchid Holdings Pvt Ltd,REG-005-788525,JUR-005,Private Ltd,CLIENT,2023-01-01,Consulting,62,3347196.06,Synthetic consulting business activity.,1
+ENT-00286,Apex Holdings Ltd,REG-002-679294,JUR-002,Holding Company,HOLDING_COMPANY,2006-05-02,Real Estate,12,3349475.47,Synthetic holding-company ownership vehicle.,1
+ENT-00287,Pinnacle Minerals Group,REG-024-136820,JUR-024,LLP,CLIENT,2007-08-19,E-commerce,45,4490855.4,Synthetic e-commerce business activity.,1
+ENT-00288,Orchid Supply S.A.,REG-003-524032,JUR-003,Private Ltd,CLIENT,2016-04-22,Agriculture,122,21153503.81,Synthetic agriculture business activity.,1
+ENT-00289,Harbor Capital Partners,REG-015-762524,JUR-015,Trust,CLIENT,2011-01-07,Construction,31,3945719.03,Synthetic construction business activity.,1
+ENT-00290,Eastmark Supply Ltd,REG-006-510083,JUR-006,Private Ltd,CLIENT,2023-02-13,Shipping Services,3,3848859.33,Synthetic shipping services business activity.,1
+ENT-00291,Keystone Consulting Partners,REG-023-370654,JUR-023,Trust,CLIENT,2009-05-14,Mining Services,135,45489099.76,Synthetic mining services business activity.,1
+ENT-00292,Meridian Ventures S.A.,REG-006-926101,JUR-006,Trust,CLIENT,2009-02-08,Consulting,169,20615371.25,Synthetic consulting business activity.,1
+ENT-00293,Vector Commodities Ltd,REG-017-376274,JUR-017,Partnership,CLIENT,2017-11-05,Real Estate,408,108240082.49,Synthetic real estate business activity.,1
+ENT-00294,Lumen Ventures Ltd,REG-014-641560,JUR-014,Partnership,CLIENT,2023-11-17,Import/Export,36,5178489.66,Synthetic import/export business activity.,1
+ENT-00295,Beacon Logistics Ltd,REG-013-655507,JUR-013,Private Ltd,CLIENT,2003-11-21,Mining Services,724,107720491.56,Synthetic mining services business activity.,1
+ENT-00296,Unity Consulting Ltd,REG-006-339471,JUR-006,Private Ltd,CLIENT,2019-05-31,Payment Services,43,2849967.65,Synthetic payment services business activity.,1
+ENT-00297,Lumen Ventures LLC,REG-011-405898,JUR-011,Partnership,CLIENT,2004-06-08,Real Estate,68,2517512.86,Synthetic real estate business activity.,1
+ENT-00298,Meridian Logistics Ltd,REG-006-223192,JUR-006,LLC,CLIENT,2015-04-20,Import/Export,125,48525243.92,Synthetic import/export business activity.,1
+ENT-00299,Eastmark Distribution Group,REG-002-239227,JUR-002,Holding Company,HOLDING_COMPANY,2011-04-17,Medical Supplies,15,38531095.48,Synthetic holding-company ownership vehicle.,1
+ENT-00300,Lumen Services Pvt Ltd,REG-017-806674,JUR-017,Private Ltd,CLIENT,2025-09-25,Import/Export,42,25091003.78,Synthetic import/export business activity.,1
+ENT-00301,Beacon Capital Pvt Ltd,REG-023-327760,JUR-023,Trust,CLIENT,2010-05-07,Logistics,42,1408166.25,Synthetic logistics business activity.,1
+ENT-00302,Arden Solutions S.A.,REG-002-771428,JUR-002,LLC,CLIENT,2010-04-22,Import/Export,188,2835600.83,Synthetic import/export business activity.,1
+ENT-00303,Riverton Commodities LLC,REG-005-315434,JUR-005,Trust,CLIENT,2012-11-26,Wholesale Distribution,43,1457216.89,Synthetic wholesale distribution business activity.,1
+ENT-00304,Unity Services Ltd,REG-007-378220,JUR-007,Private Ltd,CLIENT,2001-04-01,Manufacturing,68,2260698.96,Synthetic manufacturing business activity.,1
+ENT-00305,Keystone Commodities S.A.,REG-019-222241,JUR-019,Holding Company,HOLDING_COMPANY,2008-03-09,Manufacturing,25,2795736.03,Synthetic holding-company ownership vehicle.,1
+ENT-00306,Riverton Exports Group,REG-024-234348,JUR-024,Holding Company,HOLDING_COMPANY,2013-04-13,E-commerce,1,4995644.89,Synthetic parent holding vehicle.,1
+ENT-00307,Pinnacle Distribution Pvt Ltd,REG-022-672519,JUR-022,LLC,CLIENT,2007-09-21,Logistics,447,72666476.94,Synthetic logistics business activity.,1
+ENT-00308,Orchid Exports LLC,REG-018-446700,JUR-018,LLC,CLIENT,2018-08-16,Import/Export,315,56913459.78,Synthetic import/export business activity.,1
+ENT-00309,Talon Services LLC,REG-003-640219,JUR-003,Holding Company,HOLDING_COMPANY,2004-03-31,Consulting,26,104752294.46,Synthetic holding-company ownership vehicle.,1
+ENT-00310,Cedar Capital LLC,REG-008-474516,JUR-008,Private Ltd,CLIENT,2013-05-11,Real Estate,24,4790126.06,Synthetic real estate business activity.,1
+ENT-00311,Vector Exports Ltd,REG-023-728403,JUR-023,Holding Company,HOLDING_COMPANY,2015-02-08,Construction,18,6190360.72,Synthetic holding-company ownership vehicle.,1
+ENT-00312,Pinnacle Ventures Pvt Ltd,REG-003-608662,JUR-003,Private Ltd,CLIENT,2015-04-14,Real Estate,29,1975949.78,Synthetic real estate business activity.,1
+ENT-00313,Northstar Trading S.A.,REG-001-190180,JUR-001,Holding Company,HOLDING_COMPANY,2011-10-31,Agriculture,25,4285915.85,Synthetic holding-company ownership vehicle.,1
+ENT-00314,Unity Consulting Pvt Ltd,REG-013-414170,JUR-013,Private Ltd,CLIENT,2021-06-30,Medical Supplies,31,4385229.4,Synthetic medical supplies business activity.,1
+ENT-00315,Dorian Trading Pvt Ltd,REG-008-601061,JUR-008,Partnership,CLIENT,2025-05-12,Infrastructure,43,322784.3,Synthetic infrastructure business activity.,1
+ENT-00316,Cedar Consulting Group,REG-003-380414,JUR-003,Trust,CLIENT,2023-06-02,Mining Services,68,2067561.5,Synthetic mining services business activity.,1
+ENT-00317,Vector Advisory Partners,REG-005-621796,JUR-005,Holding Company,HOLDING_COMPANY,2006-06-19,E-commerce,31,2739283.16,Synthetic holding-company ownership vehicle.,1
+ENT-00318,Lumen Industrial Pvt Ltd,REG-007-299113,JUR-007,Holding Company,HOLDING_COMPANY,2002-12-28,Consulting,11,1681938.33,Synthetic parent holding vehicle.,1
+ENT-00319,Dorian Technologies Ltd,REG-009-901011,JUR-009,LLC,CLIENT,2014-07-20,Real Estate,51,3415881.1,Synthetic real estate business activity.,1
+ENT-00320,Riverton Advisory Group,REG-011-342054,JUR-011,Holding Company,HOLDING_COMPANY,2015-11-04,Wholesale Distribution,4,6439715.96,Synthetic holding-company ownership vehicle.,1
+ENT-00321,Beacon Capital Group,REG-001-947987,JUR-001,LLP,CLIENT,2022-12-10,Real Estate,85,4887457.49,Synthetic real estate business activity.,1
+ENT-00322,Orchid Consulting Partners,REG-015-216539,JUR-015,Trust,CLIENT,2004-12-25,Logistics,43,4658855.73,Synthetic logistics business activity.,1
+ENT-00323,Summit Services Partners,REG-018-198271,JUR-018,Private Ltd,CLIENT,2013-02-11,E-commerce,58,4379345.28,Synthetic e-commerce business activity.,1
+ENT-00324,Meridian Exports Group,REG-019-877643,JUR-019,Private Ltd,CLIENT,2021-08-31,Agriculture,53,4108590.74,Synthetic agriculture business activity.,1
+ENT-00325,Summit Advisory Ltd,REG-002-290805,JUR-002,LLC,CLIENT,2025-05-09,Real Estate,25,9749134.71,Synthetic real estate business activity.,1
+ENT-00326,Meridian Logistics Partners,REG-015-383657,JUR-015,LLP,CLIENT,2005-02-25,Shipping Services,80,668600.4,Synthetic shipping services business activity.,1
+ENT-00327,Keystone Distribution LLC,REG-016-555797,JUR-016,LLC,CLIENT,2019-05-25,Logistics,1289,76801128.8,Synthetic logistics business activity.,1
+ENT-00328,Vector Trading Group,REG-018-785324,JUR-018,Private Ltd,CLIENT,2003-07-16,E-commerce,76,481807.74,Synthetic e-commerce business activity.,1
+ENT-00329,Northstar Advisory Partners,REG-018-396937,JUR-018,Private Ltd,CLIENT,2017-09-22,Infrastructure,153,54890993.01,Synthetic infrastructure business activity.,1
+ENT-00330,Crescent Trading S.A.,REG-005-684450,JUR-005,Private Ltd,CLIENT,2002-08-10,Construction,18,5481903.29,Synthetic construction business activity.,1
+ENT-00331,Juniper Commodities Group,REG-008-479312,JUR-008,Holding Company,HOLDING_COMPANY,2016-08-08,E-commerce,34,8791573.36,Synthetic holding-company ownership vehicle.,1
+ENT-00332,Westbridge Logistics Pvt Ltd,REG-022-342707,JUR-022,Holding Company,HOLDING_COMPANY,2023-04-23,Construction,10,12139145.9,Synthetic parent holding vehicle.,1
+ENT-00333,Quartz Exports S.A.,REG-002-159022,JUR-002,LLP,CLIENT,2011-09-10,Mining Services,36,2462278.94,Synthetic mining services business activity.,1
+ENT-00334,Pinnacle Services Pvt Ltd,REG-014-833436,JUR-014,Holding Company,HOLDING_COMPANY,2024-06-30,Real Estate,4,3329072.44,Synthetic holding-company ownership vehicle.,1
+ENT-00335,Keystone Logistics Group,REG-013-585304,JUR-013,Partnership,CLIENT,2002-06-29,E-commerce,39,5089874.46,Synthetic e-commerce business activity.,1
+ENT-00336,Westbridge Minerals Group,REG-011-436447,JUR-011,Holding Company,HOLDING_COMPANY,2004-07-07,Logistics,34,4325738.46,Synthetic holding-company ownership vehicle.,1
+ENT-00337,Crescent Ventures Partners,REG-012-513170,JUR-012,Holding Company,HOLDING_COMPANY,2013-05-05,Construction,16,9901701.93,Synthetic parent holding vehicle.,1
+ENT-00338,Lumen Advisory S.A.,REG-015-519340,JUR-015,LLC,CLIENT,2016-03-23,Real Estate,33,2051990.01,Synthetic real estate business activity.,1
+ENT-00339,Bluegate Commodities Group,REG-018-482404,JUR-018,Private Ltd,CLIENT,2005-02-20,Construction,235,42164608.57,Synthetic construction business activity.,1
+ENT-00340,Keystone Holdings LLC,REG-022-133332,JUR-022,Private Ltd,CLIENT,2025-09-26,Consulting,1269,64869894.29,Synthetic consulting business activity.,1
+ENT-00341,Meridian Capital S.A.,REG-013-649370,JUR-013,LLC,CLIENT,2020-08-27,Wholesale Distribution,838,21828234.67,Synthetic wholesale distribution business activity.,1
+ENT-00342,Westbridge Minerals Group,REG-023-311608,JUR-023,Private Ltd,CLIENT,1998-09-21,Construction,15,4803056.84,Synthetic construction business activity.,1
+ENT-00343,Bluegate Solutions LLC,REG-002-693392,JUR-002,Private Ltd,CLIENT,2017-12-14,Logistics,56,11563596.84,Synthetic logistics business activity.,1
+ENT-00344,Ironvale Capital Partners,REG-008-879925,JUR-008,Holding Company,HOLDING_COMPANY,2001-03-10,Medical Supplies,15,24778888.19,Synthetic holding-company ownership vehicle.,1
+ENT-00345,Bluegate Technologies Group,REG-021-631727,JUR-021,Private Ltd,CLIENT,2004-04-12,Shipping Services,32,3511415.21,Synthetic shipping services business activity.,1
+ENT-00346,Unity Commodities S.A.,REG-023-309820,JUR-023,Private Ltd,CLIENT,2020-04-24,Wholesale Distribution,486,45944757.46,Synthetic wholesale distribution business activity.,1
+ENT-00347,Unity Consulting Pvt Ltd,REG-007-607655,JUR-007,Private Ltd,CLIENT,2013-01-14,Technology Services,72,764685.6,Synthetic technology services business activity.,1
+ENT-00348,Harbor Industrial Group,REG-002-987207,JUR-002,Private Ltd,CLIENT,2013-08-22,Wholesale Distribution,749,35173336.5,Synthetic wholesale distribution business activity.,1
+ENT-00349,Riverton Distribution Ltd,REG-023-149309,JUR-023,Trust,CLIENT,2022-10-20,Construction,14,5304105.51,Synthetic construction business activity.,1
+ENT-00350,Eastmark Holdings Group,REG-010-201701,JUR-010,Private Ltd,CLIENT,2001-02-23,Mining Services,870,98911516.98,Synthetic mining services business activity.,1
+ENT-00351,Dorian Technologies S.A.,REG-016-623040,JUR-016,Holding Company,HOLDING_COMPANY,2008-01-11,Medical Supplies,33,174168352.44,Synthetic holding-company ownership vehicle.,1
+ENT-00352,Riverton Advisory Partners,REG-024-509319,JUR-024,Private Ltd,CLIENT,2020-05-19,Real Estate,62,2236394.58,Synthetic real estate business activity.,1
+ENT-00353,Futura Trading S.A.,REG-003-610268,JUR-003,Private Ltd,CLIENT,2005-08-03,Shipping Services,108,62542649.03,Synthetic shipping services business activity.,1
+ENT-00354,Ironvale Capital LLC,REG-018-323304,JUR-018,Private Ltd,CLIENT,2007-10-09,Real Estate,84,3404990.95,Synthetic real estate business activity.,1
+ENT-00355,Arden Trading Ltd,REG-002-698014,JUR-002,LLP,CLIENT,1998-02-03,Payment Services,52,4784078.03,Synthetic payment services business activity.,1
+ENT-00356,Apex Distribution S.A.,REG-013-211815,JUR-013,Holding Company,HOLDING_COMPANY,2016-06-27,Real Estate,9,7845904.94,Synthetic holding-company ownership vehicle.,1
+ENT-00357,Cedar Capital S.A.,REG-013-254420,JUR-013,LLP,CLIENT,2021-12-01,Payment Services,61,3345530.51,Synthetic payment services business activity.,1
+ENT-00358,Beacon Capital Ltd,REG-013-209265,JUR-013,Private Ltd,CLIENT,2017-09-27,Construction,98,11215187.81,Synthetic construction business activity.,1
+ENT-00359,Orchid Minerals LLC,REG-006-728759,JUR-006,Holding Company,HOLDING_COMPANY,2002-07-14,Import/Export,9,13997560.2,Synthetic holding-company ownership vehicle.,1
+ENT-00360,Pinnacle Ventures Ltd,REG-022-706892,JUR-022,Partnership,CLIENT,2004-06-04,Wholesale Distribution,109,51197837.95,Synthetic wholesale distribution business activity.,1
+ENT-00361,Westbridge Exports LLC,REG-013-135635,JUR-013,LLP,CLIENT,1999-01-10,Manufacturing,61,3443285.98,Synthetic manufacturing business activity.,1
+ENT-00362,Crescent Logistics S.A.,REG-020-852035,JUR-020,Private Ltd,CLIENT,2020-05-30,Agriculture,1267,34391168.48,Synthetic agriculture business activity.,1
+ENT-00363,Orchid Advisory LLC,REG-004-660479,JUR-004,LLP,CLIENT,2005-08-26,Consulting,546,50725461.8,Synthetic consulting business activity.,1
+ENT-00364,Harbor Ventures Partners,REG-009-775169,JUR-009,Partnership,CLIENT,2006-04-14,Shipping Services,38,3165739.71,Synthetic shipping services business activity.,1
+ENT-00365,Summit Ventures Group,REG-004-860767,JUR-004,Holding Company,HOLDING_COMPANY,1998-07-20,Shipping Services,11,2179396.37,Synthetic holding-company ownership vehicle.,1
+ENT-00366,Orchid Trading S.A.,REG-007-307328,JUR-007,LLP,CLIENT,2014-08-18,Import/Export,35,2952937.77,Synthetic import/export business activity.,1
+ENT-00367,Crescent Commodities S.A.,REG-003-297597,JUR-003,Private Ltd,CLIENT,2019-08-16,Logistics,822,69434555.89,Synthetic logistics business activity.,1
+ENT-00368,Meridian Logistics LLC,REG-006-841216,JUR-006,Holding Company,HOLDING_COMPANY,2011-09-20,Manufacturing,1,116531213.68,Synthetic holding-company ownership vehicle.,1
+ENT-00369,Lumen Distribution LLC,REG-009-894633,JUR-009,Holding Company,HOLDING_COMPANY,2021-06-10,Construction,15,120968528.72,Synthetic parent holding vehicle.,1
+ENT-00370,Summit Capital Pvt Ltd,REG-004-570969,JUR-004,Partnership,CLIENT,2010-02-08,Logistics,60,4718735.02,Synthetic logistics business activity.,1
+ENT-00371,Vector Solutions S.A.,REG-023-324459,JUR-023,Trust,CLIENT,2000-03-21,Construction,11,1480546.77,Synthetic construction business activity.,1
+ENT-00372,Juniper Commodities Ltd,REG-018-544701,JUR-018,Holding Company,HOLDING_COMPANY,2015-10-13,Agriculture,14,1231304.2,Synthetic holding-company ownership vehicle.,1
+ENT-00373,Futura Services Pvt Ltd,REG-007-305605,JUR-007,Private Ltd,CLIENT,2016-07-04,E-commerce,8,3414761.93,Synthetic e-commerce business activity.,1
+ENT-00374,Northstar Technologies Pvt Ltd,REG-023-611248,JUR-023,Private Ltd,CLIENT,2022-12-19,Construction,65,3195844.64,Synthetic construction business activity.,1
+ENT-00375,Northstar Distribution S.A.,REG-004-614805,JUR-004,Private Ltd,CLIENT,2022-07-26,Medical Supplies,24,3420970.28,Synthetic medical supplies business activity.,1
+ENT-00376,Westbridge Services Pvt Ltd,REG-014-884660,JUR-014,Private Ltd,CLIENT,2015-09-26,E-commerce,16,3684637.25,Synthetic e-commerce business activity.,1
+ENT-00377,Eastmark Logistics Ltd,REG-009-961159,JUR-009,Holding Company,HOLDING_COMPANY,2016-07-25,Wholesale Distribution,7,4583454.58,Synthetic holding-company ownership vehicle.,1
+ENT-00378,Riverton Holdings Group,REG-010-246514,JUR-010,Holding Company,HOLDING_COMPANY,1999-09-12,Consulting,1,9213371.55,Synthetic parent holding vehicle.,1
+ENT-00379,Talon Minerals LLC,REG-019-418199,JUR-019,Private Ltd,CLIENT,2013-11-09,Payment Services,22,302245.29,Synthetic payment services business activity.,1
+ENT-00380,Beacon Distribution Pvt Ltd,REG-013-629324,JUR-013,LLC,CLIENT,2017-04-21,Logistics,84,653085.05,Synthetic logistics business activity.,1
+ENT-00381,Crescent Commodities LLC,REG-005-460480,JUR-005,Private Ltd,CLIENT,2025-10-26,Manufacturing,64,4114208.69,Synthetic manufacturing business activity.,1
+ENT-00382,Orchid Logistics Partners,REG-024-744770,JUR-024,Holding Company,HOLDING_COMPANY,2024-06-10,Import/Export,20,3778695.41,Synthetic holding-company ownership vehicle.,1
+ENT-00383,Beacon Capital S.A.,REG-002-239500,JUR-002,Private Ltd,CLIENT,2016-05-11,Wholesale Distribution,10,3676051.75,Synthetic wholesale distribution business activity.,1
+ENT-00384,Keystone Holdings Partners,REG-001-374839,JUR-001,Private Ltd,CLIENT,1998-11-23,Infrastructure,1334,51512115.96,Synthetic infrastructure business activity.,1
+ENT-00385,Vector Capital LLC,REG-013-120182,JUR-013,LLP,CLIENT,2023-07-16,Construction,1118,10543317.27,Synthetic construction business activity.,1
+ENT-00386,Ironvale Capital Partners,REG-006-846743,JUR-006,LLC,CLIENT,2000-11-21,Construction,404,78494742.18,Synthetic construction business activity.,1
+ENT-00387,Summit Technologies Ltd,REG-013-424897,JUR-013,Holding Company,HOLDING_COMPANY,2009-08-03,E-commerce,4,100657356.01,Synthetic holding-company ownership vehicle.,1
+ENT-00388,Futura Trading S.A.,REG-005-151884,JUR-005,LLC,CLIENT,2010-01-18,Real Estate,6,4709952.43,Synthetic real estate business activity.,1
+ENT-00389,Keystone Capital Group,REG-001-954731,JUR-001,LLP,CLIENT,2012-03-25,Infrastructure,22,8318461.81,Synthetic infrastructure business activity.,1
+ENT-00390,Arden Capital Ltd,REG-009-133077,JUR-009,Holding Company,HOLDING_COMPANY,2010-05-18,Manufacturing,31,18190036.17,Synthetic holding-company ownership vehicle.,1
+ENT-00391,Lumen Minerals Group,REG-015-452621,JUR-015,Private Ltd,CLIENT,2003-06-05,Wholesale Distribution,644,113164531.47,Synthetic wholesale distribution business activity.,1
+ENT-00392,Dorian Technologies Pvt Ltd,REG-018-918784,JUR-018,LLP,CLIENT,2013-06-16,Wholesale Distribution,579,56512758.65,Synthetic wholesale distribution business activity.,1
+ENT-00393,Dorian Consulting Pvt Ltd,REG-001-431864,JUR-001,LLC,CLIENT,2014-06-07,Manufacturing,179,20413387.62,Synthetic manufacturing business activity.,1
+ENT-00394,Lumen Commodities Group,REG-010-225343,JUR-010,Private Ltd,CLIENT,2010-08-13,Medical Supplies,10,19544615.46,Synthetic medical supplies business activity.,1
+ENT-00395,Quartz Distribution Ltd,REG-003-424247,JUR-003,Holding Company,HOLDING_COMPANY,2011-06-15,Medical Supplies,13,22230558.58,Synthetic holding-company ownership vehicle.,1
+ENT-00396,Beacon Solutions Partners,REG-003-841164,JUR-003,Private Ltd,CLIENT,2011-06-18,Shipping Services,9,2981444.33,Synthetic shipping services business activity.,1
+ENT-00397,Cedar Logistics LLC,REG-012-858478,JUR-012,LLP,CLIENT,2013-01-15,Agriculture,52,1671155.13,Synthetic agriculture business activity.,1
+ENT-00398,Northstar Services Pvt Ltd,REG-001-320638,JUR-001,Private Ltd,CLIENT,2011-09-16,Technology Services,63,5628086.43,Synthetic technology services business activity.,1
+ENT-00399,Lumen Consulting S.A.,REG-012-297956,JUR-012,Private Ltd,CLIENT,2007-03-06,Agriculture,221,39585501.04,Synthetic agriculture business activity.,1
+ENT-00400,Futura Commodities S.A.,REG-012-966042,JUR-012,Private Ltd,CLIENT,2023-12-13,Manufacturing,53,5730227.69,Synthetic manufacturing business activity.,1
+ENT-00401,Unity Technologies Pvt Ltd,REG-006-452207,JUR-006,Private Ltd,CLIENT,2020-10-14,Real Estate,7,4706406.0,Synthetic real estate business activity.,1
+ENT-00402,Quartz Services Group,REG-021-684246,JUR-021,Holding Company,HOLDING_COMPANY,2004-02-15,Real Estate,2,9887061.2,Synthetic holding-company ownership vehicle.,1
+ENT-00403,Eastmark Consulting Ltd,REG-013-531321,JUR-013,Private Ltd,CLIENT,1998-11-09,Shipping Services,25,993517.48,Synthetic shipping services business activity.,1
+ENT-00404,Futura Logistics S.A.,REG-002-364271,JUR-002,Holding Company,HOLDING_COMPANY,2005-11-04,Consulting,6,1473881.33,Synthetic holding-company ownership vehicle.,1
+ENT-00405,Cedar Minerals Ltd,REG-008-929410,JUR-008,Private Ltd,CLIENT,2010-06-30,Consulting,846,17295408.43,Synthetic consulting business activity.,1
+ENT-00406,Meridian Logistics Partners,REG-024-818310,JUR-024,Private Ltd,CLIENT,2012-12-13,Technology Services,4,5980929.82,Synthetic technology services business activity.,1
+ENT-00407,Talon Minerals Group,REG-015-253595,JUR-015,Holding Company,HOLDING_COMPANY,2006-10-11,Shipping Services,4,8088257.75,Synthetic holding-company ownership vehicle.,1
+ENT-00408,Ironvale Holdings Partners,REG-013-883503,JUR-013,Private Ltd,CLIENT,2008-05-30,Logistics,226,33825833.85,Synthetic logistics business activity.,1
+ENT-00409,Westbridge Industrial S.A.,REG-016-700849,JUR-016,Holding Company,HOLDING_COMPANY,2000-03-06,Shipping Services,33,35618108.98,Synthetic holding-company ownership vehicle.,1
+ENT-00410,Futura Holdings S.A.,REG-006-942236,JUR-006,Private Ltd,CLIENT,2025-10-26,Real Estate,32,2358857.98,Synthetic real estate business activity.,1
+ENT-00411,Futura Commodities LLC,REG-021-209909,JUR-021,LLC,CLIENT,1999-10-27,Logistics,70,3176622.0,Synthetic logistics business activity.,1
+ENT-00412,Westbridge Services Partners,REG-003-732163,JUR-003,Private Ltd,CLIENT,2002-12-27,Technology Services,29,1438250.13,Synthetic technology services business activity.,1
+ENT-00413,Crescent Ventures S.A.,REG-023-277246,JUR-023,Holding Company,HOLDING_COMPANY,2022-01-05,Infrastructure,19,1061909.31,Synthetic holding-company ownership vehicle.,1
+ENT-00414,Juniper Technologies Pvt Ltd,REG-004-796887,JUR-004,Holding Company,HOLDING_COMPANY,2005-02-09,E-commerce,17,1576105.28,Synthetic parent holding vehicle.,1
+ENT-00415,Harbor Distribution S.A.,REG-021-186548,JUR-021,LLC,CLIENT,2011-10-02,Consulting,52,1998749.93,Synthetic consulting business activity.,1
+ENT-00416,Arden Solutions Pvt Ltd,REG-023-773746,JUR-023,Private Ltd,CLIENT,2003-08-14,Agriculture,426,16775275.89,Synthetic agriculture business activity.,1
+ENT-00417,Talon Holdings Ltd,REG-009-447962,JUR-009,Holding Company,HOLDING_COMPANY,1999-11-19,Consulting,34,35030141.95,Synthetic holding-company ownership vehicle.,1
+ENT-00418,Talon Supply Partners,REG-018-515299,JUR-018,Private Ltd,CLIENT,2011-02-10,Infrastructure,64,5546948.47,Synthetic infrastructure business activity.,1
+ENT-00419,Bluegate Technologies Pvt Ltd,REG-023-429965,JUR-023,Holding Company,HOLDING_COMPANY,2006-08-28,Infrastructure,18,8963419.87,Synthetic holding-company ownership vehicle.,1
+ENT-00420,Vector Exports Partners,REG-001-869901,JUR-001,Trust,CLIENT,1998-04-08,Mining Services,81,2181806.06,Synthetic mining services business activity.,1
+ENT-00421,Dorian Supply Group,REG-015-930687,JUR-015,Private Ltd,CLIENT,1999-06-05,Logistics,126,42245016.23,Synthetic logistics business activity.,1
+ENT-00422,Crescent Solutions LLC,REG-013-328368,JUR-013,Holding Company,HOLDING_COMPANY,2018-03-10,Technology Services,12,67310894.35,Synthetic holding-company ownership vehicle.,1
+ENT-00423,Vector Capital Ltd,REG-005-813586,JUR-005,Holding Company,HOLDING_COMPANY,2001-07-30,E-commerce,6,42126560.67,Synthetic parent holding vehicle.,1
+ENT-00424,Cedar Distribution Group,REG-018-592372,JUR-018,Trust,CLIENT,1999-05-25,Consulting,1306,88850411.35,Synthetic consulting business activity.,1
+ENT-00425,Northstar Capital LLC,REG-001-864965,JUR-001,Private Ltd,CLIENT,2005-06-27,Real Estate,56,5635677.53,Synthetic real estate business activity.,1
+ENT-00426,Dorian Holdings Ltd,REG-019-509190,JUR-019,Holding Company,HOLDING_COMPANY,1999-03-22,Payment Services,1,11256660.33,Synthetic holding-company ownership vehicle.,1
+ENT-00427,Crescent Distribution Group,REG-010-951130,JUR-010,Holding Company,HOLDING_COMPANY,2001-06-22,Consulting,16,16866468.42,Synthetic parent holding vehicle.,1
+ENT-00428,Quartz Exports Group,REG-019-492745,JUR-019,Private Ltd,CLIENT,2010-06-30,Medical Supplies,37,3446096.49,Synthetic medical supplies business activity.,1
+ENT-00429,Keystone Industrial Partners,REG-011-955968,JUR-011,Holding Company,HOLDING_COMPANY,1998-07-31,Construction,6,6242921.61,Synthetic holding-company ownership vehicle.,1
+ENT-00430,Eastmark Industrial Ltd,REG-006-153554,JUR-006,Partnership,CLIENT,2005-12-21,Medical Supplies,63,4390029.75,Synthetic medical supplies business activity.,1
+ENT-00431,Lumen Minerals S.A.,REG-020-562615,JUR-020,Holding Company,HOLDING_COMPANY,2004-01-27,Import/Export,9,3406380.38,Synthetic holding-company ownership vehicle.,1
+ENT-00432,Eastmark Services S.A.,REG-013-463872,JUR-013,Holding Company,HOLDING_COMPANY,2020-10-17,Construction,13,10460093.29,Synthetic parent holding vehicle.,1
+ENT-00433,Lumen Minerals Group,REG-024-138063,JUR-024,Partnership,CLIENT,2021-01-21,Mining Services,52,4782312.52,Synthetic mining services business activity.,1
+ENT-00434,Talon Services Partners,REG-019-563989,JUR-019,Private Ltd,CLIENT,1999-03-25,Payment Services,48,4249562.63,Synthetic payment services business activity.,1
+ENT-00435,Quartz Trading Partners,REG-015-147071,JUR-015,LLP,CLIENT,2021-10-07,Consulting,398,117503554.27,Synthetic consulting business activity.,1
+ENT-00436,Cedar Holdings Partners,REG-017-132045,JUR-017,Holding Company,HOLDING_COMPANY,2006-10-05,Import/Export,21,150894292.48,Synthetic holding-company ownership vehicle.,1
+ENT-00437,Quartz Solutions Partners,REG-004-874202,JUR-004,LLC,CLIENT,2002-09-09,E-commerce,85,5887143.03,Synthetic e-commerce business activity.,1
+ENT-00438,Ironvale Technologies Group,REG-012-490380,JUR-012,LLC,CLIENT,2008-12-08,Agriculture,1183,107665739.05,Synthetic agriculture business activity.,1
+ENT-00439,Futura Technologies Partners,REG-018-540184,JUR-018,Partnership,CLIENT,2008-08-25,Wholesale Distribution,5,5752541.88,Synthetic wholesale distribution business activity.,1
+ENT-00440,Crescent Trading Pvt Ltd,REG-023-873873,JUR-023,Holding Company,HOLDING_COMPANY,2007-06-20,Logistics,14,10842086.43,Synthetic holding-company ownership vehicle.,1
+ENT-00441,Talon Distribution Pvt Ltd,REG-007-441121,JUR-007,Holding Company,HOLDING_COMPANY,2025-11-25,Shipping Services,11,11307904.02,Synthetic parent holding vehicle.,1
+ENT-00442,Crescent Capital Pvt Ltd,REG-001-991259,JUR-001,Partnership,CLIENT,2006-09-06,Import/Export,971,37170268.34,Synthetic import/export business activity.,1
+ENT-00443,Northstar Distribution Partners,REG-002-113895,JUR-002,LLP,CLIENT,2003-11-19,Consulting,59,2263976.38,Synthetic consulting business activity.,1
+ENT-00444,Talon Holdings LLC,REG-007-113640,JUR-007,LLC,CLIENT,2003-08-23,Consulting,331,27220024.85,Synthetic consulting business activity.,1
+ENT-00445,Westbridge Technologies Ltd,REG-015-764153,JUR-015,Holding Company,HOLDING_COMPANY,2003-03-01,Import/Export,8,37999707.03,Synthetic holding-company ownership vehicle.,1
+ENT-00446,Harbor Exports Partners,REG-012-157640,JUR-012,Trust,CLIENT,2023-08-04,Real Estate,472,71301276.64,Synthetic real estate business activity.,1
+ENT-00447,Beacon Trading Ltd,REG-008-689272,JUR-008,Holding Company,HOLDING_COMPANY,2007-07-20,Import/Export,9,45766159.43,Synthetic holding-company ownership vehicle.,1
+ENT-00448,Lumen Services Partners,REG-004-365357,JUR-004,LLC,CLIENT,1998-10-04,Logistics,40,2632766.04,Synthetic logistics business activity.,1
+ENT-00449,Beacon Solutions Group,REG-018-510352,JUR-018,LLC,CLIENT,2018-07-31,Agriculture,1047,100790616.85,Synthetic agriculture business activity.,1
+ENT-00450,Quartz Ventures S.A.,REG-015-617302,JUR-015,Private Ltd,CLIENT,2018-06-28,Infrastructure,56,2114503.12,Synthetic infrastructure business activity.,1
+ENT-00451,Apex Exports Group,REG-020-630789,JUR-020,Holding Company,HOLDING_COMPANY,2019-12-14,Medical Supplies,9,3394138.91,Synthetic holding-company ownership vehicle.,1
+ENT-00452,Bluegate Commodities LLC,REG-018-800669,JUR-018,Holding Company,HOLDING_COMPANY,2009-01-21,Infrastructure,16,3647950.09,Synthetic parent holding vehicle.,1
+ENT-00453,Juniper Commodities Pvt Ltd,REG-011-912938,JUR-011,Private Ltd,CLIENT,2022-09-04,Technology Services,1396,25222781.19,Synthetic technology services business activity.,1
+ENT-00454,Cedar Consulting Pvt Ltd,REG-002-860092,JUR-002,LLP,CLIENT,2022-07-16,Consulting,66,1412763.09,Synthetic consulting business activity.,1
+ENT-00455,Apex Minerals Ltd,REG-020-137887,JUR-020,LLC,CLIENT,2010-11-29,Wholesale Distribution,40,17868959.44,Synthetic wholesale distribution business activity.,1
+ENT-00456,Summit Minerals Group,REG-023-718023,JUR-023,Private Ltd,CLIENT,2017-02-04,Real Estate,67,4607841.52,Synthetic real estate business activity.,1
+ENT-00457,Dorian Supply LLC,REG-019-665180,JUR-019,LLC,CLIENT,2003-11-10,Real Estate,23,53652247.89,Synthetic real estate business activity.,1
+ENT-00458,Crescent Exports Group,REG-012-399824,JUR-012,Private Ltd,CLIENT,2016-07-28,Payment Services,73,2147064.0,Synthetic payment services business activity.,1
+ENT-00459,Lumen Ventures Ltd,REG-013-202515,JUR-013,LLP,CLIENT,2006-07-18,Medical Supplies,13,2884865.83,Synthetic medical supplies business activity.,1
+ENT-00460,Futura Services Pvt Ltd,REG-018-817445,JUR-018,Holding Company,HOLDING_COMPANY,2015-09-07,Agriculture,13,5189833.71,Synthetic holding-company ownership vehicle.,1
+ENT-00461,Meridian Solutions Group,REG-013-920392,JUR-013,LLC,CLIENT,2015-12-16,Agriculture,44,3804258.86,Synthetic agriculture business activity.,1
+ENT-00462,Juniper Trading LLC,REG-015-674522,JUR-015,Holding Company,HOLDING_COMPANY,2003-10-30,Logistics,29,5981195.74,Synthetic holding-company ownership vehicle.,1
+ENT-00463,Westbridge Services Ltd,REG-009-213641,JUR-009,Holding Company,HOLDING_COMPANY,2016-07-27,Medical Supplies,2,10338726.73,Synthetic parent holding vehicle.,1
+ENT-00464,Ironvale Industrial S.A.,REG-023-398579,JUR-023,LLP,CLIENT,2017-01-03,Construction,101,61941995.43,Synthetic construction business activity.,1
+ENT-00465,Lumen Holdings LLC,REG-003-675964,JUR-003,Holding Company,HOLDING_COMPANY,2003-08-13,Infrastructure,10,101449677.32,Synthetic holding-company ownership vehicle.,1
+ENT-00466,Summit Consulting Partners,REG-014-518371,JUR-014,LLC,CLIENT,2015-06-16,Wholesale Distribution,81,3000049.29,Synthetic wholesale distribution business activity.,1
+ENT-00467,Northstar Holdings S.A.,REG-010-618299,JUR-010,LLP,CLIENT,1999-10-08,Wholesale Distribution,14,2391629.38,Synthetic wholesale distribution business activity.,1
+ENT-00468,Northstar Technologies Ltd,REG-024-845241,JUR-024,Holding Company,HOLDING_COMPANY,2018-02-11,Technology Services,15,4671257.93,Synthetic holding-company ownership vehicle.,1
+ENT-00469,Northstar Distribution Ltd,REG-014-688664,JUR-014,Holding Company,HOLDING_COMPANY,2001-09-18,Payment Services,5,6071109.22,Synthetic parent holding vehicle.,1
+ENT-00470,Riverton Commodities Ltd,REG-004-694282,JUR-004,Partnership,CLIENT,2020-02-23,Payment Services,17,1574984.36,Synthetic payment services business activity.,1
+ENT-00471,Riverton Consulting Ltd,REG-007-730149,JUR-007,Private Ltd,CLIENT,2004-01-31,Logistics,13,913958.01,Synthetic logistics business activity.,1
+ENT-00472,Harbor Supply LLC,REG-018-689171,JUR-018,Holding Company,HOLDING_COMPANY,2003-02-08,Technology Services,28,891575.06,Synthetic holding-company ownership vehicle.,1
+ENT-00473,Bluegate Logistics S.A.,REG-015-291882,JUR-015,Private Ltd,CLIENT,2013-06-18,Construction,761,60724306.2,Synthetic construction business activity.,1
+ENT-00474,Northstar Minerals LLC,REG-006-137036,JUR-006,Private Ltd,CLIENT,1998-01-21,Infrastructure,64,5368118.47,Synthetic infrastructure business activity.,1
+ENT-00475,Beacon Advisory Partners,REG-023-307679,JUR-023,Private Ltd,CLIENT,1999-07-15,Consulting,131,100749300.44,Synthetic consulting business activity.,1
+ENT-00476,Arden Distribution LLC,REG-008-637743,JUR-008,LLC,CLIENT,2016-03-01,Payment Services,1383,103526870.47,Synthetic payment services business activity.,1
+ENT-00477,Westbridge Ventures LLC,REG-005-630145,JUR-005,LLC,CLIENT,2008-10-24,Real Estate,26,4130250.87,Synthetic real estate business activity.,1
+ENT-00478,Unity Supply Partners,REG-013-236847,JUR-013,LLP,CLIENT,2009-05-15,E-commerce,63,432898.79,Synthetic e-commerce business activity.,1
+ENT-00479,Ironvale Capital S.A.,REG-008-790253,JUR-008,Holding Company,HOLDING_COMPANY,2014-04-09,Payment Services,6,436638.26,Synthetic holding-company ownership vehicle.,1
+ENT-00480,Cedar Minerals S.A.,REG-024-107018,JUR-024,LLC,CLIENT,2022-04-01,Construction,61,3494097.87,Synthetic construction business activity.,1
+ENT-00481,Keystone Distribution Group,REG-013-175583,JUR-013,Holding Company,HOLDING_COMPANY,1998-02-03,Payment Services,25,5090604.48,Synthetic holding-company ownership vehicle.,1
+ENT-00482,Meridian Consulting Ltd,REG-002-915217,JUR-002,Trust,CLIENT,2006-01-06,Real Estate,38,3863293.78,Synthetic real estate business activity.,1
+ENT-00483,Keystone Logistics Ltd,REG-009-220196,JUR-009,Holding Company,HOLDING_COMPANY,2005-05-06,E-commerce,16,4588832.74,Synthetic holding-company ownership vehicle.,1
+ENT-00484,Lumen Capital Partners,REG-018-264500,JUR-018,Holding Company,HOLDING_COMPANY,2014-07-10,Logistics,2,4328607.87,Synthetic parent holding vehicle.,1
+ENT-00485,Summit Holdings Ltd,REG-017-223016,JUR-017,Private Ltd,CLIENT,2011-03-28,Logistics,1066,50688665.94,Synthetic logistics business activity.,1
+ENT-00486,Eastmark Supply LLC,REG-014-249286,JUR-014,LLC,CLIENT,2002-12-10,Real Estate,44,8707724.09,Synthetic real estate business activity.,1
+ENT-00487,Unity Commodities Ltd,REG-014-879328,JUR-014,Holding Company,HOLDING_COMPANY,2023-10-05,Consulting,33,10438105.26,Synthetic holding-company ownership vehicle.,1
+ENT-00488,Dorian Solutions Pvt Ltd,REG-020-212974,JUR-020,Holding Company,HOLDING_COMPANY,2017-08-29,Logistics,18,8705938.39,Synthetic parent holding vehicle.,1
+ENT-00489,Northstar Commodities Pvt Ltd,REG-018-333240,JUR-018,Private Ltd,CLIENT,2009-12-04,Agriculture,76,2069928.13,Synthetic agriculture business activity.,1
+ENT-00490,Talon Holdings Pvt Ltd,REG-019-684140,JUR-019,Holding Company,HOLDING_COMPANY,2016-09-26,Consulting,2,3133383.71,Synthetic holding-company ownership vehicle.,1
+ENT-00491,Westbridge Trading Group,REG-004-728961,JUR-004,LLC,CLIENT,2023-09-27,Payment Services,962,59936776.23,Synthetic payment services business activity.,1
+ENT-00492,Talon Logistics Pvt Ltd,REG-003-773000,JUR-003,Holding Company,HOLDING_COMPANY,2005-12-11,Real Estate,5,36069135.13,Synthetic holding-company ownership vehicle.,1
+ENT-00493,Eastmark Trading LLC,REG-003-564480,JUR-003,LLC,CLIENT,2024-02-27,Shipping Services,599,80431277.49,Synthetic shipping services business activity.,1
+ENT-00494,Orchid Commodities Group,REG-008-581493,JUR-008,Holding Company,HOLDING_COMPANY,2011-03-24,Agriculture,30,152243518.85,Synthetic holding-company ownership vehicle.,1
+ENT-00495,Beacon Capital Pvt Ltd,REG-009-800488,JUR-009,Holding Company,HOLDING_COMPANY,2003-10-01,Wholesale Distribution,18,171713998.41,Synthetic parent holding vehicle.,1
+ENT-00496,Orchid Consulting Group,REG-001-801126,JUR-001,LLC,CLIENT,1999-06-23,E-commerce,325,26275291.08,Synthetic e-commerce business activity.,1
+ENT-00497,Keystone Industrial LLC,REG-013-242340,JUR-013,LLP,CLIENT,2007-10-18,Payment Services,55,4068285.84,Synthetic payment services business activity.,1
+ENT-00498,Keystone Holdings Ltd,REG-021-704389,JUR-021,Holding Company,HOLDING_COMPANY,2025-05-12,Import/Export,1,8008807.1,Synthetic holding-company ownership vehicle.,1
+ENT-00499,Eastmark Industrial Partners,REG-002-192032,JUR-002,Private Ltd,CLIENT,2017-12-03,Mining Services,81,5565081.73,Synthetic mining services business activity.,1
+ENT-00500,Northstar Trading Pvt Ltd,REG-013-616495,JUR-013,LLC,CLIENT,2017-06-18,Consulting,1360,61853915.6,Synthetic consulting business activity.,1
+ENT-00501,Eastmark Capital Pvt Ltd,REG-023-195414,JUR-023,LLC,CLIENT,2025-06-23,Mining Services,56,3714980.09,Synthetic mining services business activity.,1
+ENT-00502,Juniper Logistics Group,REG-005-429620,JUR-005,LLC,CLIENT,2012-12-14,Agriculture,256,12595168.79,Synthetic agriculture business activity.,1
+ENT-00503,Northstar Services LLC,REG-003-848726,JUR-003,LLP,CLIENT,2013-11-21,Payment Services,48,3463068.1,Synthetic payment services business activity.,1
+ENT-00504,Lumen Capital S.A.,REG-004-769809,JUR-004,Private Ltd,CLIENT,2010-01-20,Mining Services,62,528147.03,Synthetic mining services business activity.,1
+ENT-00505,Dorian Trading Group,REG-007-214444,JUR-007,LLC,CLIENT,2017-06-08,Infrastructure,37,30403529.62,Synthetic infrastructure business activity.,1
+ENT-00506,Unity Ventures S.A.,REG-007-508883,JUR-007,LLC,CLIENT,2008-10-30,Mining Services,4,3019289.07,Synthetic mining services business activity.,1
+ENT-00507,Orchid Technologies Pvt Ltd,REG-003-787204,JUR-003,Private Ltd,CLIENT,2023-01-14,Manufacturing,45,3095187.14,Synthetic manufacturing business activity.,1
+ENT-00508,Talon Ventures Partners,REG-020-533911,JUR-020,Holding Company,HOLDING_COMPANY,2013-01-09,E-commerce,32,4091934.33,Synthetic holding-company ownership vehicle.,1
+ENT-00509,Bluegate Trading Partners,REG-001-545268,JUR-001,LLC,CLIENT,1999-04-18,Medical Supplies,17,2398254.72,Synthetic medical supplies business activity.,1
+ENT-00510,Bluegate Exports Group,REG-023-311355,JUR-023,Partnership,CLIENT,2018-02-22,Manufacturing,1315,91229899.0,Synthetic manufacturing business activity.,1
+ENT-00511,Vector Supply S.A.,REG-014-714696,JUR-014,Private Ltd,CLIENT,2005-12-05,Logistics,39,1918916.56,Synthetic logistics business activity.,1
+ENT-00512,Arden Commodities Ltd,REG-017-449872,JUR-017,Holding Company,HOLDING_COMPANY,2022-06-06,Manufacturing,16,2622787.83,Synthetic holding-company ownership vehicle.,1
+ENT-00513,Summit Industrial Ltd,REG-013-320981,JUR-013,LLC,CLIENT,2015-10-07,Import/Export,65,3821642.77,Synthetic import/export business activity.,1
+ENT-00514,Vector Distribution S.A.,REG-008-470385,JUR-008,Trust,CLIENT,2019-06-05,Technology Services,41,3514718.33,Synthetic technology services business activity.,1
+ENT-00515,Keystone Advisory Partners,REG-005-488315,JUR-005,Private Ltd,CLIENT,2001-03-02,Mining Services,44,2695498.05,Synthetic mining services business activity.,1
+ENT-00516,Beacon Holdings Group,REG-002-703932,JUR-002,Trust,CLIENT,2002-09-10,Wholesale Distribution,68,5922267.55,Synthetic wholesale distribution business activity.,1
+ENT-00517,Summit Minerals Ltd,REG-018-224334,JUR-018,Holding Company,HOLDING_COMPANY,2019-05-23,Import/Export,27,4904079.79,Synthetic holding-company ownership vehicle.,1
+ENT-00518,Westbridge Ventures Ltd,REG-004-623647,JUR-004,LLC,CLIENT,2003-05-13,Import/Export,83,3402018.77,Synthetic import/export business activity.,1
+ENT-00519,Orchid Trading Ltd,REG-010-391196,JUR-010,Private Ltd,CLIENT,2023-03-13,Logistics,40,2472422.19,Synthetic logistics business activity.,1
+ENT-00520,Crescent Ventures Group,REG-003-716388,JUR-003,Private Ltd,CLIENT,2022-09-20,Consulting,21,4476329.95,Synthetic consulting business activity.,1
+ENT-00521,Westbridge Ventures Pvt Ltd,REG-002-976837,JUR-002,Private Ltd,CLIENT,2011-03-30,Agriculture,79,2895093.73,Synthetic agriculture business activity.,1
+ENT-00522,Beacon Industrial Group,REG-023-315361,JUR-023,Private Ltd,CLIENT,2005-12-30,Technology Services,782,73088883.9,Synthetic technology services business activity.,1
+ENT-00523,Orchid Technologies S.A.,REG-023-410848,JUR-023,Holding Company,HOLDING_COMPANY,2020-04-10,Manufacturing,6,134542757.49,Synthetic holding-company ownership vehicle.,1
+ENT-00524,Cedar Logistics Partners,REG-006-558571,JUR-006,Holding Company,HOLDING_COMPANY,1998-02-26,Infrastructure,7,191075832.92,Synthetic parent holding vehicle.,1
+ENT-00525,Harbor Industrial LLC,REG-024-729749,JUR-024,Private Ltd,CLIENT,2013-03-27,Medical Supplies,230,20096285.51,Synthetic medical supplies business activity.,1
+ENT-00526,Westbridge Technologies LLC,REG-024-590292,JUR-024,Holding Company,HOLDING_COMPANY,2023-03-22,Infrastructure,27,28940389.44,Synthetic holding-company ownership vehicle.,1
+ENT-00527,Keystone Advisory S.A.,REG-014-845772,JUR-014,Partnership,CLIENT,2001-06-06,Medical Supplies,39,12266513.7,Synthetic medical supplies business activity.,1
+ENT-00528,Harbor Trading Group,REG-007-326971,JUR-007,Holding Company,HOLDING_COMPANY,1998-09-24,Infrastructure,6,18375961.23,Synthetic holding-company ownership vehicle.,1
+ENT-00529,Vector Distribution Ltd,REG-014-565948,JUR-014,Holding Company,HOLDING_COMPANY,2009-05-24,Wholesale Distribution,14,25907633.79,Synthetic parent holding vehicle.,1
+ENT-00530,Northstar Industrial Partners,REG-015-656124,JUR-015,Partnership,CLIENT,2019-05-30,Shipping Services,470,30434506.99,Synthetic shipping services business activity.,1
+ENT-00531,Quartz Logistics LLC,REG-004-342957,JUR-004,Trust,CLIENT,2024-03-28,Wholesale Distribution,832,49977246.37,Synthetic wholesale distribution business activity.,1
+ENT-00532,Westbridge Distribution Ltd,REG-005-256118,JUR-005,LLP,CLIENT,2015-12-18,Import/Export,17,1524880.39,Synthetic import/export business activity.,1
+ENT-00533,Eastmark Capital Partners,REG-006-880240,JUR-006,LLC,CLIENT,2019-10-28,Manufacturing,953,28804155.55,Synthetic manufacturing business activity.,1
+ENT-00534,Apex Distribution Partners,REG-014-999213,JUR-014,Holding Company,HOLDING_COMPANY,2000-11-23,Real Estate,22,36584741.6,Synthetic holding-company ownership vehicle.,1
+ENT-00535,Orchid Trading LLC,REG-009-716079,JUR-009,Holding Company,HOLDING_COMPANY,2024-08-20,E-commerce,2,52622747.6,Synthetic parent holding vehicle.,1
+ENT-00536,Quartz Industrial LLC,REG-006-221605,JUR-006,LLP,CLIENT,2002-09-30,Import/Export,72,2465872.5,Synthetic import/export business activity.,1
+ENT-00537,Beacon Distribution Group,REG-004-826905,JUR-004,Private Ltd,CLIENT,2024-10-09,Technology Services,16,5704358.39,Synthetic technology services business activity.,1
+ENT-00538,Bluegate Commodities Group,REG-004-276847,JUR-004,Trust,CLIENT,2018-07-13,Technology Services,4,4360046.07,Synthetic technology services business activity.,1
+ENT-00539,Quartz Exports Group,REG-004-583169,JUR-004,Holding Company,HOLDING_COMPANY,2005-10-26,Technology Services,23,5330048.02,Synthetic holding-company ownership vehicle.,1
+ENT-00540,Meridian Exports S.A.,REG-003-512081,JUR-003,Private Ltd,CLIENT,2019-08-11,Medical Supplies,202,2434039.37,Synthetic medical supplies business activity.,1
+ENT-00541,Summit Services Group,REG-002-401429,JUR-002,LLC,CLIENT,1999-03-05,Construction,57,5509752.64,Synthetic construction business activity.,1
+ENT-00542,Orchid Trading Partners,REG-007-788074,JUR-007,Private Ltd,CLIENT,1998-10-16,Manufacturing,30,41811319.68,Synthetic manufacturing business activity.,1
+ENT-00543,Summit Technologies S.A.,REG-018-863053,JUR-018,Holding Company,HOLDING_COMPANY,2007-03-04,Logistics,30,45678391.93,Synthetic holding-company ownership vehicle.,1
+ENT-00544,Pinnacle Solutions Ltd,REG-018-381793,JUR-018,Private Ltd,CLIENT,2004-12-27,Shipping Services,41,31909615.53,Synthetic shipping services business activity.,1
+ENT-00545,Cedar Holdings Ltd,REG-013-869445,JUR-013,Partnership,CLIENT,2020-09-21,Import/Export,79,617216.68,Synthetic import/export business activity.,1
+ENT-00546,Pinnacle Capital Ltd,REG-006-863867,JUR-006,Holding Company,HOLDING_COMPANY,2009-10-14,Wholesale Distribution,31,1336791.45,Synthetic holding-company ownership vehicle.,1
+ENT-00547,Unity Consulting Group,REG-004-845233,JUR-004,Holding Company,HOLDING_COMPANY,2007-03-27,Technology Services,10,1146993.15,Synthetic parent holding vehicle.,1
+ENT-00548,Lumen Ventures S.A.,REG-009-393238,JUR-009,Private Ltd,CLIENT,2005-03-13,Real Estate,9,1830362.97,Synthetic real estate business activity.,1
+ENT-00549,Vector Logistics Group,REG-007-376951,JUR-007,Holding Company,HOLDING_COMPANY,2011-06-01,Real Estate,35,3352677.95,Synthetic holding-company ownership vehicle.,1
+ENT-00550,Unity Commodities Ltd,REG-019-370913,JUR-019,LLC,CLIENT,2015-12-07,Consulting,53,4859961.1,Synthetic consulting business activity.,1
+ENT-00551,Riverton Commodities Group,REG-018-844088,JUR-018,Partnership,CLIENT,2016-03-10,Payment Services,19,19084381.36,Synthetic payment services business activity.,1
+ENT-00552,Crescent Consulting Group,REG-023-729127,JUR-023,Private Ltd,CLIENT,2005-08-23,Technology Services,419,37828894.67,Synthetic technology services business activity.,1
+ENT-00553,Eastmark Services LLC,REG-004-130393,JUR-004,Private Ltd,CLIENT,2024-10-13,Agriculture,16,1430210.45,Synthetic agriculture business activity.,1
+ENT-00554,Northstar Ventures Partners,REG-006-984340,JUR-006,Private Ltd,CLIENT,2007-06-30,Consulting,1381,101280057.94,Synthetic consulting business activity.,1
+ENT-00555,Summit Supply Group,REG-018-313324,JUR-018,Private Ltd,CLIENT,2016-03-11,Mining Services,926,34324878.81,Synthetic mining services business activity.,1
+ENT-00556,Pinnacle Minerals Group,REG-014-483589,JUR-014,Holding Company,HOLDING_COMPANY,2005-01-24,Mining Services,27,33452336.74,Synthetic holding-company ownership vehicle.,1
+ENT-00557,Ironvale Commodities S.A.,REG-014-441671,JUR-014,Private Ltd,CLIENT,2010-07-30,Consulting,78,3778963.55,Synthetic consulting business activity.,1
+ENT-00558,Meridian Distribution Pvt Ltd,REG-014-738613,JUR-014,Partnership,CLIENT,2009-09-11,Logistics,20,3961522.9,Synthetic logistics business activity.,1
+ENT-00559,Pinnacle Services LLC,REG-004-105669,JUR-004,Private Ltd,CLIENT,2025-10-22,Import/Export,2,7518494.8,Synthetic import/export business activity.,1
+ENT-00560,Lumen Ventures Partners,REG-007-350116,JUR-007,Private Ltd,CLIENT,2001-03-03,Consulting,26,1213074.58,Synthetic consulting business activity.,1
+ENT-00561,Harbor Logistics Pvt Ltd,REG-009-571032,JUR-009,Private Ltd,CLIENT,2020-11-12,Import/Export,258,11142039.23,Synthetic import/export business activity.,1
+ENT-00562,Ironvale Trading S.A.,REG-002-546991,JUR-002,Holding Company,HOLDING_COMPANY,2003-07-31,E-commerce,24,14362794.76,Synthetic holding-company ownership vehicle.,1
+ENT-00563,Dorian Minerals Pvt Ltd,REG-009-176282,JUR-009,Partnership,CLIENT,2017-02-04,Construction,67,2390950.61,Synthetic construction business activity.,1
+ENT-00564,Quartz Technologies S.A.,REG-003-127390,JUR-003,LLP,CLIENT,2014-03-06,Infrastructure,84,5730859.8,Synthetic infrastructure business activity.,1
+ENT-00565,Riverton Consulting Partners,REG-006-731446,JUR-006,Holding Company,HOLDING_COMPANY,2004-11-07,Import/Export,35,7386165.15,Synthetic holding-company ownership vehicle.,1
+ENT-00566,Orchid Solutions Pvt Ltd,REG-010-892321,JUR-010,LLC,CLIENT,2023-03-29,Import/Export,108,32371373.95,Synthetic import/export business activity.,1
+ENT-00567,Beacon Technologies Pvt Ltd,REG-017-600139,JUR-017,Holding Company,HOLDING_COMPANY,2017-08-31,Consulting,11,41505674.03,Synthetic holding-company ownership vehicle.,1
+ENT-00568,Westbridge Capital Group,REG-005-393761,JUR-005,Holding Company,HOLDING_COMPANY,2012-04-12,E-commerce,13,84883591.58,Synthetic parent holding vehicle.,1
+ENT-00569,Quartz Technologies Pvt Ltd,REG-018-564036,JUR-018,LLC,CLIENT,2006-12-30,Consulting,646,115467156.47,Synthetic consulting business activity.,1
+ENT-00570,Quartz Minerals Partners,REG-001-386535,JUR-001,Trust,CLIENT,2025-07-24,Import/Export,43,3201079.64,Synthetic import/export business activity.,1
+ENT-00571,Beacon Solutions S.A.,REG-005-475328,JUR-005,Trust,CLIENT,2012-01-01,Construction,983,68785317.1,Synthetic construction business activity.,1
+ENT-00572,Juniper Services Ltd,REG-018-282076,JUR-018,Holding Company,HOLDING_COMPANY,2010-07-13,Consulting,15,64375876.19,Synthetic holding-company ownership vehicle.,1
+ENT-00573,Beacon Trading LLC,REG-013-794477,JUR-013,Trust,CLIENT,2004-07-27,Construction,7,28848541.74,Synthetic construction business activity.,1
+ENT-00574,Lumen Services LLC,REG-022-665769,JUR-022,Holding Company,HOLDING_COMPANY,2003-08-11,Manufacturing,19,39201560.85,Synthetic holding-company ownership vehicle.,1
+ENT-00575,Meridian Minerals S.A.,REG-004-236664,JUR-004,LLC,CLIENT,2006-04-19,Logistics,54,1827354.29,Synthetic logistics business activity.,1
+ENT-00576,Ironvale Holdings Pvt Ltd,REG-005-737676,JUR-005,LLP,CLIENT,2024-12-09,Medical Supplies,331,75305318.56,Synthetic medical supplies business activity.,1
+ENT-00577,Bluegate Ventures LLC,REG-003-732694,JUR-003,Holding Company,HOLDING_COMPANY,2022-04-14,Payment Services,17,138997127.67,Synthetic holding-company ownership vehicle.,1
+ENT-00578,Westbridge Industrial Pvt Ltd,REG-014-260804,JUR-014,LLC,CLIENT,2000-07-07,Import/Export,44,593028.46,Synthetic import/export business activity.,1
+ENT-00579,Arden Ventures Pvt Ltd,REG-020-285596,JUR-020,Holding Company,HOLDING_COMPANY,2005-07-25,Construction,6,1273268.32,Synthetic holding-company ownership vehicle.,1
+ENT-00580,Pinnacle Technologies S.A.,REG-022-696254,JUR-022,Private Ltd,CLIENT,2003-08-10,Real Estate,1308,103631202.93,Synthetic real estate business activity.,1
+ENT-00581,Orchid Industrial Partners,REG-004-963795,JUR-004,LLC,CLIENT,2017-05-31,Shipping Services,1387,88410396.61,Synthetic shipping services business activity.,1
+ENT-00582,Eastmark Supply Ltd,REG-001-588550,JUR-001,LLC,CLIENT,2010-10-19,Consulting,1152,119422590.71,Synthetic consulting business activity.,1
+ENT-00583,Arden Holdings Partners,REG-003-953671,JUR-003,Holding Company,HOLDING_COMPANY,2012-03-15,Consulting,9,104953068.71,Synthetic holding-company ownership vehicle.,1
+ENT-00584,Westbridge Exports Pvt Ltd,REG-023-667489,JUR-023,Trust,CLIENT,2000-09-15,Mining Services,37,5310199.94,Synthetic mining services business activity.,1
+ENT-00585,Arden Ventures LLC,REG-023-461681,JUR-023,LLP,CLIENT,2025-09-07,Consulting,82,5772510.75,Synthetic consulting business activity.,1
+ENT-00586,Eastmark Minerals Ltd,REG-024-341883,JUR-024,LLC,CLIENT,2024-01-30,Import/Export,62,4401096.59,Synthetic import/export business activity.,1
+ENT-00587,Dorian Trading S.A.,REG-013-341426,JUR-013,Private Ltd,CLIENT,2024-08-05,Import/Export,24,614564.4,Synthetic import/export business activity.,1
+ENT-00588,Summit Capital Pvt Ltd,REG-013-888248,JUR-013,Private Ltd,CLIENT,2024-05-28,Mining Services,60,2536751.76,Synthetic mining services business activity.,1
+ENT-00589,Eastmark Advisory LLC,REG-004-665622,JUR-004,Partnership,CLIENT,2012-01-10,Logistics,23,3740676.46,Synthetic logistics business activity.,1
+ENT-00590,Vector Logistics Ltd,REG-015-130884,JUR-015,Private Ltd,CLIENT,2007-10-08,Import/Export,350,21860221.01,Synthetic import/export business activity.,1
+ENT-00591,Arden Supply Ltd,REG-024-209258,JUR-024,Holding Company,HOLDING_COMPANY,2004-01-02,Import/Export,3,40318551.21,Synthetic holding-company ownership vehicle.,1
+ENT-00592,Quartz Distribution Ltd,REG-001-862100,JUR-001,Private Ltd,CLIENT,2007-11-17,Construction,1113,27476952.36,Synthetic construction business activity.,1
+ENT-00593,Crescent Services Group,REG-008-414123,JUR-008,LLC,CLIENT,2007-06-04,Payment Services,8,3108199.57,Synthetic payment services business activity.,1
+ENT-00594,Northstar Minerals Pvt Ltd,REG-002-814189,JUR-002,Holding Company,HOLDING_COMPANY,2000-12-20,Construction,14,4225650.47,Synthetic holding-company ownership vehicle.,1
+ENT-00595,Eastmark Ventures Pvt Ltd,REG-004-125617,JUR-004,LLP,CLIENT,2020-12-31,Shipping Services,4,756341.51,Synthetic shipping services business activity.,1
+ENT-00596,Pinnacle Supply Pvt Ltd,REG-008-743282,JUR-008,LLP,CLIENT,2010-01-15,Medical Supplies,25,26818016.03,Synthetic medical supplies business activity.,1
+ENT-00597,Quartz Capital Partners,REG-010-241230,JUR-010,LLP,CLIENT,2007-12-19,Consulting,6,326060.9,Synthetic consulting business activity.,1
+ENT-00598,Meridian Capital Partners,REG-004-537387,JUR-004,LLP,CLIENT,2021-01-14,Payment Services,67,5554512.23,Synthetic payment services business activity.,1
+ENT-00599,Summit Capital LLC,REG-003-925305,JUR-003,Trust,CLIENT,2016-09-01,Consulting,28,1773348.83,Synthetic consulting business activity.,1
+ENT-00600,Crescent Distribution Partners,REG-018-326705,JUR-018,Trust,CLIENT,2019-01-24,Real Estate,25,303597.05,Synthetic real estate business activity.,1
+ENT-00601,Harbor Industrial Group,REG-008-918319,JUR-008,Holding Company,HOLDING_COMPANY,2000-12-27,Technology Services,34,494206.75,Synthetic holding-company ownership vehicle.,1
+ENT-00602,Crescent Distribution LLC,REG-018-182568,JUR-018,Holding Company,HOLDING_COMPANY,2012-09-04,Consulting,11,602479.73,Synthetic parent holding vehicle.,1
+ENT-00603,Vector Exports Group,REG-023-921138,JUR-023,LLP,CLIENT,2004-05-06,Consulting,79,3576570.53,Synthetic consulting business activity.,1
+ENT-00604,Westbridge Services S.A.,REG-004-259649,JUR-004,LLC,CLIENT,2007-07-14,Logistics,463,76030209.46,Synthetic logistics business activity.,1
+ENT-00605,Bluegate Capital LLC,REG-004-940619,JUR-004,Holding Company,HOLDING_COMPANY,2005-09-09,Technology Services,24,117043853.88,Synthetic holding-company ownership vehicle.,1
+ENT-00606,Meridian Ventures Pvt Ltd,REG-011-119974,JUR-011,LLP,CLIENT,2023-01-29,Payment Services,2,9411889.75,Synthetic payment services business activity.,1
+ENT-00607,Dorian Technologies Pvt Ltd,REG-013-610439,JUR-013,Holding Company,HOLDING_COMPANY,2019-02-20,Wholesale Distribution,34,7659783.45,Synthetic holding-company ownership vehicle.,1
+ENT-00608,Westbridge Services Ltd,REG-008-201153,JUR-008,LLC,CLIENT,2013-03-15,E-commerce,36,2444758.07,Synthetic e-commerce business activity.,1
+ENT-00609,Arden Holdings LLC,REG-017-619948,JUR-017,Partnership,CLIENT,2011-09-16,Agriculture,56,2292106.76,Synthetic agriculture business activity.,1
+ENT-00610,Bluegate Supply Ltd,REG-009-529919,JUR-009,LLC,CLIENT,2025-09-16,Consulting,656,30594453.43,Synthetic consulting business activity.,1
+ENT-00611,Riverton Services LLC,REG-018-499022,JUR-018,Private Ltd,CLIENT,2018-05-12,Wholesale Distribution,83,1278019.43,Synthetic wholesale distribution business activity.,1
+ENT-00612,Lumen Distribution Pvt Ltd,REG-020-707821,JUR-020,Holding Company,HOLDING_COMPANY,2009-12-21,Shipping Services,6,2640343.43,Synthetic holding-company ownership vehicle.,1
+ENT-00613,Riverton Distribution Pvt Ltd,REG-003-247694,JUR-003,LLC,CLIENT,2020-07-27,Infrastructure,11,1537503.39,Synthetic infrastructure business activity.,1
+ENT-00614,Beacon Ventures Ltd,REG-010-147784,JUR-010,LLC,CLIENT,2019-07-19,Wholesale Distribution,1338,64886312.83,Synthetic wholesale distribution business activity.,1
+ENT-00615,Futura Supply Pvt Ltd,REG-013-652872,JUR-013,LLC,CLIENT,2018-07-01,Import/Export,543,99344002.93,Synthetic import/export business activity.,1
+ENT-00616,Orchid Supply Partners,REG-004-442521,JUR-004,Private Ltd,CLIENT,2010-12-21,Mining Services,7,5058139.1,Synthetic mining services business activity.,1
+ENT-00617,Harbor Capital Group,REG-003-246941,JUR-003,Private Ltd,CLIENT,2017-02-27,Agriculture,33,3668346.35,Synthetic agriculture business activity.,1
+ENT-00618,Pinnacle Logistics LLC,REG-002-454032,JUR-002,LLC,CLIENT,2000-10-31,Medical Supplies,573,31030832.04,Synthetic medical supplies business activity.,1
+ENT-00619,Vector Ventures LLC,REG-006-142821,JUR-006,Holding Company,HOLDING_COMPANY,2011-03-05,Technology Services,8,36383278.63,Synthetic holding-company ownership vehicle.,1
+ENT-00620,Meridian Industrial Pvt Ltd,REG-015-516676,JUR-015,Private Ltd,CLIENT,2007-09-13,Logistics,74,466487.38,Synthetic logistics business activity.,1
+ENT-00621,Arden Solutions Partners,REG-019-329091,JUR-019,Holding Company,HOLDING_COMPANY,2022-10-16,Logistics,23,659263.19,Synthetic holding-company ownership vehicle.,1
+ENT-00622,Harbor Logistics LLC,REG-007-171200,JUR-007,Holding Company,HOLDING_COMPANY,2005-03-21,Manufacturing,15,596919.17,Synthetic parent holding vehicle.,1
+ENT-00623,Cedar Industrial LLC,REG-015-272586,JUR-015,Private Ltd,CLIENT,2006-03-13,Wholesale Distribution,11,10812836.7,Synthetic wholesale distribution business activity.,1
+ENT-00624,Northstar Commodities Pvt Ltd,REG-022-611517,JUR-022,LLC,CLIENT,2025-06-11,Technology Services,694,20412974.56,Synthetic technology services business activity.,1
+ENT-00625,Arden Trading Group,REG-019-181771,JUR-019,Private Ltd,CLIENT,2005-06-11,Agriculture,45,3050542.64,Synthetic agriculture business activity.,1
+ENT-00626,Riverton Consulting Ltd,REG-019-616079,JUR-019,Holding Company,HOLDING_COMPANY,2016-06-05,Import/Export,25,4031667.17,Synthetic holding-company ownership vehicle.,1
+ENT-00627,Dorian Capital Partners,REG-014-892281,JUR-014,LLC,CLIENT,2014-12-11,Import/Export,85,780306.08,Synthetic import/export business activity.,1
+ENT-00628,Eastmark Logistics Group,REG-014-842086,JUR-014,Holding Company,HOLDING_COMPANY,1998-02-02,Consulting,18,620442.3,Synthetic holding-company ownership vehicle.,1
+ENT-00629,Meridian Minerals LLC,REG-007-959455,JUR-007,Private Ltd,CLIENT,1999-01-02,Medical Supplies,656,101096259.53,Synthetic medical supplies business activity.,1
+ENT-00630,Northstar Distribution LLC,REG-018-720026,JUR-018,LLC,CLIENT,2025-09-21,Real Estate,20,3873568.45,Synthetic real estate business activity.,1
+ENT-00631,Dorian Minerals Group,REG-001-301262,JUR-001,Trust,CLIENT,1998-08-05,Payment Services,10,5116017.97,Synthetic payment services business activity.,1
+ENT-00632,Summit Logistics Ltd,REG-008-897435,JUR-008,LLP,CLIENT,2023-02-12,E-commerce,45,2312701.64,Synthetic e-commerce business activity.,1
+ENT-00633,Vector Capital Ltd,REG-011-380669,JUR-011,Holding Company,HOLDING_COMPANY,2021-09-20,Infrastructure,33,2244956.27,Synthetic holding-company ownership vehicle.,1
+ENT-00634,Bluegate Industrial Group,REG-003-724183,JUR-003,LLP,CLIENT,2014-03-29,Real Estate,21,19510012.88,Synthetic real estate business activity.,1
+ENT-00635,Juniper Distribution LLC,REG-016-788926,JUR-016,Holding Company,HOLDING_COMPANY,2000-09-11,Logistics,29,15262777.02,Synthetic holding-company ownership vehicle.,1
+ENT-00636,Futura Advisory S.A.,REG-004-111978,JUR-004,Holding Company,HOLDING_COMPANY,1998-04-09,Import/Export,7,22006797.34,Synthetic parent holding vehicle.,1
+ENT-00637,Apex Supply Pvt Ltd,REG-016-434421,JUR-016,Private Ltd,CLIENT,2000-03-29,Real Estate,39,1273431.81,Synthetic real estate business activity.,1
+ENT-00638,Arden Distribution Ltd,REG-006-177355,JUR-006,Private Ltd,CLIENT,2014-08-11,Medical Supplies,37,24262200.02,Synthetic medical supplies business activity.,1
+ENT-00639,Summit Distribution Partners,REG-002-855130,JUR-002,Holding Company,HOLDING_COMPANY,2003-05-13,Infrastructure,32,32801147.04,Synthetic holding-company ownership vehicle.,1
+ENT-00640,Dorian Trading Ltd,REG-005-251978,JUR-005,LLC,CLIENT,2024-11-17,Real Estate,1019,84563432.56,Synthetic real estate business activity.,1
+ENT-00641,Harbor Ventures Group,REG-005-322444,JUR-005,Holding Company,HOLDING_COMPANY,2013-08-19,Logistics,26,55506157.79,Synthetic holding-company ownership vehicle.,1
+ENT-00642,Beacon Ventures S.A.,REG-023-847037,JUR-023,LLC,CLIENT,2019-07-19,Wholesale Distribution,12,17156584.32,Synthetic wholesale distribution business activity.,1
+ENT-00643,Talon Industrial Group,REG-013-546993,JUR-013,Private Ltd,CLIENT,2013-12-27,E-commerce,1105,112323789.86,Synthetic e-commerce business activity.,1
+ENT-00644,Cedar Logistics S.A.,REG-007-923392,JUR-007,Holding Company,HOLDING_COMPANY,2014-08-27,Agriculture,29,153469280.25,Synthetic holding-company ownership vehicle.,1
+ENT-00645,Dorian Advisory Pvt Ltd,REG-006-640188,JUR-006,Private Ltd,CLIENT,2021-06-13,E-commerce,891,69412428.57,Synthetic e-commerce business activity.,1
+ENT-00646,Pinnacle Services Group,REG-001-328162,JUR-001,LLP,CLIENT,1998-09-15,E-commerce,6,2888007.14,Synthetic e-commerce business activity.,1
+ENT-00647,Cedar Exports Pvt Ltd,REG-001-484149,JUR-001,LLP,CLIENT,2017-08-05,Medical Supplies,85,3077711.05,Synthetic medical supplies business activity.,1
+ENT-00648,Northstar Commodities Pvt Ltd,REG-015-407204,JUR-015,Partnership,CLIENT,2012-03-30,Consulting,69,5639492.71,Synthetic consulting business activity.,1
+ENT-00649,Vector Exports Partners,REG-006-190263,JUR-006,LLC,CLIENT,2008-07-01,Real Estate,259,20759500.1,Synthetic real estate business activity.,1
+ENT-00650,Beacon Exports Partners,REG-009-719342,JUR-009,Holding Company,HOLDING_COMPANY,2015-12-12,Import/Export,30,28973180.16,Synthetic holding-company ownership vehicle.,1
+ENT-00651,Lumen Technologies Pvt Ltd,REG-015-386897,JUR-015,Holding Company,HOLDING_COMPANY,2011-02-01,Construction,11,47711523.13,Synthetic parent holding vehicle.,1
+ENT-00652,Futura Trading Ltd,REG-006-773163,JUR-006,Private Ltd,CLIENT,1998-08-19,Consulting,70,4544447.87,Synthetic consulting business activity.,1
+ENT-00653,Juniper Technologies Partners,REG-004-405354,JUR-004,LLP,CLIENT,2024-05-26,Logistics,74,5145519.16,Synthetic logistics business activity.,1
+ENT-00654,Keystone Commodities Pvt Ltd,REG-018-838962,JUR-018,Holding Company,HOLDING_COMPANY,2006-03-09,Payment Services,1,11290663.72,Synthetic holding-company ownership vehicle.,1
+ENT-00655,Harbor Distribution Pvt Ltd,REG-005-643252,JUR-005,Private Ltd,CLIENT,2005-02-15,Wholesale Distribution,68,482070.83,Synthetic wholesale distribution business activity.,1
+ENT-00656,Vector Solutions Pvt Ltd,REG-006-586722,JUR-006,Holding Company,HOLDING_COMPANY,2015-01-27,Technology Services,18,808783.25,Synthetic holding-company ownership vehicle.,1
+ENT-00657,Arden Minerals LLC,REG-003-380070,JUR-003,LLP,CLIENT,2010-03-14,Technology Services,19,5808400.47,Synthetic technology services business activity.,1
+ENT-00658,Harbor Exports S.A.,REG-015-138763,JUR-015,LLC,CLIENT,2017-02-03,Import/Export,38,5567217.75,Synthetic import/export business activity.,1
+ENT-00659,Northstar Logistics S.A.,REG-007-252000,JUR-007,Holding Company,HOLDING_COMPANY,2006-08-17,Agriculture,17,10727722.59,Synthetic holding-company ownership vehicle.,1
+ENT-00660,Westbridge Holdings S.A.,REG-009-847853,JUR-009,Private Ltd,CLIENT,2020-04-12,Logistics,278,8483687.22,Synthetic logistics business activity.,1
+ENT-00661,Crescent Minerals S.A.,REG-014-539942,JUR-014,Holding Company,HOLDING_COMPANY,2015-07-13,Infrastructure,17,5735462.17,Synthetic holding-company ownership vehicle.,1
+ENT-00662,Northstar Ventures S.A.,REG-012-614949,JUR-012,Partnership,CLIENT,2007-10-06,Infrastructure,35,7991332.99,Synthetic infrastructure business activity.,1
+ENT-00663,Northstar Trading Ltd,REG-002-816764,JUR-002,LLC,CLIENT,2013-09-12,Manufacturing,18,4562587.51,Synthetic manufacturing business activity.,1
+ENT-00664,Riverton Supply LLC,REG-003-811693,JUR-003,Private Ltd,CLIENT,2025-01-20,Agriculture,232,9356019.92,Synthetic agriculture business activity.,1
+ENT-00665,Orchid Minerals Ltd,REG-006-591309,JUR-006,Holding Company,HOLDING_COMPANY,2000-06-08,Technology Services,12,10294495.53,Synthetic holding-company ownership vehicle.,1
+ENT-00666,Lumen Capital Partners,REG-024-602679,JUR-024,Partnership,CLIENT,2019-12-22,Construction,53,1078822.25,Synthetic construction business activity.,1
+ENT-00667,Juniper Consulting S.A.,REG-024-433550,JUR-024,Trust,CLIENT,2013-04-06,Construction,47,2652684.63,Synthetic construction business activity.,1
+ENT-00668,Cedar Trading Group,REG-001-380569,JUR-001,LLC,CLIENT,2001-03-17,Infrastructure,191,119216331.11,Synthetic infrastructure business activity.,1
+ENT-00669,Arden Capital LLC,REG-013-728716,JUR-013,Partnership,CLIENT,2024-11-03,Construction,36,532386.08,Synthetic construction business activity.,1
+ENT-00670,Cedar Services LLC,REG-019-862937,JUR-019,Partnership,CLIENT,2006-03-28,Consulting,34,1354461.8,Synthetic consulting business activity.,1
+ENT-00671,Keystone Solutions S.A.,REG-021-622029,JUR-021,LLC,CLIENT,2002-03-09,Shipping Services,16,1125002.57,Synthetic shipping services business activity.,1
+ENT-00672,Cedar Industrial Ltd,REG-022-255110,JUR-022,LLP,CLIENT,2016-03-13,Mining Services,63,834666.45,Synthetic mining services business activity.,1
+ENT-00673,Meridian Distribution Ltd,REG-004-483468,JUR-004,LLP,CLIENT,2005-03-30,Consulting,15,875703.29,Synthetic consulting business activity.,1
+ENT-00674,Dorian Industrial Ltd,REG-002-884692,JUR-002,Private Ltd,CLIENT,2022-01-03,Technology Services,1198,76249572.46,Synthetic technology services business activity.,1
+ENT-00675,Juniper Commodities Ltd,REG-023-696995,JUR-023,Private Ltd,CLIENT,2005-08-12,Logistics,57,2968402.93,Synthetic logistics business activity.,1
+ENT-00676,Apex Logistics S.A.,REG-017-951850,JUR-017,Private Ltd,CLIENT,2002-12-05,Agriculture,8,5077649.4,Synthetic agriculture business activity.,1
+ENT-00677,Apex Ventures Group,REG-002-700171,JUR-002,Private Ltd,CLIENT,2017-04-20,Agriculture,28,1725704.45,Synthetic agriculture business activity.,1
+ENT-00678,Ironvale Holdings LLC,REG-006-638292,JUR-006,Holding Company,HOLDING_COMPANY,2010-03-07,Construction,4,1661445.44,Synthetic holding-company ownership vehicle.,1
+ENT-00679,Riverton Logistics LLC,REG-023-167834,JUR-023,Private Ltd,CLIENT,2007-05-05,Agriculture,63,1026194.77,Synthetic agriculture business activity.,1
+ENT-00680,Cedar Logistics Ltd,REG-006-141165,JUR-006,Holding Company,HOLDING_COMPANY,2020-07-01,Shipping Services,3,1213032.16,Synthetic holding-company ownership vehicle.,1
+ENT-00681,Meridian Trading Group,REG-004-495718,JUR-004,LLP,CLIENT,2002-04-08,Mining Services,102,8162480.85,Synthetic mining services business activity.,1
+ENT-00682,Cedar Consulting S.A.,REG-008-509291,JUR-008,Holding Company,HOLDING_COMPANY,2000-02-06,Wholesale Distribution,29,11510982.1,Synthetic holding-company ownership vehicle.,1
+ENT-00683,Quartz Trading Group,REG-009-956929,JUR-009,LLC,CLIENT,2006-09-26,Wholesale Distribution,10,4828260.27,Synthetic wholesale distribution business activity.,1
+ENT-00684,Lumen Advisory Pvt Ltd,REG-005-355259,JUR-005,LLP,CLIENT,2005-12-30,Medical Supplies,57,3189136.17,Synthetic medical supplies business activity.,1
+ENT-00685,Talon Holdings S.A.,REG-016-826970,JUR-016,Holding Company,HOLDING_COMPANY,2007-11-13,Consulting,2,5375337.78,Synthetic holding-company ownership vehicle.,1
+ENT-00686,Cedar Minerals Pvt Ltd,REG-017-722097,JUR-017,Holding Company,HOLDING_COMPANY,2015-05-14,Medical Supplies,14,7511797.21,Synthetic parent holding vehicle.,1
+ENT-00687,Eastmark Capital S.A.,REG-005-505738,JUR-005,Partnership,CLIENT,2002-07-15,Logistics,51,5195012.59,Synthetic logistics business activity.,1
+ENT-00688,Riverton Distribution Partners,REG-005-290483,JUR-005,LLC,CLIENT,2019-05-01,Consulting,22,3187409.15,Synthetic consulting business activity.,1
+ENT-00689,Lumen Solutions Partners,REG-013-935534,JUR-013,Private Ltd,CLIENT,1998-12-13,Construction,69,5108729.46,Synthetic construction business activity.,1
+ENT-00690,Juniper Industrial S.A.,REG-005-457033,JUR-005,Trust,CLIENT,2023-08-06,E-commerce,113,3734394.34,Synthetic e-commerce business activity.,1
+ENT-00691,Northstar Ventures Ltd,REG-002-408144,JUR-002,Holding Company,HOLDING_COMPANY,2016-07-30,Technology Services,20,4710290.44,Synthetic holding-company ownership vehicle.,1
+ENT-00692,Futura Commodities Partners,REG-011-153377,JUR-011,Holding Company,HOLDING_COMPANY,2016-10-23,Construction,4,8602794.72,Synthetic parent holding vehicle.,1
+ENT-00693,Apex Consulting LLC,REG-024-564977,JUR-024,LLC,CLIENT,2004-08-30,Construction,1044,19108753.59,Synthetic construction business activity.,1
+ENT-00694,Bluegate Minerals Partners,REG-014-916992,JUR-014,Partnership,CLIENT,2008-07-14,Wholesale Distribution,61,4239503.98,Synthetic wholesale distribution business activity.,1
+ENT-00695,Talon Consulting Pvt Ltd,REG-006-211802,JUR-006,Private Ltd,CLIENT,2017-09-10,Shipping Services,406,118445240.74,Synthetic shipping services business activity.,1
+ENT-00696,Futura Logistics Partners,REG-010-479407,JUR-010,Private Ltd,CLIENT,2019-08-04,Import/Export,222,24398488.16,Synthetic import/export business activity.,1
+ENT-00697,Talon Consulting LLC,REG-014-655489,JUR-014,Holding Company,HOLDING_COMPANY,2011-01-05,E-commerce,35,15893360.59,Synthetic holding-company ownership vehicle.,1
+ENT-00698,Beacon Advisory LLC,REG-009-486137,JUR-009,Holding Company,HOLDING_COMPANY,2017-07-28,Infrastructure,18,21516055.16,Synthetic parent holding vehicle.,1
+ENT-GT001,Umbra Meridian Consulting Ltd,REG-021-957966,JUR-021,LLC,CLIENT,2025-11-17,Consulting,1,9800000,Broad consulting and intermediary services with limited operating detail.,1
+ENT-GT001-HOLD,Cobalt Nominee Holdings LLC,REG-021-909806,JUR-021,Holding Company,SHELL_COMPANY,2025-09-05,Holding Company,0,50000,Nominee holding vehicle with no visible operating footprint.,1
+ENT-GT002,Helix Trade Solutions Pvt Ltd,REG-014-379190,JUR-014,Private Ltd,CLIENT,2009-02-14,Import/Export,22,4600000,Synthetic import/export business activity.,1
+ENT-GT002-H1,Helix Regional Holdings LLC,REG-016-573851,JUR-016,Holding Company,HOLDING_COMPANY,2010-09-19,Import/Export,2,1200000,Synthetic import/export business activity.,1
+ENT-GT002-H2,Blue Spiral Investments Ltd,REG-022-109536,JUR-022,Holding Company,HOLDING_COMPANY,1999-03-19,Import/Export,1,950000,Synthetic import/export business activity.,1
+ENT-GT003,Arden Medical Supply LLC,REG-009-188989,JUR-009,LLC,CLIENT,2014-01-01,Medical Supplies,47,7200000,Synthetic medical supplies business activity.,1
+ENT-GT004,Westbridge Infrastructure Group,REG-012-638931,JUR-012,Private Ltd,CLIENT,2006-02-18,Infrastructure,180,38000000,Synthetic infrastructure business activity.,1
+ENT-GT004-HOLD,Westbridge Strategic Holdings LLC,REG-016-445601,JUR-016,Holding Company,HOLDING_COMPANY,2020-12-22,Payment Services,4,3000000,Synthetic payment services business activity.,1
+ENT-GT005,Cedar Maritime Services Ltd,REG-019-839567,JUR-019,Private Ltd,CLIENT,2001-09-17,Shipping Services,14,5400000,Synthetic shipping services business activity.,1
+ENT-GT006,Pinnacle Retail Distribution Pvt Ltd,REG-003-118106,JUR-003,Private Ltd,CLIENT,1998-02-26,Wholesale Distribution,31,2800000,Synthetic wholesale distribution business activity.,1

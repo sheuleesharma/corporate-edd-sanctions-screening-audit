@@ -1,0 +1,38 @@
+requirement_id,legal_entity_type,document_type,mandatory_flag,refresh_months
+REQ-00001,Private Ltd,Certificate of Incorporation,1,120
+REQ-00002,Private Ltd,Beneficial Ownership Declaration,1,12
+REQ-00003,Private Ltd,Registered Address Proof,1,24
+REQ-00004,Private Ltd,Tax Registration Certificate,1,60
+REQ-00005,Private Ltd,Board Resolution and Signatory Mandate,1,36
+REQ-00006,Private Ltd,Source of Funds Narrative,1,12
+REQ-00007,LLC,Certificate of Incorporation,1,120
+REQ-00008,LLC,Beneficial Ownership Declaration,1,12
+REQ-00009,LLC,Registered Address Proof,1,24
+REQ-00010,LLC,Tax Registration Certificate,1,60
+REQ-00011,LLC,Board Resolution and Signatory Mandate,1,36
+REQ-00012,LLC,Source of Funds Narrative,1,12
+REQ-00013,LLP,Certificate of Incorporation,1,120
+REQ-00014,LLP,Beneficial Ownership Declaration,1,12
+REQ-00015,LLP,Registered Address Proof,1,24
+REQ-00016,LLP,Tax Registration Certificate,1,60
+REQ-00017,LLP,Board Resolution and Signatory Mandate,1,36
+REQ-00018,LLP,Source of Funds Narrative,1,12
+REQ-00019,Partnership,Certificate of Incorporation,1,120
+REQ-00020,Partnership,Beneficial Ownership Declaration,1,12
+REQ-00021,Partnership,Registered Address Proof,1,24
+REQ-00022,Partnership,Tax Registration Certificate,1,60
+REQ-00023,Partnership,Board Resolution and Signatory Mandate,1,36
+REQ-00024,Partnership,Source of Funds Narrative,1,12
+REQ-00025,Trust,Certificate of Incorporation,1,120
+REQ-00026,Trust,Beneficial Ownership Declaration,1,12
+REQ-00027,Trust,Registered Address Proof,1,24
+REQ-00028,Trust,Tax Registration Certificate,1,60
+REQ-00029,Trust,Board Resolution and Signatory Mandate,1,36
+REQ-00030,Trust,Source of Funds Narrative,1,12
+REQ-00031,Trust,Trust Deed,1,60
+REQ-00032,Holding Company,Certificate of Incorporation,1,120
+REQ-00033,Holding Company,Beneficial Ownership Declaration,1,12
+REQ-00034,Holding Company,Registered Address Proof,1,24
+REQ-00035,Holding Company,Tax Registration Certificate,1,60
+REQ-00036,Holding Company,Board Resolution and Signatory Mandate,1,36
+REQ-00037,Holding Company,Source of Funds Narrative,1,12
